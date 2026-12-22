@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-22",
+  "last_updated_utc": "2026-12-22T07:00:00Z",
+  "last_updated_cst": "2026-12-22 15:00 CST",
+  "fetch_status": {
+    "total_feeds": 18,
+    "error_count": 0,
+    "youtube_channels_monitored": [
+      "YESUNG Official (YouTube)",
+      "예세이 Yessay (YouTube)",
+      "SUPER JUNIOR Official (YouTube)",
+      "트기트기 이특 LEETEUK (YouTube)",
+      "SUPER JUNIOR-D&E (YouTube)"
+    ],
+    "note": "当前为 2026-12-22 初始核实快照；部署 GitHub Actions 后将每天自动抓取最新 Google News 与官方 YouTube RSS。"
+  },
+  "yesung_spotlight": {
+    "name": "艺声",
+    "en": "YESUNG · 예성",
+    "summary": "2026 年是艺声个人出道十周年的里程碑之年，韩语与日语双线发行正规二辑，并开启横跨韩国、东南亚、港澳台及日本的十周年个人亚巡《ABOUT THE THINGS WE CALLED ORDINARY》；个人 YouTube《예세이 Yessay》及国家遗产频道合作企划同步稳定更新。",
+    "album_kr": {
+      "title": "Where We Are",
+      "date": "2026-10-06",
+      "label": "SM Entertainment",
+      "meta": "12 曲 / 42 分钟 · 主打《Pedazos》",
+      "note": "先行曲《Winds of Time》于 2026-09-28 公开 MV。",
+      "url": "https://music.apple.com/jp/album/where-we-are-the-2nd-album/6815077037?l=en-US",
+      "tracks": [
+        "Winds of Time (先行曲)",
+        "Pedazos (主打)",
+        "Lonely Night",
+        "순정만화 (And then, Tomorrow)",
+        "춤춰 (Let's Dance)",
+        "시간은 우리 편 (Time Will Heal)",
+        "まただよ (MATADAYO)",
+        "여전히 영원히 (靑春)",
+        "Ordinary Miracles",
+        "여우비 (The Rain Between Us)",
+        "숲 (The Forest Dwellers)",
+        "After the Dream (梦屿)"
+      ]
+    },
+    "album_jp": {
+      "title": "Waiting for the Time to Bloom",
+      "date": "2026-05-27",
+      "meta": "日语正规二辑 · 10 首新曲",
+      "note": "融合摇滚、迪斯科与乡村流行等多元曲风，同步举办日本线下特典会与巡演场馆 Meet & Greet。",
+      "url": "https://superjunior-jp.net/en/news/detail.php?id=1132549"
+    },
+    "tour_asia": [
+      { "id": "ys-seoul-2026", "member": "艺声", "date": "2026-10-16 ~ 10-18", "title": "首尔 · KBS Arena", "status": "已结束", "note": "含加场，10/17–18 同步线上 Beyond LIVE / Weverse" },
+      { "id": "ys-kl-2026", "member": "艺声", "date": "2026-11-07", "title": "吉隆坡 · Zepp Kuala Lumpur", "status": "已结束", "note": "十周年亚巡马来西亚站" },
+      { "id": "ys-macau-2026", "member": "艺声", "date": "2026-11-14 ~ 11-15", "title": "澳门 · 百老汇舞台 Broadway Theatre", "status": "已结束", "note": "因人气火爆加开 11/15 场次" },
+      { "id": "ys-kh-2026", "member": "艺声", "date": "2026-11-29", "title": "高雄 · 高雄流行音乐中心", "status": "已结束", "note": "十周年亚巡高雄站" },
+      { "id": "ys-sg-2026", "member": "艺声", "date": "2026-12-05", "title": "新加坡 · The Theatre at Mediacorp", "status": "已结束", "note": "十周年亚巡新加坡站" },
+      { "id": "ys-hk-2026", "member": "艺声", "date": "2026-12-19", "title": "香港 · Go Park AXA Dreamland", "status": "已结束", "note": "近期已圆满落幕" },
+      { "id": "ys-tw-2026", "member": "艺声", "date": "2026-12-25 ~ 12-26", "title": "桃园 · 国立体育大学体育馆 (林口)", "status": "即将举行", "note": "圣诞档连开两场" },
+      { "id": "ys-yokohama-2027", "member": "艺声", "date": "2027-02-12 ~ 02-13", "title": "横滨 · Yokohama Buntai", "status": "已官宣", "note": "十周年亚巡日本收官两场" }
+    ],
+    "tour_jp": [
+      { "date": "2026-05-05 ~ 05-06", "city": "大阪 · Grand Cube Osaka" },
+      { "date": "2026-05-09", "city": "爱知 · Niterra Forest Hall" },
+      { "date": "2026-05-29 ~ 05-30", "city": "东京 · TACHIKAWA STAGE GARDEN" }
+    ],
+    "links": [
+      { "label": "YouTube 官方频道", "url": "https://www.youtube.com/@YESUNG_official", "icon": "youtube" },
+      { "label": "IG @yesung1106", "url": "https://www.instagram.com/yesung1106/", "icon": "instagram" },
+      { "label": "IG @yesung_smtown", "url": "https://www.instagram.com/yesung_smtown/", "icon": "badge-check" },
+      { "label": "X @shfly3424", "url": "https://twitter.com/shfly3424", "icon": "at-sign" },
+      { "label": "Weverse 公告", "url": "https://weverse.io/superjunior/", "icon": "megaphone" }
+    ]
+  },
+  "group_highlights": [
+    {
+      "tag": "20 周年世巡收官",
+      "title": "《SUPER SHOW 10》&《SJ-CORE》",
+      "desc": "关联专辑《Super Junior25》，总计 33 场（2025-08-22 ~ 2026-04-05）。2026 年完成新加坡、澳门、吉隆坡、高雄、埼玉巨蛋、胡志明市，并以首尔 KSPO DOME 360° 舞台安可《SJ-CORE》(4/3–5) 落幕。",
+      "link_label": "查看首尔安可资料",
+      "url": "https://world.nol.com/en/content/festas/019be30c-3c75-7198-91ed-0e4de83fbb4e"
+    },
+    {
+      "tag": "音乐节与团体舞台",
+      "title": "2026 高雄 Park Music Festival",
+      "desc": "团体及成员参与大型海外音乐节舞台；官方 YouTube 频道于 2026 年 12 月发布幕后花絮《2026 KAOHSIUNG PARK MUSIC FESTIVAL BEHIND》。",
+      "link_label": "前往官方频道观看",
+      "url": "https://www.youtube.com/@SUPERJUNIOR"
+    },
+    {
+      "tag": "年末企划与新小分队",
+      "title": "2027 Season's Greetings & 83z",
+      "desc": "官方已公开 2027 SUPER JUNIOR SEASON'S GREETINGS 预告；2026 年新小分队 SUPER JUNIOR-83z（利特 & 希澈）正式出道，D&E 亦启动 15 周年正规二辑预热。",
+      "link_label": "查看 Weverse 周边",
+      "url": "https://shop.weverse.io/"
+    }
+  ],
+  "members": [
+    {
+      "id": "yesung",
+      "anchor": "member-yesung",
+      "name": "艺声",
+      "en": "YESUNG · 예성",
+      "badge": "TOP PRIORITY · 主唱",
+      "isPriority": true,
+      "accent": "from-sapphire-600 to-sapphire-900",
+      "initials": "YS",
+      "unit": "K.R.Y. / H",
+      "categories": ["yesung", "music", "tour", "variety"],
+      "focus": "个人出道十周年里程碑年，完成韩日双正规专辑发行并开展 8 城个人亚巡；个人 YouTube《예세이 Yessay》及文化企划稳定更新。",
+      "works": [
+        "韩语正规二辑《Where We Are》（2026-10-06，12 曲，主打《Pedazos》）",
+        "日语正规二辑《Waiting for the Time to Bloom》（2026-05-27，10 曲）",
+        "《예세이 Yessay》EP.84–85 及国家遗产频道合作 EP.27–28"
+      ],
+      "events": [
+        { "id": "ys-card-tw", "date": "2026-12-25 ~ 26", "title": "十周年亚巡桃园场 (林口体育馆)", "status": "即将举行" },
+        { "id": "ys-card-jp", "date": "2027-02-12 ~ 13", "title": "十周年亚巡横滨场 (Yokohama Buntai)", "status": "已官宣" }
+      ],
+      "links": [
+        { "label": "YouTube", "url": "https://www.youtube.com/@YESUNG_official", "icon": "youtube" },
+        { "label": "IG 主号", "url": "https://www.instagram.com/yesung1106/", "icon": "instagram" },
+        { "label": "X", "url": "https://twitter.com/shfly3424", "icon": "at-sign" }
+      ],
+      "extraAction": { "label": "回到顶部艺声专题", "href": "#yesung-spotlight" }
+    },
+    {
+      "id": "leeteuk",
+      "anchor": "member-leeteuk",
+      "name": "利特",
+      "en": "LEETEUK · 이특",
+      "badge": "队长 · 83z",
+      "accent": "from-blue-600 to-sapphire-800",
+      "initials": "LT",
+      "unit": "83z / L.S.S. / T / H",
+      "categories": ["music", "variety", "tour"],
+      "focus": "2026 年 4 月官宣与希澈组成新双人小分队 SUPER JUNIOR-83z 并发行迷你一辑、开展巡演；同时活跃于韩台日多档综艺与主持。",
+      "works": [
+        "SUPER JUNIOR-83z 首张迷你专辑《너를 위한 약속 (Promise)》",
+        "ENA 埃及旅行生存综艺《The Prince and the Pauper》（2026-07-27 首播，Disney+ 同步）",
+        "日本旅综《Leeteuk no Hitori Tabi: Fuyu no Okinawa》& 台韩合作《Hakka Kitchen》"
+      ],
+      "events": [
+        { "id": "lt-83z-tour", "date": "2026-07-24 ~ 26", "title": "83z Fancon Tour [1983] 首尔场及亚洲多城", "status": "已结束" },
+        { "id": "lt-tv", "date": "2026 年下半年", "title": "个人 YouTube 直播与主持行程持续更新", "status": "进行中" }
+      ],
+      "links": [
+        { "label": "YouTube", "url": "https://www.youtube.com/@LEETEUK0701", "icon": "youtube" },
+        { "label": "IG", "url": "https://www.instagram.com/xxteukxx/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/special1004", "icon": "at-sign" }
+      ]
+    },
+    {
+      "id": "heechul",
+      "anchor": "member-heechul",
+      "name": "希澈",
+      "en": "HEECHUL · 희철",
+      "badge": "83z · 综艺担当",
+      "accent": "from-indigo-600 to-sapphire-800",
+      "initials": "HC",
+      "unit": "83z / T",
+      "categories": ["music", "variety", "tour"],
+      "focus": "以新小分队 SUPER JUNIOR-83z 与利特回归音乐舞台并完成多场 Fancon；继续稳坐韩综《我家的熊孩子》《认识的哥哥》固定阵容。",
+      "works": [
+        "SUPER JUNIOR-83z 首张迷你专辑《너를 위한 약속 (Promise)》",
+        "SBS《我家的熊孩子 (My Little Old Boy)》持续出演（含 2026-11 EP.518）",
+        "JTBC《认识的哥哥 (Knowing Bros)》固定录制"
+      ],
+      "events": [
+        { "id": "hc-83z-tour", "date": "2026-07-24 ~ 26", "title": "2026 SUPER JUNIOR-83z FANCON [1983]", "status": "已结束" },
+        { "id": "hc-variety", "date": "每周固定播出", "title": "韩综固定录制与 83z 衍生内容更新", "status": "进行中" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/heenim/", "icon": "instagram" },
+        { "label": "SJ YouTube", "url": "https://www.youtube.com/@SUPERJUNIOR", "icon": "youtube" },
+        { "label": "Weverse", "url": "https://weverse.io/superjunior/", "icon": "megaphone" }
+      ]
+    },
+    {
+      "id": "shindong",
+      "anchor": "member-shindong",
+      "name": "神童",
+      "en": "SHINDONG · 신동",
+      "badge": "综艺 · 导演",
+      "accent": "from-sky-600 to-sapphire-800",
+      "initials": "SD",
+      "unit": "L.S.S. / T / H",
+      "categories": ["variety", "tour"],
+      "focus": "深耕韩综、科技数码跨界与视频制作；2026 年夏季以减重 37kg 的新形象亮相埃及外景生存旅行综艺《The Prince and the Pauper》。",
+      "works": [
+        "ENA 生存旅综《The Prince and the Pauper》（与利特、NCT Johnny 等出演）",
+        "2026-01 拉斯维加斯 CES 2026 三星电子《The First Look》受邀出席",
+        "个人频道《신동댕동 Shindongdengdong》持续产出"
+      ],
+      "events": [
+        { "id": "sd-ces", "date": "2026-01", "title": "CES 2026 拉斯维加斯科技展活动", "status": "已结束" },
+        { "id": "sd-show", "date": "2026-07-27 起", "title": "《The Prince and the Pauper》共 8 期播出", "status": "已播出" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/earlyboysd/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/ShinsFriends", "icon": "at-sign" },
+        { "label": "SJ YouTube", "url": "https://www.youtube.com/@SUPERJUNIOR", "icon": "youtube" }
+      ]
+    },
+    {
+      "id": "eunhyuk",
+      "anchor": "member-eunhyuk",
+      "name": "银赫",
+      "en": "EUNHYUK · 은혁",
+      "badge": "D&E · 主舞",
+      "accent": "from-sapphire-500 to-indigo-800",
+      "initials": "EH",
+      "unit": "D&E / T / H / M",
+      "categories": ["music", "tour"],
+      "focus": "2026 上半年举办个人 Fancon《be:WARE OF THE RABBIT》；年底全力投入 D&E 15 周年正规二辑回归及 2027 跨年企划。",
+      "works": [
+        "D&E 15 周年正规二辑先行曲《FACE CHECK》（2026-12-16 公开）",
+        "《COSMOPOLITAN》2026 年 11 月号封面（D&E 及个人版）",
+        "AAA 2026 颁奖礼 D&E 特别舞台演出"
+      ],
+      "events": [
+        { "id": "eh-fancon", "date": "2026-04-11 / 18–19", "title": "个人 Fancon《be:WARE OF THE RABBIT》东京/澳门/香港", "status": "已结束" },
+        { "id": "eh-dne-cb", "date": "2027-01-04", "title": "SUPER JUNIOR-D&E 正规二辑正式发行", "status": "即将举行" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/be4eunhyuk/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/AllRiseSilver", "icon": "at-sign" },
+        { "label": "D&E YT", "url": "https://www.youtube.com/@SUPERJUNIORDnE", "icon": "youtube" }
+      ]
+    },
+    {
+      "id": "donghae",
+      "anchor": "member-donghae",
+      "name": "东海",
+      "en": "DONGHAE · 동해",
+      "badge": "D&E · 创作",
+      "accent": "from-cyan-600 to-sapphire-800",
+      "initials": "DH",
+      "unit": "D&E / M",
+      "categories": ["music", "tour"],
+      "focus": "2026 年实现重大个人突破，发行个人首张正规专辑《ALIVE》并完成亚洲多城首巡及首尔/香港安可；年底携 D&E 迎 15 周年回归。",
+      "works": [
+        "个人首张正规专辑《ALIVE》（2026-04-20，13 曲，含 Jay Park & Tablo 合作）",
+        "D&E 15 周年正规二辑先行曲《FACE CHECK》（2026-12-16 公开）",
+        "《COSMOPOLITAN》2026 年 11 月号封面 & 2027 SG《Eau de Parfum》"
+      ],
+      "events": [
+        { "id": "dh-alive-encore", "date": "2026-09-04 ~ 06 / 10-24", "title": "个人巡演 [ALIVE] 首尔 & 香港安可场", "status": "已结束" },
+        { "id": "dh-dne-cb", "date": "2027-01-04", "title": "SUPER JUNIOR-D&E 正规二辑正式发行", "status": "即将举行" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/leedonghae/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/donghae861015", "icon": "at-sign" },
+        { "label": "Apple Music", "url": "https://music.apple.com/us/album/alive/1893249612", "icon": "music" }
+      ]
+    },
+    {
+      "id": "siwon",
+      "anchor": "member-siwon",
+      "name": "始源",
+      "en": "SIWON · 시원",
+      "badge": "影视 · 演员",
+      "accent": "from-slate-700 to-sapphire-900",
+      "initials": "SW",
+      "unit": "L.S.S. / M",
+      "categories": ["acting", "tour"],
+      "focus": "2026 年重心放在影视作品宣传与国际演艺活动，涵盖 Netflix 热门续作剧集与院线电影主演。",
+      "works": [
+        "Netflix 剧集《猎犬 2 (Bloodhounds Season 2)》（饰 Hong Min-beom）",
+        "主演电影《Ugly Duckling Ms. Maeng》（2026-10-19 发布会，10-28 上映）"
+      ],
+      "events": [
+        { "id": "sw-movie", "date": "2026-10-28", "title": "电影《Ugly Duckling Ms. Maeng》正式上映", "status": "已上映" },
+        { "id": "sw-netflix", "date": "2026 年公开", "title": "Netflix《猎犬 2》角色资讯与宣传", "status": "已发布" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/siwonchoi/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/siwonchoi", "icon": "at-sign" },
+        { "label": "SJ YouTube", "url": "https://www.youtube.com/@SUPERJUNIOR", "icon": "youtube" }
+      ]
+    },
+    {
+      "id": "ryeowook",
+      "anchor": "member-ryeowook",
+      "name": "厉旭",
+      "en": "RYEOWOOK · 려욱",
+      "badge": "K.R.Y. · 主唱",
+      "accent": "from-blue-500 to-sapphire-700",
+      "initials": "RW",
+      "unit": "K.R.Y. / M",
+      "categories": ["music", "tour"],
+      "focus": "2026 年韩日个人音乐作品高产，下半年陆续在日本举办特别现场及韩国个人小剧场系列演唱会《Agit Concert》。",
+      "works": [
+        "韩语单曲专辑《Runaway》（2026-06-23 发行）",
+        "日本第 3 张单曲《僕のほし / Boku no Hoshi》（2026-08-05 发行）",
+        "《Special Live 2026 ～紺碧～》舞台系列花絮"
+      ],
+      "events": [
+        { "id": "rw-agit", "date": "2026-11-27 ~ 11-28", "title": "个人演唱会《AGIT CONCERT : 2026 Rucky draW》", "status": "已结束" },
+        { "id": "rw-yt", "date": "2026-12-16 更新", "title": "《Rucky draW》幕后花絮 EP.1 上线", "status": "已发布" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/ryeo9ook/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/9ryeong9", "icon": "at-sign" },
+        { "label": "日本官网", "url": "https://superjunior-jp.net/news/detail.php?id=1134131", "icon": "globe" }
+      ]
+    },
+    {
+      "id": "kyuhyun",
+      "anchor": "member-kyuhyun",
+      "name": "圭贤",
+      "en": "KYUHYUN · 규현",
+      "badge": "K.R.Y. · 音乐剧",
+      "accent": "from-sapphire-700 to-slate-900",
+      "initials": "KH",
+      "unit": "K.R.Y. / M（Antenna）",
+      "categories": ["music", "acting", "tour"],
+      "focus": "年末携新 EP《CONTINUE》强势回归并开启 7 城亚巡；2026 全年兼顾大型音乐剧、20 周年见面会及户外音乐节。",
+      "works": [
+        "新 EP《CONTINUE》（2026-11-11，5 曲，主打《약속 (Promise)》；NEXT ver. 12/24 发售）",
+        "音乐剧《死亡笔记 (Death Note)》&《弗兰肯斯坦音乐会版》",
+        "20 周年见面会《Hotel 203》、高雄 Park Music Festival & NOL Festival 2026"
+      ],
+      "events": [
+        { "id": "kh-seoul", "date": "2026-12-18 ~ 12-20", "title": "亚巡《CONTINUE》首尔奖忠体育馆 3 场", "status": "已结束" },
+        { "id": "kh-asia", "date": "2027-01-09 ~ 03-28", "title": "亚巡曼谷/香港/东京/台北/神户/高雄站", "status": "即将举行" }
+      ],
+      "links": [
+        { "label": "IG", "url": "https://www.instagram.com/gyuram88/", "icon": "instagram" },
+        { "label": "X", "url": "https://x.com/GaemGyu", "icon": "at-sign" },
+        { "label": "Apple Music", "url": "https://music.apple.com/us/album/continue-ep/6831071726", "icon": "music" }
+      ]
+    }
+  ],
+  "live_updates": [
+    {
+      "id": "seed_kh_tour",
+      "member": "圭贤",
+      "title": "圭贤于首尔奖忠体育馆开启 7 城亚洲巡演《CONTINUE》",
+      "url": "https://www.allkpop.com/article/2026/12/kyuhyun-kicks-off-asia-tour-continue-in-seoul-as-dance-challenge-medley-sparks-debate",
+      "source": "allkpop",
+      "platform": "news",
+      "published_at": "2026-12-20T12:00:00Z",
+      "categories": ["music", "tour"]
+    },
+    {
+      "id": "seed_rw_agit_ep1",
+      "member": "厉旭",
+      "title": "RYEOWOOK'S AGIT CONCERT : 2026 Rucky draW EP.1 幕后公开",
+      "url": "https://www.youtube.com/watch?v=iXpdJGabIh8",
+      "source": "SUPER JUNIOR / RYEOWOOK Official",
+      "platform": "youtube",
+      "published_at": "2026-12-16T09:00:00Z",
+      "categories": ["tour", "variety"]
+    },
+    {
+      "id": "seed_dne_2nd_full",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "SUPER JUNIOR-D&E 官宣 15 周年正规二辑（2027-01-04 发行），先行曲《FACE CHECK》12/16 公开",
+      "url": "https://www.allkpop.com/article/2026/12/super-junior-de-announces-the-release-of-their-second-full-length-album-commemorating-their-15th-anniversary",
+      "source": "allkpop",
+      "platform": "news",
+      "published_at": "2026-12-12T06:00:00Z",
+      "categories": ["music"]
+    },
+    {
+      "id": "seed_ys_where_we_are_5",
+      "member": "艺声",
+      "title": "WHERE WE ARE : ABOUT THE ORDINARY #5（艺声官方幕后记录）",
+      "url": "https://www.youtube.com/watch?v=oA7sm-erwUU",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-23T09:00:00Z",
+      "categories": ["yesung", "variety", "tour"]
+    },
+    {
+      "id": "seed_hc_mlob",
+      "member": "希澈",
+      "title": "希澈出演《我家的熊孩子 (My Little Old Boy)》EP.518",
+      "url": "https://www.youtube.com/watch?v=p2sAQcFAAKE",
+      "source": "KOCOWA TV (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-14T08:00:00Z",
+      "categories": ["variety"]
+    },
+    {
+      "id": "seed_ys_stage_recap",
+      "member": "艺声",
+      "title": "2026 YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY Stage Recap",
+      "url": "https://www.youtube.com/watch?v=NBfjUfvlur0",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-03T09:00:00Z",
+      "categories": ["yesung", "tour"]
+    },
+    {
+      "id": "seed_sw_movie",
+      "member": "始源",
+      "title": "崔始源主演电影《Ugly Duckling Ms. Maeng》发布会视频",
+      "url": "https://www.youtube.com/watch?v=18AY8myQp5c",
+      "source": "YouTube",
+      "platform": "youtube",
+      "published_at": "2026-10-19T06:00:00Z",
+      "categories": ["acting"]
+    },
+    {
+      "id": "seed_sd_lt_pauper",
+      "member": "神童",
+      "title": "神童与利特出演 ENA 埃及生存旅综《The Prince and the Pauper》",
+      "url": "https://www.chosun.com/english/kpop-culture-en/2026/08/17/DH7FLZXBLNBGFH5NLVKD4HWMS4/",
+      "source": "Chosun Ilbo",
+      "platform": "news",
+      "published_at": "2026-08-17T02:05:00Z",
+      "categories": ["variety"]
+    }
+  ]
+}

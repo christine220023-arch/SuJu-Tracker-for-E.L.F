@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Junior 2026 动态仪表盘 · Where We Are 典藏配色版</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: {
+              50: '#fcfaf7',
+              100: '#f7f3ec',
+              200: '#ece5d9',
+              300: '#dfd5c5'
+            },
+            wine: {
+              50: '#fbf3f3',
+              100: '#f5e1e1',
+              200: '#eac4c4',
+              300: '#d79698',
+              400: '#be6468',
+              500: '#9e3138',
+              600: '#84242b',
+              700: '#6b1c22',
+              800: '#53171c',
+              900: '#3d1316'
+            },
+            archival: {
+              50: '#f2f5f8',
+              100: '#e2eaf0',
+              200: '#c7d5e2',
+              400: '#8ba4ba',
+              500: '#6c8aa3',
+              600: '#536f87'
+            },
+            ink: {
+              600: '#5c524c',
+              700: '#423934',
+              800: '#2d2623',
+              900: '#1f1a18'
+            },
+            gilt: {
+              200: '#f5e1b5',
+              300: '#ebd08f',
+              400: '#dfba65',
+              500: '#c89b3c'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+            serif: ['Georgia', 'Noto Serif SC', 'Songti SC', 'STSong', 'serif']
+          },
+          boxShadow: {
+            gallery: '0 14px 36px -18px rgba(107, 28, 34, 0.14), 0 4px 14px -8px rgba(61, 19, 22, 0.08)',
+            hero: '0 28px 66px -24px rgba(83, 23, 28, 0.42), 0 12px 28px -14px rgba(158, 49, 56, 0.28)',
+            btn: '0 8px 20px -8px rgba(132, 36, 39, 0.48)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #f7f3ec;
+      background-image:
+        radial-gradient(ellipse 75% 48% at 10% -4%, rgba(215, 150, 152, 0.26) 0%, transparent 56%),
+        radial-gradient(ellipse 68% 44% at 92% 2%, rgba(199, 213, 226, 0.34) 0%, transparent 52%),
+        radial-gradient(ellipse 58% 40% at 50% 45%, rgba(252, 250, 247, 0.85) 0%, transparent 62%),
+        linear-gradient(180deg, #f8f5ef 0%, #f5f0e7 52%, #f1ece2 100%);
+      background-attachment: fixed;
+      color: #2d2623;
+      overflow-x: hidden;
+    }
+
+    /* 灵感直接源自艺声《Where We Are》专辑封面：宣纸白留白 + 动感酒红晕染 + 档案馆石板蓝胶带点缀 */
+    .where-we-are-hero {
+      background:
+        radial-gradient(circle at 82% 16%, rgba(235, 208, 143, 0.26) 0%, transparent 32%),
+        radial-gradient(circle at 18% 82%, rgba(215, 150, 152, 0.42) 0%, transparent 44%),
+        radial-gradient(circle at 60% 34%, rgba(190, 100, 104, 0.36) 0%, transparent 40%),
+        linear-gradient(126deg, #4b151a 0%, #7d2229 38%, #a63d43 68%, #c97f7d 100%);
+    }
+
+    .blur-veil {
+      filter: blur(52px);
+      animation: softBreath 14s ease-in-out infinite;
+    }
+    .blur-veil-alt {
+      filter: blur(58px);
+      animation: softBreath 18s ease-in-out infinite reverse;
+    }
+    @keyframes softBreath {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(20px, -12px) scale(1.07); }
+    }
+
+    .hero-glass {
+      background: linear-gradient(145deg, rgba(252, 250, 247, 0.16) 0%, rgba(252, 250, 247, 0.08) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(252, 250, 247, 0.26);
+      box-shadow: inset 0 1px 0 rgba(255, 252, 247, 0.32);
+    }
+
+    .frost-paper {
+      background: rgba(252, 250, 247, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(223, 213, 197, 0.82);
+    }
+
+    .frost-nav {
+      background: rgba(249, 246, 240, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(223, 213, 197, 0.85);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .tab-btn { transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1); }
+    .tab-btn[aria-selected="true"] {
+      background: linear-gradient(135deg, #6b1c22 0%, #9e3138 62%, #be6468 100%);
+      color: #fcfaf7;
+      box-shadow: 0 8px 20px -8px rgba(132, 36, 43, 0.56);
+      transform: translateY(-1px);
+    }
+
+    .gilt-badge {
+      background: linear-gradient(135deg, #f5e1b5 0%, #dfba65 55%, #c89b3c 100%);
+      color: #362506;
+      box-shadow: 0 8px 20px -8px rgba(200, 155, 60, 0.58);
+    }
+
+    /* 呼应封面左下角的石板蓝档案胶带贴纸 */
+    .tape-label {
+      background: linear-gradient(135deg, #8aa5bc 0%, #6d89a2 100%);
+      color: #fcfaf7;
+      transform: rotate(-1.5deg);
+      box-shadow: 0 6px 14px -6px rgba(61, 82, 102, 0.48);
+    }
+
+    .crest-mark {
+      background: linear-gradient(135deg, #6b1c22 0%, #9e3138 65%, #c97f7d 100%);
+      box-shadow: 0 10px 24px -8px rgba(132, 36, 43, 0.46);
+    }
+
+    .member-card {
+      position: relative;
+      overflow: hidden;
+      background: rgba(255, 253, 250, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 22px;
+      border: 1px solid var(--card-border, #dfd5c5);
+      box-shadow: 0 12px 30px -18px var(--card-shadow, rgba(107, 28, 34, 0.16));
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    .member-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--card-stripe, linear-gradient(90deg, #84242b, #d79698));
+    }
+    .member-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 44px -18px var(--card-shadow-hover, rgba(107, 28, 34, 0.28));
+      border-color: var(--card-border-hover, #d79698);
+    }
+
+    .monogram-badge {
+      background: var(--avatar-grad, linear-gradient(135deg, #84242b, #be6468));
+      box-shadow: 0 10px 22px -8px var(--card-shadow-hover, rgba(107, 28, 34, 0.42));
+    }
+
+    .feed-card {
+      background: rgba(255, 253, 250, 0.92);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .feed-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -16px rgba(132, 36, 43, 0.24);
+    }
+
+    .gallery-divider {
+      height: 1px;
+      background: linear-gradient(90deg, rgba(132, 36, 43, 0.20) 0%, rgba(200, 155, 60, 0.24) 50%, rgba(132, 36, 43, 0.04) 100%);
+    }
+
+    .bookmark-btn.saved {
+      background: #f5e1e1;
+      color: #6b1c22;
+      border-color: #d79698;
+    }
+
+    .toast-enter { animation: toastIn 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-wine-200 selection:text-wine-900">
+
+  <!-- 顶部美术馆画册风导航 -->
+  <header class="frost-paper border-x-0 border-t-0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3.5 min-w-0">
+        <div class="w-11 h-11 rounded-2xl crest-mark flex items-center justify-center text-linen-50 shrink-0">
+          <i data-lucide="disc-3" class="w-5 h-5"></i>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2.5 flex-wrap">
+            <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-ink-900">
+              Super Junior <span class="text-wine-600">2026</span> 动态仪表盘
+            </h1>
+            <span id="lastUpdatedBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white text-wine-700 border border-wine-200/80 shadow-sm">
+              <i data-lucide="refresh-cw" class="w-3 h-3 text-wine-500"></i>
+              加载中...
+            </span>
+          </div>
+          <p id="dataSourceNote" class="text-xs text-ink-600 mt-0.5">灵感源自艺声正规二辑《Where We Are》· 暖宣纸 × 绯酒红 × 档案石板灰</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="manualRefreshBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-wine-700 border border-linen-300 hover:bg-wine-50 hover:border-wine-300 transition shadow-sm">
+          <i data-lucide="rotate-cw" class="w-4 h-4 text-wine-500"></i>
+          <span>刷新数据</span>
+        </button>
+        <button id="openMemoDrawerBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-linen-50 bg-gradient-to-r from-wine-700 via-wine-600 to-wine-500 hover:brightness-105 transition shadow-btn">
+          <i data-lucide="bookmark-check" class="w-4 h-4"></i>
+          <span>备忘与收藏</span>
+          <span id="headerSavedCount" class="inline-flex items-center justify-center min-w-[1.25rem] h-5 px-1.5 rounded-full text-xs bg-linen-50 text-wine-700 font-bold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 吸顶筛选与快捷跳转栏 -->
+  <nav class="sticky top-0 z-30 frost-nav shadow-[0_8px_24px_-18px_rgba(107,28,34,0.20)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 space-y-2.5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-2.5">
+        <div id="filterTabs" role="tablist" aria-label="动态分类筛选" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <button type="button" role="tab" data-filter="all" aria-selected="true" class="tab-btn whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:bg-white hover:text-wine-700">全部</button>
+          <button type="button" role="tab" data-filter="yesung" aria-selected="false" class="tab-btn whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:bg-white hover:text-wine-700">★ 艺声重点</button>
+          <button type="button" role="tab" data-filter="music" aria-selected="false" class="tab-btn whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:bg-white hover:text-wine-700">音乐</button>
+          <button type="button" role="tab" data-filter="variety" aria-selected="false" class="tab-btn whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:bg-white hover:text-wine-700">综艺与电台</button>
+          <button type="button" role="tab" data-filter="acting" aria-selected="false" class="tab-btn whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:bg-white hover:text-wine-700">影视与音乐剧</button>
+          <button type="button" role="tab" data-filter="tour" aria-selected="false" class="tab-btn whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:bg-white hover:text-wine-700">巡演与活动</button>
+        </div>
+
+        <div class="relative w-full md:w-72 shrink-0">
+          <i data-lucide="search" class="w-4 h-4 text-wine-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="searchInput" type="search" placeholder="搜索成员、新闻、专辑、巡演..." class="w-full pl-9 pr-8 py-1.5 rounded-full text-sm bg-white/95 border border-linen-300 text-ink-800 placeholder:text-ink-600/50 shadow-sm focus:outline-none focus:ring-2 focus:ring-wine-300/60 focus:border-wine-500 transition" />
+          <button id="clearSearchBtn" type="button" aria-label="清除搜索" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-ink-600/60 hover:text-wine-700">
+            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar text-xs">
+        <span class="text-ink-600/70 font-medium shrink-0 mr-1">快捷跳转:</span>
+        <a href="#yesung-spotlight" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full gilt-badge font-bold hover:brightness-105 transition">★ 艺声</a>
+        <a href="#live-feed-section" class="shrink-0 px-2.5 py-1 rounded-full bg-archival-100 text-archival-600 border border-archival-200 font-semibold hover:bg-archival-200/70 transition">最新抓取</a>
+        <a href="#group-section" class="shrink-0 px-2.5 py-1 rounded-full bg-wine-50 text-wine-700 border border-wine-200 font-semibold hover:bg-wine-100 transition">SJ 团体</a>
+        <a href="#member-leeteuk" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-amber-400 hover:text-amber-800 transition">利特</a>
+        <a href="#member-heechul" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-rose-300 hover:text-rose-800 transition">希澈</a>
+        <a href="#member-shindong" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-emerald-300 hover:text-emerald-800 transition">神童</a>
+        <a href="#member-eunhyuk" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-orange-300 hover:text-orange-800 transition">银赫</a>
+        <a href="#member-donghae" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-slate-400 hover:text-slate-800 transition">东海</a>
+        <a href="#member-siwon" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-stone-400 hover:text-stone-800 transition">始源</a>
+        <a href="#member-ryeowook" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-purple-300 hover:text-purple-800 transition">厉旭</a>
+        <a href="#member-kyuhyun" class="shrink-0 px-2.5 py-1 rounded-full bg-white text-ink-700 border border-linen-300 hover:border-red-300 hover:text-red-900 transition">圭贤</a>
+        <a href="#memo-section" class="shrink-0 ml-auto px-2.5 py-1 rounded-full bg-white border border-wine-200 text-wine-700 font-medium hover:bg-wine-50 transition">个人备忘录</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-9 space-y-9">
+
+    <!-- 状态提示条 -->
+    <div id="statusBanner" class="frost-paper rounded-2xl px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-ink-800 shadow-gallery">
+      <div class="flex items-start sm:items-center gap-2.5">
+        <span class="w-6 h-6 rounded-lg bg-gradient-to-br from-wine-600 to-wine-400 text-linen-50 flex items-center justify-center shrink-0">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        </span>
+        <span id="statusBannerText">正在读取 <code>./data/updates.json</code>…</span>
+      </div>
+      <span id="resultCountText" class="text-xs font-bold text-wine-700 bg-wine-50 border border-wine-200 px-2.5 py-1 rounded-full shrink-0 self-start sm:self-auto"></span>
+    </div>
+
+    <!-- 空状态 -->
+    <div id="emptyState" class="hidden frost-paper rounded-3xl p-12 text-center shadow-gallery">
+      <div class="w-14 h-14 rounded-2xl bg-wine-50 text-wine-400 flex items-center justify-center mx-auto mb-3">
+        <i data-lucide="search-x" class="w-7 h-7"></i>
+      </div>
+      <p class="text-base font-bold text-ink-900">没有找到匹配的动态内容</p>
+      <p class="text-sm text-ink-600 mt-1">试试切换顶部分类标签或更换搜索关键词</p>
+      <button id="resetFiltersBtn" type="button" class="mt-4 px-5 py-2 rounded-full text-sm font-semibold text-linen-50 bg-gradient-to-r from-wine-700 to-wine-500 hover:brightness-105 transition shadow-btn">重置筛选</button>
+    </div>
+
+    <!-- 艺声 (Yesung) 置顶焦点 HERO · 《Where We Are》专辑概念视觉 -->
+    <section id="yesung-spotlight" data-categories="yesung music tour variety" class="relative rounded-[28px] where-we-are-hero text-linen-50 shadow-hero overflow-hidden border border-linen-200/40">
+      <div class="blur-veil absolute -top-16 -right-12 w-80 h-80 rounded-full bg-rose-200/30 pointer-events-none"></div>
+      <div class="blur-veil-alt absolute -bottom-24 left-1/4 w-96 h-96 rounded-full bg-wine-300/30 pointer-events-none"></div>
+      <div class="absolute top-14 right-1/3 w-44 h-44 rounded-full bg-gilt-300/20 blur-3xl pointer-events-none"></div>
+      <!-- 柔雾动感曲线装饰（呼应专辑封面的红雾剪影） -->
+      <svg class="absolute -bottom-2 right-0 w-full sm:w-3/4 h-44 opacity-20 pointer-events-none" viewBox="0 0 800 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0 155 C 190 55, 390 175, 590 70 C 690 18, 750 40, 800 18 L 800 180 L 0 180 Z" fill="url(#mistWave)" />
+        <defs>
+          <linearGradient id="mistWave" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fcfaf7" stop-opacity="0.06"/>
+            <stop offset="0.5" stop-color="#f5e1e1" stop-opacity="0.65"/>
+            <stop offset="1" stop-color="#fcfaf7" stop-opacity="0.88"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <div id="yesungSpotlightContent" class="relative z-10 p-6 sm:p-8 lg:p-10 space-y-7"></div>
+    </section>
+
+    <!-- 自动抓取最新动态 Feed 区块 -->
+    <section id="live-feed-section" class="frost-paper rounded-[24px] shadow-gallery p-5 sm:p-7 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-archival-500 to-archival-600 text-linen-50 flex items-center justify-center shadow-sm shrink-0">
+            <i data-lucide="rss" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-ink-900">最新自动聚合动态（新闻 &amp; 官方 YouTube）</h2>
+            <p class="text-xs text-ink-600 mt-0.5">由 <code>scripts/fetch_updates.py</code> 每日自动抓取去重，按发布时间倒序排列</p>
+          </div>
+        </div>
+        <span id="liveFeedCountBadge" class="self-start sm:self-auto px-3.5 py-1 rounded-full text-xs font-bold bg-archival-50 text-archival-600 border border-archival-200">0 条</span>
+      </div>
+      <div class="gallery-divider"></div>
+      <div id="liveFeedGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+    </section>
+
+    <!-- Super Junior 团体区块 -->
+    <section id="group-section" data-categories="music tour" class="frost-paper rounded-[24px] shadow-gallery p-5 sm:p-7 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl crest-mark text-linen-50 flex items-center justify-center font-serif font-bold text-lg shrink-0">SJ</div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h2 class="text-xl font-extrabold text-ink-900">Super Junior 团体 2026 动态</h2>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-wine-50 text-wine-700 border border-wine-200">出道 20–21 周年</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-600 mt-0.5">20 周年世巡《SUPER SHOW 10》与首尔安可《SJ-CORE》收官 · 大型音乐节与年末企划</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="https://www.youtube.com/@SUPERJUNIOR" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-wine-50 text-wine-700 border border-wine-200 hover:bg-wine-100 transition"><i data-lucide="youtube" class="w-3.5 h-3.5"></i>YouTube</a>
+          <a href="https://www.instagram.com/superjunior/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition"><i data-lucide="instagram" class="w-3.5 h-3.5"></i>Instagram</a>
+          <a href="https://x.com/SJofficial" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-200/70 text-ink-800 border border-linen-300 hover:bg-linen-200 transition"><i data-lucide="at-sign" class="w-3.5 h-3.5"></i>X</a>
+          <a href="https://weverse.io/superjunior/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-archival-50 text-archival-600 border border-archival-200 hover:bg-archival-100 transition"><i data-lucide="megaphone" class="w-3.5 h-3.5"></i>Weverse</a>
+          <a href="https://superjunior-jp.net/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-ink-700 border border-linen-300 hover:bg-linen-100 transition"><i data-lucide="globe" class="w-3.5 h-3.5"></i>日本官网</a>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+      <div id="groupHighlightsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- 9 位现役成员分区 -->
+    <section id="members-section" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 px-1">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-ink-900">现役 9 位成员个人档案与官方频道</h2>
+          <p class="text-xs sm:text-sm text-ink-600 mt-0.5">延续暖宣纸画廊基调，为每位成员定制柔和矿物/复古色点缀。</p>
+        </div>
+        <span class="text-xs font-semibold text-wine-700 bg-white border border-linen-300 px-3.5 py-1 rounded-full shadow-sm self-start sm:self-auto">共 9 位成员 · 典藏配色</span>
+      </div>
+      <div id="membersGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- localStorage 个人备忘录 & 行程收藏面板 -->
+    <section id="memo-section" class="frost-paper rounded-[24px] shadow-gallery p-5 sm:p-7 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-wine-600 to-wine-400 text-linen-50 flex items-center justify-center shadow-btn shrink-0">
+            <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="text-xl font-extrabold text-ink-900">我的追星备忘录与收藏行程</h2>
+            <p class="text-xs text-ink-600 mt-0.5">数据仅保存在当前浏览器 localStorage 中，不会上传到 GitHub。</p>
+          </div>
+        </div>
+        <button id="clearAllMemoBtn" type="button" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold text-wine-700 bg-wine-50 hover:bg-wine-100 border border-wine-200 transition">
+          <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>清空全部记录
+        </button>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <div id="confirmClearBar" class="hidden rounded-2xl bg-wine-50 border border-wine-200 px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-wine-900">
+        <span>确定要清空所有本地笔记和已收藏行程吗？此操作无法撤销。</span>
+        <div class="flex items-center gap-2">
+          <button id="cancelClearBtn" type="button" class="px-3.5 py-1 rounded-full bg-white border border-linen-300 text-ink-700 font-medium hover:bg-linen-100">取消</button>
+          <button id="confirmClearYesBtn" type="button" class="px-3.5 py-1 rounded-full bg-wine-700 text-linen-50 font-semibold hover:bg-wine-800">确认清空</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 space-y-3">
+          <h3 class="text-sm font-bold text-ink-800 flex items-center gap-1.5">
+            <i data-lucide="bookmark" class="w-4 h-4 text-wine-600"></i>
+            已收藏行程 (<span id="savedEventsCount">0</span>)
+          </h3>
+          <div id="savedEventsList" class="space-y-2.5 max-h-80 overflow-y-auto pr-1"></div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <form id="memoForm" class="rounded-2xl bg-gradient-to-br from-wine-50/60 via-white to-linen-100/70 border border-linen-300 p-4 space-y-3 shadow-sm">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="memoMember" class="block text-xs font-semibold text-ink-600 mb-1">关联成员</label>
+                <select id="memoMember" class="w-full rounded-xl bg-white border border-linen-300 px-3 py-2 text-sm text-ink-800 focus:outline-none focus:ring-2 focus:ring-wine-300/60">
+                  <option value="艺声">★ 艺声 (Yesung)</option>
+                  <option value="Super Junior 团体">Super Junior 团体</option>
+                  <option value="利特">利特 (Leeteuk)</option>
+                  <option value="希澈">希澈 (Heechul)</option>
+                  <option value="神童">神童 (Shindong)</option>
+                  <option value="银赫">银赫 (Eunhyuk)</option>
+                  <option value="东海">东海 (Donghae)</option>
+                  <option value="始源">始源 (Siwon)</option>
+                  <option value="厉旭">厉旭 (Ryeowook)</option>
+                  <option value="圭贤">圭贤 (Kyuhyun)</option>
+                </select>
+              </div>
+              <div>
+                <label for="memoTag" class="block text-xs font-semibold text-ink-600 mb-1">记录类型</label>
+                <select id="memoTag" class="w-full rounded-xl bg-white border border-linen-300 px-3 py-2 text-sm text-ink-800 focus:outline-none focus:ring-2 focus:ring-wine-300/60">
+                  <option value="追星记录">追星记录</option>
+                  <option value="抢票提醒">抢票提醒</option>
+                  <option value="物料补档">物料补档</option>
+                  <option value="专辑回购">专辑回购</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="memoText" class="block text-xs font-semibold text-ink-600 mb-1">备忘内容</label>
+              <textarea id="memoText" rows="2" placeholder="例如：12/25 桃园场记得带应援棒；关注 D&E 1/4 正规二辑发行..." class="w-full rounded-xl bg-white border border-linen-300 px-3 py-2 text-sm text-ink-800 focus:outline-none focus:ring-2 focus:ring-wine-300/60 resize-none"></textarea>
+            </div>
+            <div class="flex justify-end">
+              <button type="submit" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-sm font-semibold text-linen-50 bg-gradient-to-r from-wine-700 to-wine-500 hover:brightness-105 transition shadow-btn">
+                <i data-lucide="plus" class="w-4 h-4"></i>保存备忘
+              </button>
+            </div>
+          </form>
+
+          <div class="space-y-2.5">
+            <h3 class="text-sm font-bold text-ink-800 flex items-center gap-1.5">
+              <i data-lucide="list-checks" class="w-4 h-4 text-wine-600"></i>
+              我的笔记 (<span id="memoNotesCount">0</span>)
+            </h3>
+            <div id="memoNotesList" class="space-y-2.5 max-h-64 overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pb-10 pt-2 text-center text-xs text-ink-600 space-y-1.5">
+      <p class="font-semibold text-wine-800/90">Super Junior 2026 自动追踪仪表盘 · Inspired by YESUNG《Where We Are》</p>
+      <p>GitHub Pages + GitHub Actions 自动更新 · Instagram / X 帖文因平台限制保留官方直达链接；新闻与 YouTube 由公开 RSS 每日更新。</p>
+    </footer>
+  </main>
+
+  <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-wine-900/95 text-linen-50 text-xs sm:text-sm font-medium shadow-hero flex items-center gap-2 toast-enter">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-gilt-300"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    // ========= 0. 灵感源自《Where We Are》的 9 位成员复古/矿物柔和色板 =========
+    const MEMBER_THEMES = {
+      yesung:   { stripe: 'linear-gradient(90deg, #6b1c22, #be6468, #dfba65)', avatar: 'linear-gradient(135deg, #6b1c22 0%, #9e3138 68%, #c97f7d 100%)', border: '#e3b8b8', borderHover: '#c89b3c', shadow: 'rgba(132, 36, 43, 0.22)', shadowHover: 'rgba(132, 36, 43, 0.34)', pillBg: '#fbf3f3', pillText: '#7d2229', pillBorder: '#eac4c4', bullet: '#9e3138' },
+      leeteuk:  { stripe: 'linear-gradient(90deg, #b47b2b, #e2c07d)', avatar: 'linear-gradient(135deg, #a66f24 0%, #d4a656 100%)', border: '#ead9b8', borderHover: '#d4a656', shadow: 'rgba(166, 111, 36, 0.16)', shadowHover: 'rgba(166, 111, 36, 0.28)', pillBg: '#fcf6e9', pillText: '#8a5a18', pillBorder: '#ead9b8', bullet: '#b47b2b' },
+      heechul:  { stripe: 'linear-gradient(90deg, #8b3d62, #d49bb6)', avatar: 'linear-gradient(135deg, #7f3558 0%, #c0789b 100%)', border: '#e7cbd8', borderHover: '#c0789b', shadow: 'rgba(139, 61, 98, 0.15)', shadowHover: 'rgba(139, 61, 98, 0.28)', pillBg: '#f9eff3', pillText: '#7f3558', pillBorder: '#e7cbd8', bullet: '#8b3d62' },
+      shindong: { stripe: 'linear-gradient(90deg, #4d7257, #9db9a4)', avatar: 'linear-gradient(135deg, #466950 0%, #7f9f88 100%)', border: '#cbd9ce', borderHover: '#7f9f88', shadow: 'rgba(77, 114, 87, 0.15)', shadowHover: 'rgba(77, 114, 87, 0.26)', pillBg: '#eff4f0', pillText: '#3f5f48', pillBorder: '#cbd9ce', bullet: '#4d7257' },
+      eunhyuk:  { stripe: 'linear-gradient(90deg, #b4533c, #e09c8a)', avatar: 'linear-gradient(135deg, #a64a34 0%, #d4826d 100%)', border: '#ecd0c8', borderHover: '#d4826d', shadow: 'rgba(180, 83, 60, 0.16)', shadowHover: 'rgba(180, 83, 60, 0.28)', pillBg: '#fbf1ee', pillText: '#943e29', pillBorder: '#ecd0c8', bullet: '#b4533c' },
+      donghae:  { stripe: 'linear-gradient(90deg, #536f87, #9bb2c5)', avatar: 'linear-gradient(135deg, #4c677d 0%, #839eb5 100%)', border: '#c7d5e2', borderHover: '#839eb5', shadow: 'rgba(83, 111, 135, 0.16)', shadowHover: 'rgba(83, 111, 135, 0.28)', pillBg: '#f2f5f8', pillText: '#455f75', pillBorder: '#c7d5e2', bullet: '#536f87' },
+      siwon:    { stripe: 'linear-gradient(90deg, #4a3e39, #9a8b83)', avatar: 'linear-gradient(135deg, #3f3530 0%, #7d6e66 100%)', border: '#d8d0cb', borderHover: '#9a8b83', shadow: 'rgba(74, 62, 57, 0.14)', shadowHover: 'rgba(74, 62, 57, 0.26)', pillBg: '#f4f1ee', pillText: '#423732', pillBorder: '#d8d0cb', bullet: '#4a3e39' },
+      ryeowook: { stripe: 'linear-gradient(90deg, #7a567e, #c3a6c7)', avatar: 'linear-gradient(135deg, #6e4c72 0%, #ab8ab0 100%)', border: '#e1d3e3', borderHover: '#ab8ab0', shadow: 'rgba(122, 86, 126, 0.15)', shadowHover: 'rgba(122, 86, 126, 0.26)', pillBg: '#f6f0f7', pillText: '#66456a', pillBorder: '#e1d3e3', bullet: '#7a567e' },
+      kyuhyun:  { stripe: 'linear-gradient(90deg, #6b3a3a, #b88888)', avatar: 'linear-gradient(135deg, #5d3030 0%, #9b6a6a 100%)', border: '#e0cccc', borderHover: '#b88888', shadow: 'rgba(107, 58, 58, 0.16)', shadowHover: 'rgba(107, 58, 58, 0.28)', pillBg: '#f8f0f0', pillText: '#5d3030', pillBorder: '#e0cccc', bullet: '#6b3a3a' }
+    };
+
+    // ========= 1. 内置回退快照（与 data/updates.json 一致，用于本地预览） =========
+    const FALLBACK_DATA = {
+      snapshot_date: "2026-12-22",
+      last_updated_utc: "2026-12-22T07:00:00Z",
+      last_updated_cst: "2026-12-22 15:00 CST",
+      yesung_spotlight: {
+        name: "艺声",
+        en: "YESUNG · 예성",
+        summary: "2026 年是艺声个人出道十周年的里程碑之年，韩语与日语双线发行正规二辑，并开启横跨韩国、东南亚、港澳台及日本的十周年个人亚巡《ABOUT THE THINGS WE CALLED ORDINARY》；个人 YouTube《예세이 Yessay》及国家遗产频道合作企划同步稳定更新。",
+        album_kr: {
+          title: "Where We Are",
+          date: "2026-10-06",
+          label: "SM Entertainment",
+          meta: "12 曲 / 42 分钟 · 主打《Pedazos》",
+          note: "先行曲《Winds of Time》于 2026-09-28 公开 MV。",
+          url: "https://music.apple.com/jp/album/where-we-are-the-2nd-album/6815077037?l=en-US",
+          tracks: [
+            "Winds of Time (先行曲)", "Pedazos (主打)", "Lonely Night", "순정만화 (And then, Tomorrow)",
+            "춤춰 (Let's Dance)", "시간은 우리 편 (Time Will Heal)", "まただよ (MATADAYO)", "여전히 영원히 (靑春)",
+            "Ordinary Miracles", "여우비 (The Rain Between Us)", "숲 (The Forest Dwellers)", "After the Dream (梦屿)"
+          ]
+        },
+        album_jp: {
+          title: "Waiting for the Time to Bloom",
+          date: "2026-05-27",
+          meta: "日语正规二辑 · 10 首新曲",
+          note: "融合摇滚、迪斯科与乡村流行等多元曲风，同步举办日本线下特典会与巡演场馆 Meet & Greet。",
+          url: "https://superjunior-jp.net/en/news/detail.php?id=1132549"
+        },
+        tour_asia: [
+          { id: "ys-seoul-2026", member: "艺声", date: "2026-10-16 ~ 10-18", title: "首尔 · KBS Arena", status: "已结束", note: "含加场，10/17–18 同步线上 Beyond LIVE / Weverse" },
+          { id: "ys-kl-2026", member: "艺声", date: "2026-11-07", title: "吉隆坡 · Zepp Kuala Lumpur", status: "已结束", note: "十周年亚巡马来西亚站" },
+          { id: "ys-macau-2026", member: "艺声", date: "2026-11-14 ~ 11-15", title: "澳门 · 百老汇舞台 Broadway Theatre", status: "已结束", note: "因人气火爆加开 11/15 场次" },
+          { id: "ys-kh-2026", member: "艺声", date: "2026-11-29", title: "高雄 · 高雄流行音乐中心", status: "已结束", note: "十周年亚巡高雄站" },
+          { id: "ys-sg-2026", member: "艺声", date: "2026-12-05", title: "新加坡 · The Theatre at Mediacorp", status: "已结束", note: "十周年亚巡新加坡站" },
+          { id: "ys-hk-2026", member: "艺声", date: "2026-12-19", title: "香港 · Go Park AXA Dreamland", status: "已结束", note: "近期已圆满落幕" },
+          { id: "ys-tw-2026", member: "艺声", date: "2026-12-25 ~ 12-26", title: "桃园 · 国立体育大学体育馆 (林口)", status: "即将举行", note: "圣诞档连开两场" },
+          { id: "ys-yokohama-2027", member: "艺声", date: "2027-02-12 ~ 02-13", title: "横滨 · Yokohama Buntai", status: "已官宣", note: "十周年亚巡日本收官两场" }
+        ],
+        tour_jp: [
+          { date: "2026-05-05 ~ 05-06", city: "大阪 · Grand Cube Osaka" },
+          { date: "2026-05-09", city: "爱知 · Niterra Forest Hall" },
+          { date: "2026-05-29 ~ 05-30", city: "东京 · TACHIKAWA STAGE GARDEN" }
+        ],
+        links: [
+          { label: "YouTube 官方频道", url: "https://www.youtube.com/@YESUNG_official", icon: "youtube" },
+          { label: "IG @yesung1106", url: "https://www.instagram.com/yesung1106/", icon: "instagram" },
+          { label: "IG @yesung_smtown", url: "https://www.instagram.com/yesung_smtown/", icon: "badge-check" },
+          { label: "X @shfly3424", url: "https://twitter.com/shfly3424", icon: "at-sign" },
+          { label: "Weverse 公告", url: "https://weverse.io/superjunior/", icon: "megaphone" }
+        ]
+      },
+      group_highlights: [
+        { tag: "20 周年世巡收官", title: "《SUPER SHOW 10》&《SJ-CORE》", desc: "关联专辑《Super Junior25》，总计 33 场（2025-08-22 ~ 2026-04-05）。2026 年完成新加坡、澳门、吉隆坡、高雄、埼玉巨蛋、胡志明市，并以首尔 KSPO DOME 360° 舞台安可《SJ-CORE》(4/3–5) 落幕。", link_label: "查看首尔安可资料", url: "https://world.nol.com/en/content/festas/019be30c-3c75-7198-91ed-0e4de83fbb4e" },
+        { tag: "音乐节与团体舞台", title: "2026 高雄 Park Music Festival", desc: "团体及成员参与大型海外音乐节舞台；官方 YouTube 频道于 2026 年 12 月发布幕后花絮《2026 KAOHSIUNG PARK MUSIC FESTIVAL BEHIND》。", link_label: "前往官方频道观看", url: "https://www.youtube.com/@SUPERJUNIOR" },
+        { tag: "年末企划与新小分队", title: "2027 Season's Greetings & 83z", desc: "官方已公开 2027 SUPER JUNIOR SEASON'S GREETINGS 预告；2026 年新小分队 SUPER JUNIOR-83z（利特 & 希澈）正式出道，D&E 亦启动 15 周年正规二辑预热。", link_label: "查看 Weverse 周边", url: "https://shop.weverse.io/" }
+      ],
+      members: [
+        { id: "yesung", anchor: "member-yesung", name: "艺声", en: "YESUNG · 예성", badge: "TOP PRIORITY · 主唱", isPriority: true, initials: "YS", unit: "K.R.Y. / H", categories: ["yesung", "music", "tour", "variety"], focus: "个人出道十周年里程碑年，完成韩日双正规专辑发行并开展 8 城个人亚巡；个人 YouTube《예세이 Yessay》及文化企划稳定更新。", works: ["韩语正规二辑《Where We Are》（2026-10-06，12 曲，主打《Pedazos》）", "日语正规二辑《Waiting for the Time to Bloom》（2026-05-27，10 曲）", "《예세이 Yessay》EP.84–85 及国家遗产频道合作 EP.27–28"], events: [{ id: "ys-card-tw", date: "2026-12-25 ~ 26", title: "十周年亚巡桃园场 (林口体育馆)", status: "即将举行" }, { id: "ys-card-jp", date: "2027-02-12 ~ 13", title: "十周年亚巡横滨场 (Yokohama Buntai)", status: "已官宣" }], links: [{ label: "YouTube", url: "https://www.youtube.com/@YESUNG_official", icon: "youtube" }, { label: "IG 主号", url: "https://www.instagram.com/yesung1106/", icon: "instagram" }, { label: "X", url: "https://twitter.com/shfly3424", icon: "at-sign" }], extraAction: { label: "回到顶部艺声专题", href: "#yesung-spotlight" } },
+        { id: "leeteuk", anchor: "member-leeteuk", name: "利特", en: "LEETEUK · 이특", badge: "队长 · 83z", initials: "LT", unit: "83z / L.S.S. / T / H", categories: ["music", "variety", "tour"], focus: "2026 年 4 月官宣与希澈组成新双人小分队 SUPER JUNIOR-83z 并发行迷你一辑、开展巡演；同时活跃于韩台日多档综艺与主持。", works: ["SUPER JUNIOR-83z 首张迷你专辑《너를 위한 약속 (Promise)》", "ENA 埃及旅行生存综艺《The Prince and the Pauper》（2026-07-27 首播，Disney+ 同步）", "日本旅综《Leeteuk no Hitori Tabi: Fuyu no Okinawa》& 台韩合作《Hakka Kitchen》"], events: [{ id: "lt-83z-tour", date: "2026-07-24 ~ 26", title: "83z Fancon Tour [1983] 首尔场及亚洲多城", status: "已结束" }, { id: "lt-tv", date: "2026 年下半年", title: "个人 YouTube 直播与主持行程持续更新", status: "进行中" }], links: [{ label: "YouTube", url: "https://www.youtube.com/@LEETEUK0701", icon: "youtube" }, { label: "IG", url: "https://www.instagram.com/xxteukxx/", icon: "instagram" }, { label: "X", url: "https://x.com/special1004", icon: "at-sign" }] },
+        { id: "heechul", anchor: "member-heechul", name: "希澈", en: "HEECHUL · 희철", badge: "83z · 综艺担当", initials: "HC", unit: "83z / T", categories: ["music", "variety", "tour"], focus: "以新小分队 SUPER JUNIOR-83z 与利特回归音乐舞台并完成多场 Fancon；继续稳坐韩综《我家的熊孩子》《认识的哥哥》固定阵容。", works: ["SUPER JUNIOR-83z 首张迷你专辑《너를 위한 약속 (Promise)》", "SBS《我家的熊孩子 (My Little Old Boy)》持续出演（含 2026-11 EP.518）", "JTBC《认识的哥哥 (Knowing Bros)》固定录制"], events: [{ id: "hc-83z-tour", date: "2026-07-24 ~ 26", title: "2026 SUPER JUNIOR-83z FANCON [1983]", status: "已结束" }, { id: "hc-variety", date: "每周固定播出", title: "韩综固定录制与 83z 衍生内容更新", status: "进行中" }], links: [{ label: "IG", url: "https://www.instagram.com/heenim/", icon: "instagram" }, { label: "SJ YouTube", url: "https://www.youtube.com/@SUPERJUNIOR", icon: "youtube" }, { label: "Weverse", url: "https://weverse.io/superjunior/", icon: "megaphone" }] },
+        { id: "shindong", anchor: "member-shindong", name: "神童", en: "SHINDONG · 신동", badge: "综艺 · 导演", initials: "SD", unit: "L.S.S. / T / H", categories: ["variety", "tour"], focus: "深耕韩综、科技数码跨界与视频制作；2026 年夏季以减重 37kg 的新形象亮相埃及外景生存旅行综艺《The Prince and the Pauper》。", works: ["ENA 生存旅综《The Prince and the Pauper》（与利特、NCT Johnny 等出演）", "2026-01 拉斯维加斯 CES 2026 三星电子《The First Look》受邀出席", "个人频道《신동댕동 Shindongdengdong》持续产出"], events: [{ id: "sd-ces", date: "2026-01", title: "CES 2026 拉斯维加斯科技展活动", status: "已结束" }, { id: "sd-show", date: "2026-07-27 起", title: "《The Prince and the Pauper》共 8 期播出", status: "已播出" }], links: [{ label: "IG", url: "https://www.instagram.com/earlyboysd/", icon: "instagram" }, { label: "X", url: "https://x.com/ShinsFriends", icon: "at-sign" }, { label: "SJ YouTube", url: "https://www.youtube.com/@SUPERJUNIOR", icon: "youtube" }] },
+        { id: "eunhyuk", anchor: "member-eunhyuk", name: "银赫", en: "EUNHYUK · 은혁", badge: "D&E · 主舞", initials: "EH", unit: "D&E / T / H / M", categories: ["music", "tour"], focus: "2026 上半年举办个人 Fancon《be:WARE OF THE RABBIT》；年底全力投入 D&E 15 周年正规二辑回归及 2027 跨年企划。", works: ["D&E 15 周年正规二辑先行曲《FACE CHECK》（2026-12-16 公开）", "《COSMOPOLITAN》2026 年 11 月号封面（D&E 及个人版）", "AAA 2026 颁奖礼 D&E 特别舞台演出"], events: [{ id: "eh-fancon", date: "2026-04-11 / 18–19", title: "个人 Fancon《be:WARE OF THE RABBIT》东京/澳门/香港", status: "已结束" }, { id: "eh-dne-cb", date: "2027-01-04", title: "SUPER JUNIOR-D&E 正规二辑正式发行", status: "即将举行" }], links: [{ label: "IG", url: "https://www.instagram.com/be4eunhyuk/", icon: "instagram" }, { label: "X", url: "https://x.com/AllRiseSilver", icon: "at-sign" }, { label: "D&E YT", url: "https://www.youtube.com/@SUPERJUNIORDnE", icon: "youtube" }] },
+        { id: "donghae", anchor: "member-donghae", name: "东海", en: "DONGHAE · 동해", badge: "D&E · 创作", initials: "DH", unit: "D&E / M", categories: ["music", "tour"], focus: "2026 年实现重大个人突破，发行个人首张正规专辑《ALIVE》并完成亚洲多城首巡及首尔/香港安可；年底携 D&E 迎 15 周年回归。", works: ["个人首张正规专辑《ALIVE》（2026-04-20，13 曲，含 Jay Park & Tablo 合作）", "D&E 15 周年正规二辑先行曲《FACE CHECK》（2026-12-16 公开）", "《COSMOPOLITAN》2026 年 11 月号封面 & 2027 SG《Eau de Parfum》"], events: [{ id: "dh-alive-encore", date: "2026-09-04 ~ 06 / 10-24", title: "个人巡演 [ALIVE] 首尔 & 香港安可场", status: "已结束" }, { id: "dh-dne-cb", date: "2027-01-04", title: "SUPER JUNIOR-D&E 正规二辑正式发行", status: "即将举行" }], links: [{ label: "IG", url: "https://www.instagram.com/leedonghae/", icon: "instagram" }, { label: "X", url: "https://x.com/donghae861015", icon: "at-sign" }, { label: "Apple Music", url: "https://music.apple.com/us/album/alive/1893249612", icon: "music" }] },
+        { id: "siwon", anchor: "member-siwon", name: "始源", en: "SIWON · 시원", badge: "影视 · 演员", initials: "SW", unit: "L.S.S. / M", categories: ["acting", "tour"], focus: "2026 年重心放在影视作品宣传与国际演艺活动，涵盖 Netflix 热门续作剧集与院线电影主演。", works: ["Netflix 剧集《猎犬 2 (Bloodhounds Season 2)》（饰 Hong Min-beom）", "主演电影《Ugly Duckling Ms. Maeng》（2026-10-19 发布会，10-28 上映）"], events: [{ id: "sw-movie", date: "2026-10-28", title: "电影《Ugly Duckling Ms. Maeng》正式上映", status: "已上映" }, { id: "sw-netflix", date: "2026 年公开", title: "Netflix《猎犬 2》角色资讯与宣传", status: "已发布" }], links: [{ label: "IG", url: "https://www.instagram.com/siwonchoi/", icon: "instagram" }, { label: "X", url: "https://x.com/siwonchoi", icon: "at-sign" }, { label: "SJ YouTube", url: "https://www.youtube.com/@SUPERJUNIOR", icon: "youtube" }] },
+        { id: "ryeowook", anchor: "member-ryeowook", name: "厉旭", en: "RYEOWOOK · 려욱", badge: "K.R.Y. · 主唱", initials: "RW", unit: "K.R.Y. / M", categories: ["music", "tour"], focus: "2026 年韩日个人音乐作品高产，下半年陆续在日本举办特别现场及韩国个人小剧场系列演唱会《Agit Concert》。", works: ["韩语单曲专辑《Runaway》（2026-06-23 发行）", "日本第 3 张单曲《僕のほし / Boku no Hoshi》（2026-08-05 发行）", "《Special Live 2026 ～紺碧～》舞台系列花絮"], events: [{ id: "rw-agit", date: "2026-11-27 ~ 11-28", title: "个人演唱会《AGIT CONCERT : 2026 Rucky draW》", status: "已结束" }, { id: "rw-yt", date: "2026-12-16 更新", title: "《Rucky draW》幕后花絮 EP.1 上线", status: "已发布" }], links: [{ label: "IG", url: "https://www.instagram.com/ryeo9ook/", icon: "instagram" }, { label: "X", url: "https://x.com/9ryeong9", icon: "at-sign" }, { label: "日本官网", url: "https://superjunior-jp.net/news/detail.php?id=1134131", icon: "globe" }] },
+        { id: "kyuhyun", anchor: "member-kyuhyun", name: "圭贤", en: "KYUHYUN · 규현", badge: "K.R.Y. · 音乐剧", initials: "KH", unit: "K.R.Y. / M（Antenna）", categories: ["music", "acting", "tour"], focus: "年末携新 EP《CONTINUE》强势回归并开启 7 城亚巡；2026 全年兼顾大型音乐剧、20 周年见面会及户外音乐节。", works: ["新 EP《CONTINUE》（2026-11-11，5 曲，主打《약속 (Promise)》；NEXT ver. 12/24 发售）", "音乐剧《死亡笔记 (Death Note)》&《弗兰肯斯坦音乐会版》", "20 周年见面会《Hotel 203》、高雄 Park Music Festival & NOL Festival 2026"], events: [{ id: "kh-seoul", date: "2026-12-18 ~ 12-20", title: "亚巡《CONTINUE》首尔奖忠体育馆 3 场", status: "已结束" }, { id: "kh-asia", date: "2027-01-09 ~ 03-28", title: "亚巡曼谷/香港/东京/台北/神户/高雄站", status: "即将举行" }], links: [{ label: "IG", url: "https://www.instagram.com/gyuram88/", icon: "instagram" }, { label: "X", url: "https://x.com/GaemGyu", icon: "at-sign" }, { label: "Apple Music", url: "https://music.apple.com/us/album/continue-ep/6831071726", icon: "music" }] }
+      ],
+      live_updates: [
+        { id: "seed_kh_tour", member: "圭贤", title: "圭贤于首尔奖忠体育馆开启 7 城亚洲巡演《CONTINUE》", url: "https://www.allkpop.com/article/2026/12/kyuhyun-kicks-off-asia-tour-continue-in-seoul-as-dance-challenge-medley-sparks-debate", source: "allkpop", platform: "news", published_at: "2026-12-20T12:00:00Z", categories: ["music", "tour"] },
+        { id: "seed_rw_agit_ep1", member: "厉旭", title: "RYEOWOOK'S AGIT CONCERT : 2026 Rucky draW EP.1 幕后公开", url: "https://www.youtube.com/watch?v=iXpdJGabIh8", source: "SUPER JUNIOR / RYEOWOOK Official", platform: "youtube", published_at: "2026-12-16T09:00:00Z", categories: ["tour", "variety"] },
+        { id: "seed_dne_2nd_full", member: "银赫 & 东海 (D&E)", title: "SUPER JUNIOR-D&E 官宣 15 周年正规二辑（2027-01-04 发行），先行曲《FACE CHECK》12/16 公开", url: "https://www.allkpop.com/article/2026/12/super-junior-de-announces-the-release-of-their-second-full-length-album-commemorating-their-15th-anniversary", source: "allkpop", platform: "news", published_at: "2026-12-12T06:00:00Z", categories: ["music"] },
+        { id: "seed_ys_where_we_are_5", member: "艺声", title: "WHERE WE ARE : ABOUT THE ORDINARY #5（艺声官方幕后记录）", url: "https://www.youtube.com/watch?v=oA7sm-erwUU", source: "YESUNG Official (YouTube)", platform: "youtube", published_at: "2026-11-23T09:00:00Z", categories: ["yesung", "variety", "tour"] },
+        { id: "seed_hc_mlob", member: "希澈", title: "希澈出演《我家的熊孩子 (My Little Old Boy)》EP.518", url: "https://www.youtube.com/watch?v=p2sAQcFAAKE", source: "KOCOWA TV (YouTube)", platform: "youtube", published_at: "2026-11-14T08:00:00Z", categories: ["variety"] },
+        { id: "seed_ys_stage_recap", member: "艺声", title: "2026 YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY Stage Recap", url: "https://www.youtube.com/watch?v=NBfjUfvlur0", source: "YESUNG Official (YouTube)", platform: "youtube", published_at: "2026-11-03T09:00:00Z", categories: ["yesung", "tour"] },
+        { id: "seed_sw_movie", member: "始源", title: "崔始源主演电影《Ugly Duckling Ms. Maeng》发布会视频", url: "https://www.youtube.com/watch?v=18AY8myQp5c", source: "YouTube", platform: "youtube", published_at: "2026-10-19T06:00:00Z", categories: ["acting"] },
+        { id: "seed_sd_lt_pauper", member: "神童", title: "神童与利特出演 ENA 埃及生存旅综《The Prince and the Pauper》", url: "https://www.chosun.com/english/kpop-culture-en/2026/08/17/DH7FLZXBLNBGFH5NLVKD4HWMS4/", source: "Chosun Ilbo", platform: "news", published_at: "2026-08-17T02:05:00Z", categories: ["variety"] }
+      ]
+    };
+
+    // ========= 2. 状态 =========
+    const STORAGE_KEY_SAVED = 'sj2026_saved_events_v1';
+    const STORAGE_KEY_NOTES = 'sj2026_memo_notes_v1';
+
+    let appData = FALLBACK_DATA;
+    let allEventsMap = {};
+    let currentFilter = 'all';
+    let currentQuery = '';
+    let savedEventIds = [];
+    let memoNotes = [];
+
+    function rebuildEventsMap() {
+      allEventsMap = {};
+      const ysTour = (appData.yesung_spotlight && appData.yesung_spotlight.tour_asia) || [];
+      ysTour.forEach(e => { allEventsMap[e.id] = { id: e.id, member: e.member || '艺声', date: e.date, title: e.title, status: e.status }; });
+      (appData.members || []).forEach(m => {
+        (m.events || []).forEach(e => {
+          allEventsMap[e.id] = { id: e.id, member: m.name, date: e.date, title: e.title, status: e.status };
+        });
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function formatDateShort(iso) {
+      if (!iso) return '近期';
+      try {
+        const d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return iso.slice(0, 10);
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      } catch (e) {
+        return iso.slice(0, 10);
+      }
+    }
+
+    function loadStorage() {
+      try {
+        savedEventIds = JSON.parse(localStorage.getItem(STORAGE_KEY_SAVED) || '[]');
+        memoNotes = JSON.parse(localStorage.getItem(STORAGE_KEY_NOTES) || '[]');
+        if (!Array.isArray(savedEventIds)) savedEventIds = [];
+        if (!Array.isArray(memoNotes)) memoNotes = [];
+      } catch (e) {
+        savedEventIds = [];
+        memoNotes = [];
+      }
+    }
+
+    function persistStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY_SAVED, JSON.stringify(savedEventIds));
+        localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(memoNotes));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+    }
+
+    function statusBadgeClass(status, darkBg = false) {
+      if (status === '即将举行') return darkBg ? 'gilt-badge font-bold' : 'bg-amber-50 text-amber-800 border border-amber-200 font-semibold';
+      if (status === '已官宣') return darkBg ? 'bg-archival-400/40 text-linen-50 border border-linen-50/35' : 'bg-archival-50 text-archival-600 border border-archival-200';
+      if (['进行中', '已播出', '已上映', '已发布'].includes(status)) return darkBg ? 'bg-linen-50/25 text-linen-50 border border-linen-50/35' : 'bg-emerald-50 text-emerald-700 border border-emerald-200';
+      return darkBg ? 'bg-linen-50/15 text-wine-100 border border-linen-50/20' : 'bg-linen-200/70 text-ink-600';
+    }
+
+    function categoryLabel(cat) {
+      const map = { yesung: '★ 艺声', music: '音乐', variety: '综艺与电台', acting: '影视与音乐剧', tour: '巡演与活动' };
+      return map[cat] || cat;
+    }
+
+    // ========= 3. 渲染 =========
+    function renderHeaderMeta(isLiveFetch) {
+      const stamp = appData.last_updated_cst || appData.last_updated_utc || appData.snapshot_date || '2026-12-22';
+      document.getElementById('lastUpdatedBadge').innerHTML = `<i data-lucide="refresh-cw" class="w-3 h-3 text-wine-500"></i><span>${escapeHtml(stamp)}</span>`;
+      document.getElementById('statusBannerText').innerHTML = isLiveFetch
+        ? `已成功从 <code>./data/updates.json</code> 加载最新数据（最后更新：<strong>${escapeHtml(stamp)}</strong>）。Instagram / X 帖文因平台限制不自动抓取，请点击各成员官方链接实时查看。`
+        : `当前展示为预置核实快照（<strong>${escapeHtml(stamp)}</strong>）。部署到 GitHub Pages 后，页面将自动读取由 GitHub Actions 每日更新的 <code>./data/updates.json</code>。`;
+    }
+
+    function renderYesungSpotlight() {
+      const ys = appData.yesung_spotlight || FALLBACK_DATA.yesung_spotlight;
+      const tourHtml = (ys.tour_asia || []).map(ev => {
+        const isSaved = savedEventIds.includes(ev.id);
+        const upcoming = ev.status === '即将举行';
+        return `
+          <div class="rounded-2xl ${upcoming ? 'bg-linen-50/22 border-gilt-300/80 shadow-[0_8px_24px_-12px_rgba(223,186,101,0.5)]' : 'bg-linen-50/12 border-linen-50/24'} border p-3.5 flex items-start justify-between gap-2.5 transition hover:bg-linen-50/20">
+            <div class="min-w-0 space-y-1">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-xs font-bold text-linen-50">${escapeHtml(ev.date)}</span>
+                <span class="px-2 py-0.5 rounded-full text-[11px] leading-none ${statusBadgeClass(ev.status, true)}">${escapeHtml(ev.status)}</span>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-linen-50 truncate">${escapeHtml(ev.title)}</p>
+              <p class="text-[11px] text-wine-100/90 leading-snug">${escapeHtml(ev.note || '')}</p>
+            </div>
+            <button type="button" data-bookmark-id="${escapeHtml(ev.id)}" aria-label="收藏 ${escapeHtml(ev.title)}" class="shrink-0 p-2 rounded-xl border transition ${isSaved ? 'gilt-badge border-gilt-300' : 'bg-linen-50/15 text-linen-50 border-linen-50/30 hover:bg-linen-50/28'}">
+              <i data-lucide="${isSaved ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i>
+            </button>
+          </div>`;
+      }).join('');
+
+      const jpHtml = (ys.tour_jp || []).map(j => `
+        <div class="rounded-xl bg-linen-50/12 p-3 border border-linen-50/22">
+          <p class="font-bold text-linen-50">${escapeHtml(j.date)}</p>
+          <p class="text-wine-100/90 mt-0.5">${escapeHtml(j.city)}</p>
+        </div>`).join('');
+
+      const linkIconTint = {
+        youtube: 'text-wine-600',
+        instagram: 'text-rose-500',
+        'badge-check': 'text-archival-600',
+        'at-sign': 'text-ink-700',
+        megaphone: 'text-amber-600'
+      };
+
+      const linksHtml = (ys.links || []).map(l => `
+        <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-2.5 px-4 py-2.5 rounded-2xl bg-linen-50/95 text-ink-900 font-semibold text-xs sm:text-sm shadow-[0_10px_24px_-12px_rgba(61,19,22,0.45)] hover:bg-white hover:-translate-y-0.5 transition">
+          <span class="inline-flex items-center gap-2"><i data-lucide="${escapeHtml(l.icon)}" class="w-4 h-4 ${linkIconTint[l.icon] || 'text-wine-600'}"></i>${escapeHtml(l.label)}</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-wine-400"></i>
+        </a>`).join('');
+
+      const tracksHtml = (ys.album_kr.tracks || []).map((t, i) => `
+        <li class="flex items-center gap-2 px-2 py-1 rounded-lg bg-linen-50/10">
+          <span class="text-gilt-200 font-bold text-[11px] w-4 text-right shrink-0">${i + 1}</span>
+          <span class="truncate">${escapeHtml(t)}</span>
+        </li>`).join('');
+
+      document.getElementById('yesungSpotlightContent').innerHTML = `
+        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+          <div class="space-y-4 max-w-3xl">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-extrabold tracking-wide gilt-badge">
+                <i data-lucide="crown" class="w-3.5 h-3.5"></i>TOP PRIORITY · 艺声重点专题
+              </span>
+              <span class="inline-flex items-center gap-1 px-3 py-1 rounded-md text-xs font-bold tracking-wide tape-label">
+                WHERE WE ARE · 2026.10.06
+              </span>
+              <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium hero-glass text-linen-50">Solo 10th Anniversary</span>
+            </div>
+
+            <div class="space-y-2">
+              <p class="text-xs uppercase tracking-[0.22em] text-gilt-200 font-semibold">The 2nd Full Album Editorial Palette</p>
+              <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-none flex flex-wrap items-baseline gap-x-4 gap-y-2">
+                <span class="font-serif tracking-wide">${escapeHtml(ys.name)}</span>
+                <span class="text-xl sm:text-2xl lg:text-3xl font-semibold text-wine-100/95 tracking-normal">${escapeHtml(ys.en)}</span>
+              </h2>
+              <p class="text-sm sm:text-base text-linen-50/95 pt-1 leading-relaxed max-w-2xl">${escapeHtml(ys.summary)}</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap lg:flex-col gap-2.5 lg:min-w-[218px] shrink-0">${linksHtml}</div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="hero-glass rounded-2xl p-4 space-y-1.5">
+            <div class="flex items-center justify-between text-wine-100 text-xs font-medium"><span>韩语正规二辑</span><i data-lucide="disc-3" class="w-4 h-4 text-gilt-300"></i></div>
+            <div class="text-lg font-extrabold tracking-tight font-serif">${escapeHtml(ys.album_kr.title)}</div>
+            <p class="text-xs text-linen-50/85">${escapeHtml(ys.album_kr.date)} · ${escapeHtml(ys.album_kr.meta)}</p>
+          </div>
+          <div class="hero-glass rounded-2xl p-4 space-y-1.5">
+            <div class="flex items-center justify-between text-wine-100 text-xs font-medium"><span>日语正规二辑</span><i data-lucide="music" class="w-4 h-4 text-wine-200"></i></div>
+            <div class="text-lg font-extrabold leading-snug">${escapeHtml(ys.album_jp.title)}</div>
+            <p class="text-xs text-linen-50/85">${escapeHtml(ys.album_jp.date)} · ${escapeHtml(ys.album_jp.meta)}</p>
+          </div>
+          <div class="hero-glass rounded-2xl p-4 space-y-1.5">
+            <div class="flex items-center justify-between text-wine-100 text-xs font-medium"><span>十周年个人亚巡</span><i data-lucide="ticket" class="w-4 h-4 text-gilt-300"></i></div>
+            <div class="text-lg font-extrabold">8 城 · 2026–2027</div>
+            <p class="text-xs text-gilt-200 font-semibold">下一站：12/25–26 桃园林口体育馆</p>
+          </div>
+          <div class="hero-glass rounded-2xl p-4 space-y-1.5">
+            <div class="flex items-center justify-between text-wine-100 text-xs font-medium"><span>个人内容频道</span><i data-lucide="tv" class="w-4 h-4 text-wine-200"></i></div>
+            <div class="text-lg font-extrabold">예세이 Yessay</div>
+            <p class="text-xs text-linen-50/85">已接入 YouTube RSS 每日监控</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-5 hero-glass rounded-3xl p-5 flex flex-col gap-4">
+            <h3 class="text-base font-bold flex items-center gap-2"><i data-lucide="album" class="w-4 h-4 text-gilt-300"></i>2026 个人音乐作品详解</h3>
+
+            <div class="rounded-2xl bg-linen-50/12 p-4 space-y-2.5 border border-linen-50/24">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <p class="font-bold text-sm sm:text-base font-serif">《${escapeHtml(ys.album_kr.title)}》韩语正规二辑</p>
+                  <p class="text-xs text-wine-100 mt-0.5">${escapeHtml(ys.album_kr.date)} · ${escapeHtml(ys.album_kr.label)}</p>
+                </div>
+                <a href="${escapeHtml(ys.album_kr.url)}" target="_blank" rel="noopener noreferrer" class="shrink-0 text-xs px-3 py-1.5 rounded-full gilt-badge font-bold hover:brightness-105 transition">试听专辑</a>
+              </div>
+              <p class="text-xs text-linen-50/90 leading-relaxed">${escapeHtml(ys.album_kr.note)}</p>
+              <button id="toggleYesungTracksBtn" type="button" class="inline-flex items-center gap-1.5 text-xs font-bold text-gilt-200 hover:text-white transition">
+                <i data-lucide="list-music" class="w-3.5 h-3.5"></i>
+                <span id="toggleYesungTracksLabel">展开全部 12 首曲目列表</span>
+              </button>
+              <ol id="yesungTracksList" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-2.5 border-t border-linen-50/20 text-xs text-linen-50/95">${tracksHtml}</ol>
+            </div>
+
+            <div class="rounded-2xl bg-linen-50/12 p-4 space-y-2 border border-linen-50/24">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <p class="font-bold text-sm sm:text-base">《${escapeHtml(ys.album_jp.title)}》</p>
+                  <p class="text-xs text-wine-100 mt-0.5">${escapeHtml(ys.album_jp.date)} · ${escapeHtml(ys.album_jp.meta)}</p>
+                </div>
+                <a href="${escapeHtml(ys.album_jp.url)}" target="_blank" rel="noopener noreferrer" class="shrink-0 text-xs px-3 py-1.5 rounded-full bg-linen-50/22 text-linen-50 font-semibold border border-linen-50/30 hover:bg-linen-50/35 transition">官宣详情</a>
+              </div>
+              <p class="text-xs text-linen-50/90 leading-relaxed">${escapeHtml(ys.album_jp.note)}</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 hero-glass rounded-3xl p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-base font-bold flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gilt-300"></i>2026–2027 艺声巡演完整行程表</h3>
+              <span class="text-xs text-wine-100">点击右侧书签即可收藏提醒</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">${tourHtml}</div>
+            <div class="pt-3 border-t border-linen-50/24 space-y-2.5">
+              <p class="text-xs font-bold uppercase tracking-wider text-wine-100">2026 日巡《Waiting for the Time to Bloom》（已圆满结束）</p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">${jpHtml}</div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const toggleBtn = document.getElementById('toggleYesungTracksBtn');
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          const list = document.getElementById('yesungTracksList');
+          const label = document.getElementById('toggleYesungTracksLabel');
+          const hidden = list.classList.toggle('hidden');
+          label.textContent = hidden ? '展开全部 12 首曲目列表' : '收起曲目列表';
+        });
+      }
+    }
+
+    function renderGroupHighlights() {
+      const accents = [
+        'from-wine-50/90 to-linen-100/70 border-wine-200/80',
+        'from-archival-50/90 to-linen-100/70 border-archival-200/80',
+        'from-amber-50/70 to-linen-100/70 border-amber-200/70'
+      ];
+      document.getElementById('groupHighlightsGrid').innerHTML = (appData.group_highlights || []).map((h, i) => `
+        <div class="rounded-2xl bg-gradient-to-br ${accents[i % accents.length]} border p-5 space-y-2.5 hover:-translate-y-0.5 transition shadow-sm">
+          <p class="text-[11px] font-bold text-wine-700 uppercase tracking-wider">${escapeHtml(h.tag)}</p>
+          <h3 class="font-extrabold text-ink-900">${escapeHtml(h.title)}</h3>
+          <p class="text-xs text-ink-600 leading-relaxed">${escapeHtml(h.desc)}</p>
+          <a href="${escapeHtml(h.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-wine-600 hover:text-wine-800 hover:underline pt-0.5">${escapeHtml(h.link_label)} <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>`).join('');
+    }
+
+    function renderLiveFeed() {
+      const q = currentQuery.trim().toLowerCase();
+      const items = (appData.live_updates || []).filter(item => {
+        const cats = item.categories || [];
+        const catOk = currentFilter === 'all' || cats.includes(currentFilter);
+        if (!catOk) return false;
+        if (!q) return true;
+        return `${item.member} ${item.title} ${item.source} ${cats.join(' ')}`.toLowerCase().includes(q);
+      });
+
+      document.getElementById('liveFeedCountBadge').textContent = `${items.length} 条`;
+      const grid = document.getElementById('liveFeedGrid');
+
+      if (items.length === 0) {
+        grid.innerHTML = `<div class="md:col-span-2 rounded-2xl bg-linen-100/80 border border-dashed border-linen-300 p-6 text-center text-xs text-ink-600">当前筛选条件下暂无最新抓取条目。</div>`;
+        return items.length;
+      }
+
+      grid.innerHTML = items.slice(0, 24).map(item => {
+        const isYT = item.platform === 'youtube';
+        const isYesung = (item.member || '').includes('艺声') || (item.categories || []).includes('yesung');
+        const tags = (item.categories || []).slice(0, 3).map(c => `<span class="px-2 py-0.5 rounded-full bg-linen-100 text-ink-600 border border-linen-200 text-[10px] font-medium">${categoryLabel(c)}</span>`).join('');
+        return `
+          <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="feed-card group rounded-2xl border ${isYesung ? 'border-wine-200 bg-gradient-to-br from-wine-50/75 via-white to-amber-50/40' : 'border-linen-200'} p-4 hover:border-wine-300 flex items-start gap-3.5 shadow-sm">
+            <div class="shrink-0 w-10 h-10 rounded-xl flex items-center justify-center ${isYT ? 'bg-gradient-to-br from-wine-600 to-wine-400 text-linen-50' : 'bg-gradient-to-br from-archival-500 to-archival-600 text-linen-50'} shadow-sm">
+              <i data-lucide="${isYT ? 'youtube' : 'newspaper'}" class="w-4 h-4"></i>
+            </div>
+            <div class="min-w-0 flex-1 space-y-1.5">
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                <span class="px-2 py-0.5 rounded-full font-bold ${isYesung ? 'gilt-badge' : 'bg-linen-100 text-ink-700 border border-linen-200'}">${escapeHtml(item.member)}</span>
+                <span class="text-ink-600/70 font-medium">${escapeHtml(formatDateShort(item.published_at))}</span>
+                <span class="text-ink-600/60 truncate">· ${escapeHtml(item.source)}</span>
+              </div>
+              <p class="text-xs sm:text-sm font-bold text-ink-800 group-hover:text-wine-700 leading-snug line-clamp-2">${escapeHtml(item.title)}</p>
+              <div class="flex flex-wrap gap-1 pt-0.5">${tags}</div>
+            </div>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-linen-300 group-hover:text-wine-500 shrink-0 mt-0.5 transition"></i>
+          </a>`;
+      }).join('');
+      return items.length;
+    }
+
+    function renderMembers() {
+      const q = currentQuery.trim().toLowerCase();
+      const filtered = (appData.members || []).filter(m => {
+        const catMatch = currentFilter === 'all' || (m.categories || []).includes(currentFilter);
+        if (!catMatch) return false;
+        if (!q) return true;
+        return [m.name, m.en, m.badge, m.unit, m.focus, ...(m.works || []), ...(m.events || []).map(e => `${e.title} ${e.date}`)].join(' ').toLowerCase().includes(q);
+      });
+
+      document.getElementById('membersGrid').innerHTML = filtered.map(m => {
+        const t = MEMBER_THEMES[m.id] || MEMBER_THEMES.donghae;
+        const styleVars = `--card-stripe:${t.stripe};--avatar-grad:${t.avatar};--card-border:${t.border};--card-border-hover:${t.borderHover};--card-shadow:${t.shadow};--card-shadow-hover:${t.shadowHover};`;
+
+        const linksHtml = (m.links || []).map(l => `
+          <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-white border border-linen-300 text-ink-700 hover:border-wine-300 hover:text-wine-700 hover:bg-wine-50 transition">
+            <i data-lucide="${escapeHtml(l.icon)}" class="w-3.5 h-3.5"></i>${escapeHtml(l.label)}
+          </a>`).join('');
+
+        const eventsHtml = (m.events || []).map(ev => {
+          const isSaved = savedEventIds.includes(ev.id);
+          return `
+            <div class="rounded-xl bg-linen-50/90 border border-linen-200 px-3 py-2.5 flex items-start justify-between gap-2">
+              <div class="min-w-0 space-y-0.5">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-[11px] font-semibold text-ink-600/80">${escapeHtml(ev.date)}</span>
+                  <span class="px-1.5 py-0.5 rounded-full text-[10px] leading-none ${statusBadgeClass(ev.status, false)}">${escapeHtml(ev.status)}</span>
+                </div>
+                <p class="text-xs font-semibold text-ink-800 leading-snug">${escapeHtml(ev.title)}</p>
+              </div>
+              <button type="button" data-bookmark-id="${escapeHtml(ev.id)}" aria-label="收藏 ${escapeHtml(ev.title)}" class="bookmark-btn shrink-0 p-1.5 rounded-lg border border-linen-300 bg-white text-ink-600 hover:bg-wine-50 hover:text-wine-700 transition ${isSaved ? 'saved' : ''}">
+                <i data-lucide="${isSaved ? 'bookmark-check' : 'bookmark'}" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>`;
+        }).join('');
+
+        return `
+          <article id="${escapeHtml(m.anchor)}" style="${styleVars}" class="member-card p-5 pt-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="monogram-badge w-12 h-12 rounded-2xl text-linen-50 font-serif font-bold text-sm tracking-wider flex items-center justify-center shrink-0">${escapeHtml(m.initials)}</div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <h3 class="text-lg font-extrabold text-ink-900">${escapeHtml(m.name)}</h3>
+                    ${m.isPriority ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold gilt-badge">重点</span>' : ''}
+                  </div>
+                  <p class="text-xs font-medium text-ink-600/80 truncate">${escapeHtml(m.en)}</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-bold border" style="background:${t.pillBg};color:${t.pillText};border-color:${t.pillBorder};">${escapeHtml(m.badge)}</span>
+            </div>
+
+            <div class="text-xs text-ink-600 leading-relaxed">
+              <span class="font-bold text-ink-800">2026 重心：</span>${escapeHtml(m.focus)}
+              <span class="block text-[11px] text-ink-600/70 mt-1">所属小分队：${escapeHtml(m.unit)}</span>
+            </div>
+
+            <div class="space-y-1.5">
+              <p class="text-[11px] font-extrabold uppercase tracking-wider" style="color:${t.pillText};">近期代表作品</p>
+              <ul class="space-y-1.5 text-xs text-ink-700">
+                ${(m.works || []).map(w => `<li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full mt-1.5 shrink-0" style="background:${t.bullet};"></span><span>${escapeHtml(w)}</span></li>`).join('')}
+              </ul>
+            </div>
+
+            <div class="space-y-2">
+              <p class="text-[11px] font-extrabold uppercase tracking-wider" style="color:${t.pillText};">近期 / 待举行行程</p>
+              <div class="space-y-2">${eventsHtml}</div>
+            </div>
+
+            <div class="mt-auto pt-3 border-t border-linen-200 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5">${linksHtml}</div>
+              ${m.extraAction ? `<a href="${escapeHtml(m.extraAction.href)}" class="text-xs font-bold text-wine-600 hover:underline inline-flex items-center gap-0.5">${escapeHtml(m.extraAction.label)}<i data-lucide="arrow-up" class="w-3 h-3"></i></a>` : ''}
+            </div>
+          </article>`;
+      }).join('');
+
+      return filtered.length;
+    }
+
+    function renderSavedEvents() {
+      const list = document.getElementById('savedEventsList');
+      const validSaved = savedEventIds.map(id => allEventsMap[id]).filter(Boolean);
+      if (validSaved.length === 0) {
+        list.innerHTML = `<div class="rounded-2xl bg-linen-100/70 border border-dashed border-linen-300 p-5 text-center text-xs text-ink-600/70">暂无收藏行程。点击上方任意活动旁的书签按钮即可加入提醒。</div>`;
+        return;
+      }
+      list.innerHTML = validSaved.map(ev => `
+        <div class="rounded-2xl bg-gradient-to-r from-wine-50 to-linen-50 border border-wine-200 p-3.5 flex items-start justify-between gap-2 shadow-sm">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="px-2 py-0.5 rounded-full bg-wine-700 text-linen-50 text-[10px] font-bold">${escapeHtml(ev.member)}</span>
+              <span class="text-[11px] font-semibold text-wine-800">${escapeHtml(ev.date)}</span>
+            </div>
+            <p class="text-xs font-semibold text-ink-800 mt-1">${escapeHtml(ev.title)}</p>
+          </div>
+          <button type="button" data-bookmark-id="${escapeHtml(ev.id)}" aria-label="移除收藏" class="shrink-0 p-1 rounded-lg text-ink-600/60 hover:text-wine-700 hover:bg-wine-100 transition"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+        </div>`).join('');
+    }
+
+    function renderMemoNotes() {
+      const list = document.getElementById('memoNotesList');
+      if (memoNotes.length === 0) {
+        list.innerHTML = `<div class="rounded-2xl bg-linen-100/70 border border-dashed border-linen-300 p-5 text-center text-xs text-ink-600/70">还没有个人备忘，记下你的追星日程或物料清单吧。</div>`;
+        return;
+      }
+      list.innerHTML = memoNotes.map(note => `
+        <div class="rounded-2xl bg-white border border-linen-200 p-3.5 flex items-start justify-between gap-3 shadow-sm">
+          <div class="min-w-0 space-y-1">
+            <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+              <span class="px-2 py-0.5 rounded-full bg-wine-50 text-wine-700 font-semibold border border-wine-200">${escapeHtml(note.member)}</span>
+              <span class="px-2 py-0.5 rounded-full bg-archival-50 text-archival-600 border border-archival-200">${escapeHtml(note.tag)}</span>
+              <span class="text-ink-600/60">${escapeHtml(note.createdAt)}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-800 whitespace-pre-wrap break-words">${escapeHtml(note.text)}</p>
+          </div>
+          <button type="button" data-delete-note="${escapeHtml(note.id)}" aria-label="删除笔记" class="shrink-0 p-1.5 rounded-lg text-ink-600/60 hover:text-wine-700 hover:bg-wine-50 transition"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+        </div>`).join('');
+    }
+
+    function updateCounters() {
+      const savedCount = savedEventIds.filter(id => allEventsMap[id]).length;
+      document.getElementById('savedEventsCount').textContent = String(savedCount);
+      document.getElementById('memoNotesCount').textContent = String(memoNotes.length);
+      document.getElementById('headerSavedCount').textContent = String(savedCount + memoNotes.length);
+    }
+
+    function renderAllFiltered() {
+      const liveCount = renderLiveFeed();
+      const memberCount = renderMembers();
+      const q = currentQuery.trim().toLowerCase();
+      const ysSec = document.getElementById('yesung-spotlight');
+      const grpSec = document.getElementById('group-section');
+      const memSec = document.getElementById('members-section');
+
+      const ysShow = (currentFilter === 'all' || ysSec.dataset.categories.split(' ').includes(currentFilter)) &&
+        (!q || JSON.stringify(appData.yesung_spotlight || {}).toLowerCase().includes(q));
+      const grpShow = (currentFilter === 'all' || grpSec.dataset.categories.split(' ').includes(currentFilter)) &&
+        (!q || JSON.stringify(appData.group_highlights || []).toLowerCase().includes(q));
+
+      ysSec.classList.toggle('hidden', !ysShow);
+      grpSec.classList.toggle('hidden', !grpShow);
+      memSec.classList.toggle('hidden', memberCount === 0);
+
+      const empty = !ysShow && !grpShow && memberCount === 0 && liveCount === 0;
+      document.getElementById('emptyState').classList.toggle('hidden', !empty);
+      document.getElementById('resultCountText').textContent = empty ? '匹配 0 项' : `动态 ${liveCount} 条 · 成员 ${memberCount} 位`;
+      refreshIcons();
+    }
+
+    async function loadUpdatesJson(showNotification = false) {
+      let isLive = false;
+      try {
+        const res = await fetch(`./data/updates.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (res.ok) {
+          const json = await res.json();
+          if (json && Array.isArray(json.members)) {
+            appData = json;
+            isLive = true;
+          }
+        }
+      } catch (e) {
+        isLive = false;
+      }
+      rebuildEventsMap();
+      renderHeaderMeta(isLive);
+      renderYesungSpotlight();
+      renderGroupHighlights();
+      renderAllFiltered();
+      renderSavedEvents();
+      renderMemoNotes();
+      updateCounters();
+      refreshIcons();
+      if (showNotification) {
+        showToast(isLive ? '已重新加载最新 updates.json' : '当前为本地预览快照，部署后可自动拉取');
+      }
+    }
+
+    // ========= 4. 事件绑定 =========
+    document.addEventListener('DOMContentLoaded', () => {
+      loadStorage();
+      loadUpdatesJson(false);
+
+      document.getElementById('manualRefreshBtn').addEventListener('click', () => loadUpdatesJson(true));
+
+      document.getElementById('filterTabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-filter]');
+        if (!btn) return;
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll('#filterTabs button[data-filter]').forEach(b => b.setAttribute('aria-selected', b === btn ? 'true' : 'false'));
+        renderAllFiltered();
+      });
+
+      const searchInput = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      searchInput.addEventListener('input', () => {
+        currentQuery = searchInput.value;
+        clearSearchBtn.classList.toggle('hidden', !currentQuery);
+        renderAllFiltered();
+      });
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentQuery = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAllFiltered();
+      });
+
+      document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+        currentFilter = 'all';
+        currentQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        document.querySelectorAll('#filterTabs button[data-filter]').forEach(b => b.setAttribute('aria-selected', b.dataset.filter === 'all' ? 'true' : 'false'));
+        renderAllFiltered();
+      });
+
+      document.body.addEventListener('click', (e) => {
+        const bmBtn = e.target.closest('button[data-bookmark-id]');
+        if (bmBtn) {
+          const id = bmBtn.dataset.bookmarkId;
+          const idx = savedEventIds.indexOf(id);
+          if (idx >= 0) { savedEventIds.splice(idx, 1); showToast('已从收藏行程中移除'); }
+          else { savedEventIds.unshift(id); showToast('已收藏到个人备忘录'); }
+          persistStorage();
+          renderYesungSpotlight();
+          renderMembers();
+          renderSavedEvents();
+          updateCounters();
+          refreshIcons();
+          return;
+        }
+        const delBtn = e.target.closest('button[data-delete-note]');
+        if (delBtn) {
+          memoNotes = memoNotes.filter(n => n.id !== delBtn.dataset.deleteNote);
+          persistStorage();
+          renderMemoNotes();
+          updateCounters();
+          refreshIcons();
+          showToast('已删除一条笔记');
+        }
+      });
+
+      document.getElementById('openMemoDrawerBtn').addEventListener('click', () => {
+        document.getElementById('memo-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      document.getElementById('memoForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const textEl = document.getElementById('memoText');
+        const text = textEl.value.trim();
+        if (!text) { showToast('请先输入备忘内容'); textEl.focus(); return; }
+        const now = new Date();
+        const createdAt = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+        memoNotes.unshift({
+          id: 'n_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+          member: document.getElementById('memoMember').value,
+          tag: document.getElementById('memoTag').value,
+          text,
+          createdAt
+        });
+        textEl.value = '';
+        persistStorage();
+        renderMemoNotes();
+        updateCounters();
+        refreshIcons();
+        showToast('备忘已保存到本地');
+      });
+
+      const confirmBar = document.getElementById('confirmClearBar');
+      document.getElementById('clearAllMemoBtn').addEventListener('click', () => {
+        if (savedEventIds.length === 0 && memoNotes.length === 0) { showToast('目前没有可清空的记录'); return; }
+        confirmBar.classList.remove('hidden');
+      });
+      document.getElementById('cancelClearBtn').addEventListener('click', () => confirmBar.classList.add('hidden'));
+      document.getElementById('confirmClearYesBtn').addEventListener('click', () => {
+        savedEventIds = [];
+        memoNotes = [];
+        persistStorage();
+        confirmBar.classList.add('hidden');
+        renderYesungSpotlight();
+        renderMembers();
+        renderSavedEvents();
+        renderMemoNotes();
+        updateCounters();
+        refreshIcons();
+        showToast('已清空所有本地记录');
+      });
+    });
+  </script>
+</body>
+</html>
