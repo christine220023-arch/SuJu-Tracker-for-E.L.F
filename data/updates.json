@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-12-22",
-  "last_updated_utc": "2026-12-22T07:00:00Z",
-  "last_updated_cst": "2026-12-22 15:00 CST",
+  "last_updated_utc": "2026-12-22T09:28:49Z",
+  "last_updated_cst": "2026-12-22 17:28 CST",
   "fetch_status": {
     "total_feeds": 18,
     "error_count": 0,
@@ -13,7 +13,7 @@
       "트기트기 이특 LEETEUK (YouTube)",
       "SUPER JUNIOR-D&E (YouTube)"
     ],
-    "note": "当前为 2026-12-22 初始核实快照；部署 GitHub Actions 后将每天自动抓取最新 Google News 与官方 YouTube RSS。"
+    "note": "仅通过公开 RSS 聚合新闻与已核实 YouTube 频道；Instagram/X 受平台限制无法免费自动抓取，页面内保留官方直达入口。"
   },
   "yesung_spotlight": {
     "name": "艺声",
@@ -49,26 +49,111 @@
       "url": "https://superjunior-jp.net/en/news/detail.php?id=1132549"
     },
     "tour_asia": [
-      { "id": "ys-seoul-2026", "member": "艺声", "date": "2026-10-16 ~ 10-18", "title": "首尔 · KBS Arena", "status": "已结束", "note": "含加场，10/17–18 同步线上 Beyond LIVE / Weverse" },
-      { "id": "ys-kl-2026", "member": "艺声", "date": "2026-11-07", "title": "吉隆坡 · Zepp Kuala Lumpur", "status": "已结束", "note": "十周年亚巡马来西亚站" },
-      { "id": "ys-macau-2026", "member": "艺声", "date": "2026-11-14 ~ 11-15", "title": "澳门 · 百老汇舞台 Broadway Theatre", "status": "已结束", "note": "因人气火爆加开 11/15 场次" },
-      { "id": "ys-kh-2026", "member": "艺声", "date": "2026-11-29", "title": "高雄 · 高雄流行音乐中心", "status": "已结束", "note": "十周年亚巡高雄站" },
-      { "id": "ys-sg-2026", "member": "艺声", "date": "2026-12-05", "title": "新加坡 · The Theatre at Mediacorp", "status": "已结束", "note": "十周年亚巡新加坡站" },
-      { "id": "ys-hk-2026", "member": "艺声", "date": "2026-12-19", "title": "香港 · Go Park AXA Dreamland", "status": "已结束", "note": "近期已圆满落幕" },
-      { "id": "ys-tw-2026", "member": "艺声", "date": "2026-12-25 ~ 12-26", "title": "桃园 · 国立体育大学体育馆 (林口)", "status": "即将举行", "note": "圣诞档连开两场" },
-      { "id": "ys-yokohama-2027", "member": "艺声", "date": "2027-02-12 ~ 02-13", "title": "横滨 · Yokohama Buntai", "status": "已官宣", "note": "十周年亚巡日本收官两场" }
+      {
+        "id": "ys-seoul-2026",
+        "member": "艺声",
+        "date": "2026-10-16 ~ 10-18",
+        "title": "首尔 · KBS Arena",
+        "status": "已结束",
+        "note": "含加场，10/17–18 同步线上 Beyond LIVE / Weverse"
+      },
+      {
+        "id": "ys-kl-2026",
+        "member": "艺声",
+        "date": "2026-11-07",
+        "title": "吉隆坡 · Zepp Kuala Lumpur",
+        "status": "已结束",
+        "note": "十周年亚巡马来西亚站"
+      },
+      {
+        "id": "ys-macau-2026",
+        "member": "艺声",
+        "date": "2026-11-14 ~ 11-15",
+        "title": "澳门 · 百老汇舞台 Broadway Theatre",
+        "status": "已结束",
+        "note": "因人气火爆加开 11/15 场次"
+      },
+      {
+        "id": "ys-kh-2026",
+        "member": "艺声",
+        "date": "2026-11-29",
+        "title": "高雄 · 高雄流行音乐中心",
+        "status": "已结束",
+        "note": "十周年亚巡高雄站"
+      },
+      {
+        "id": "ys-sg-2026",
+        "member": "艺声",
+        "date": "2026-12-05",
+        "title": "新加坡 · The Theatre at Mediacorp",
+        "status": "已结束",
+        "note": "十周年亚巡新加坡站"
+      },
+      {
+        "id": "ys-hk-2026",
+        "member": "艺声",
+        "date": "2026-12-19",
+        "title": "香港 · Go Park AXA Dreamland",
+        "status": "已结束",
+        "note": "近期已圆满落幕"
+      },
+      {
+        "id": "ys-tw-2026",
+        "member": "艺声",
+        "date": "2026-12-25 ~ 12-26",
+        "title": "桃园 · 国立体育大学体育馆 (林口)",
+        "status": "即将举行",
+        "note": "圣诞档连开两场"
+      },
+      {
+        "id": "ys-yokohama-2027",
+        "member": "艺声",
+        "date": "2027-02-12 ~ 02-13",
+        "title": "横滨 · Yokohama Buntai",
+        "status": "已官宣",
+        "note": "十周年亚巡日本收官两场"
+      }
     ],
     "tour_jp": [
-      { "date": "2026-05-05 ~ 05-06", "city": "大阪 · Grand Cube Osaka" },
-      { "date": "2026-05-09", "city": "爱知 · Niterra Forest Hall" },
-      { "date": "2026-05-29 ~ 05-30", "city": "东京 · TACHIKAWA STAGE GARDEN" }
+      {
+        "date": "2026-05-05 ~ 05-06",
+        "city": "大阪 · Grand Cube Osaka"
+      },
+      {
+        "date": "2026-05-09",
+        "city": "爱知 · Niterra Forest Hall"
+      },
+      {
+        "date": "2026-05-29 ~ 05-30",
+        "city": "东京 · TACHIKAWA STAGE GARDEN"
+      }
     ],
     "links": [
-      { "label": "YouTube 官方频道", "url": "https://www.youtube.com/@YESUNG_official", "icon": "youtube" },
-      { "label": "IG @yesung1106", "url": "https://www.instagram.com/yesung1106/", "icon": "instagram" },
-      { "label": "IG @yesung_smtown", "url": "https://www.instagram.com/yesung_smtown/", "icon": "badge-check" },
-      { "label": "X @shfly3424", "url": "https://twitter.com/shfly3424", "icon": "at-sign" },
-      { "label": "Weverse 公告", "url": "https://weverse.io/superjunior/", "icon": "megaphone" }
+      {
+        "label": "YouTube 官方频道",
+        "url": "https://www.youtube.com/@YESUNG_official",
+        "icon": "youtube"
+      },
+      {
+        "label": "IG @yesung1106",
+        "url": "https://www.instagram.com/yesung1106/",
+        "icon": "instagram"
+      },
+      {
+        "label": "IG @yesung_smtown",
+        "url": "https://www.instagram.com/yesung_smtown/",
+        "icon": "badge-check"
+      },
+      {
+        "label": "X @shfly3424",
+        "url": "https://twitter.com/shfly3424",
+        "icon": "at-sign"
+      },
+      {
+        "label": "Weverse 公告",
+        "url": "https://weverse.io/superjunior/",
+        "icon": "megaphone"
+      }
     ]
   },
   "group_highlights": [
@@ -105,7 +190,12 @@
       "accent": "from-sapphire-600 to-sapphire-900",
       "initials": "YS",
       "unit": "K.R.Y. / H",
-      "categories": ["yesung", "music", "tour", "variety"],
+      "categories": [
+        "yesung",
+        "music",
+        "tour",
+        "variety"
+      ],
       "focus": "个人出道十周年里程碑年，完成韩日双正规专辑发行并开展 8 城个人亚巡；个人 YouTube《예세이 Yessay》及文化企划稳定更新。",
       "works": [
         "韩语正规二辑《Where We Are》（2026-10-06，12 曲，主打《Pedazos》）",
@@ -113,15 +203,40 @@
         "《예세이 Yessay》EP.84–85 及国家遗产频道合作 EP.27–28"
       ],
       "events": [
-        { "id": "ys-card-tw", "date": "2026-12-25 ~ 26", "title": "十周年亚巡桃园场 (林口体育馆)", "status": "即将举行" },
-        { "id": "ys-card-jp", "date": "2027-02-12 ~ 13", "title": "十周年亚巡横滨场 (Yokohama Buntai)", "status": "已官宣" }
+        {
+          "id": "ys-card-tw",
+          "date": "2026-12-25 ~ 26",
+          "title": "十周年亚巡桃园场 (林口体育馆)",
+          "status": "即将举行"
+        },
+        {
+          "id": "ys-card-jp",
+          "date": "2027-02-12 ~ 13",
+          "title": "十周年亚巡横滨场 (Yokohama Buntai)",
+          "status": "已官宣"
+        }
       ],
       "links": [
-        { "label": "YouTube", "url": "https://www.youtube.com/@YESUNG_official", "icon": "youtube" },
-        { "label": "IG 主号", "url": "https://www.instagram.com/yesung1106/", "icon": "instagram" },
-        { "label": "X", "url": "https://twitter.com/shfly3424", "icon": "at-sign" }
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@YESUNG_official",
+          "icon": "youtube"
+        },
+        {
+          "label": "IG 主号",
+          "url": "https://www.instagram.com/yesung1106/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/shfly3424",
+          "icon": "at-sign"
+        }
       ],
-      "extraAction": { "label": "回到顶部艺声专题", "href": "#yesung-spotlight" }
+      "extraAction": {
+        "label": "回到顶部艺声专题",
+        "href": "#yesung-spotlight"
+      }
     },
     {
       "id": "leeteuk",
@@ -132,7 +247,11 @@
       "accent": "from-blue-600 to-sapphire-800",
       "initials": "LT",
       "unit": "83z / L.S.S. / T / H",
-      "categories": ["music", "variety", "tour"],
+      "categories": [
+        "music",
+        "variety",
+        "tour"
+      ],
       "focus": "2026 年 4 月官宣与希澈组成新双人小分队 SUPER JUNIOR-83z 并发行迷你一辑、开展巡演；同时活跃于韩台日多档综艺与主持。",
       "works": [
         "SUPER JUNIOR-83z 首张迷你专辑《너를 위한 약속 (Promise)》",
@@ -140,13 +259,35 @@
         "日本旅综《Leeteuk no Hitori Tabi: Fuyu no Okinawa》& 台韩合作《Hakka Kitchen》"
       ],
       "events": [
-        { "id": "lt-83z-tour", "date": "2026-07-24 ~ 26", "title": "83z Fancon Tour [1983] 首尔场及亚洲多城", "status": "已结束" },
-        { "id": "lt-tv", "date": "2026 年下半年", "title": "个人 YouTube 直播与主持行程持续更新", "status": "进行中" }
+        {
+          "id": "lt-83z-tour",
+          "date": "2026-07-24 ~ 26",
+          "title": "83z Fancon Tour [1983] 首尔场及亚洲多城",
+          "status": "已结束"
+        },
+        {
+          "id": "lt-tv",
+          "date": "2026 年下半年",
+          "title": "个人 YouTube 直播与主持行程持续更新",
+          "status": "进行中"
+        }
       ],
       "links": [
-        { "label": "YouTube", "url": "https://www.youtube.com/@LEETEUK0701", "icon": "youtube" },
-        { "label": "IG", "url": "https://www.instagram.com/xxteukxx/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/special1004", "icon": "at-sign" }
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@LEETEUK0701",
+          "icon": "youtube"
+        },
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/xxteukxx/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/special1004",
+          "icon": "at-sign"
+        }
       ]
     },
     {
@@ -158,7 +299,11 @@
       "accent": "from-indigo-600 to-sapphire-800",
       "initials": "HC",
       "unit": "83z / T",
-      "categories": ["music", "variety", "tour"],
+      "categories": [
+        "music",
+        "variety",
+        "tour"
+      ],
       "focus": "以新小分队 SUPER JUNIOR-83z 与利特回归音乐舞台并完成多场 Fancon；继续稳坐韩综《我家的熊孩子》《认识的哥哥》固定阵容。",
       "works": [
         "SUPER JUNIOR-83z 首张迷你专辑《너를 위한 약속 (Promise)》",
@@ -166,13 +311,35 @@
         "JTBC《认识的哥哥 (Knowing Bros)》固定录制"
       ],
       "events": [
-        { "id": "hc-83z-tour", "date": "2026-07-24 ~ 26", "title": "2026 SUPER JUNIOR-83z FANCON [1983]", "status": "已结束" },
-        { "id": "hc-variety", "date": "每周固定播出", "title": "韩综固定录制与 83z 衍生内容更新", "status": "进行中" }
+        {
+          "id": "hc-83z-tour",
+          "date": "2026-07-24 ~ 26",
+          "title": "2026 SUPER JUNIOR-83z FANCON [1983]",
+          "status": "已结束"
+        },
+        {
+          "id": "hc-variety",
+          "date": "每周固定播出",
+          "title": "韩综固定录制与 83z 衍生内容更新",
+          "status": "进行中"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/heenim/", "icon": "instagram" },
-        { "label": "SJ YouTube", "url": "https://www.youtube.com/@SUPERJUNIOR", "icon": "youtube" },
-        { "label": "Weverse", "url": "https://weverse.io/superjunior/", "icon": "megaphone" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/heenim/",
+          "icon": "instagram"
+        },
+        {
+          "label": "SJ YouTube",
+          "url": "https://www.youtube.com/@SUPERJUNIOR",
+          "icon": "youtube"
+        },
+        {
+          "label": "Weverse",
+          "url": "https://weverse.io/superjunior/",
+          "icon": "megaphone"
+        }
       ]
     },
     {
@@ -184,7 +351,10 @@
       "accent": "from-sky-600 to-sapphire-800",
       "initials": "SD",
       "unit": "L.S.S. / T / H",
-      "categories": ["variety", "tour"],
+      "categories": [
+        "variety",
+        "tour"
+      ],
       "focus": "深耕韩综、科技数码跨界与视频制作；2026 年夏季以减重 37kg 的新形象亮相埃及外景生存旅行综艺《The Prince and the Pauper》。",
       "works": [
         "ENA 生存旅综《The Prince and the Pauper》（与利特、NCT Johnny 等出演）",
@@ -192,13 +362,35 @@
         "个人频道《신동댕동 Shindongdengdong》持续产出"
       ],
       "events": [
-        { "id": "sd-ces", "date": "2026-01", "title": "CES 2026 拉斯维加斯科技展活动", "status": "已结束" },
-        { "id": "sd-show", "date": "2026-07-27 起", "title": "《The Prince and the Pauper》共 8 期播出", "status": "已播出" }
+        {
+          "id": "sd-ces",
+          "date": "2026-01",
+          "title": "CES 2026 拉斯维加斯科技展活动",
+          "status": "已结束"
+        },
+        {
+          "id": "sd-show",
+          "date": "2026-07-27 起",
+          "title": "《The Prince and the Pauper》共 8 期播出",
+          "status": "已播出"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/earlyboysd/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/ShinsFriends", "icon": "at-sign" },
-        { "label": "SJ YouTube", "url": "https://www.youtube.com/@SUPERJUNIOR", "icon": "youtube" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/earlyboysd/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/ShinsFriends",
+          "icon": "at-sign"
+        },
+        {
+          "label": "SJ YouTube",
+          "url": "https://www.youtube.com/@SUPERJUNIOR",
+          "icon": "youtube"
+        }
       ]
     },
     {
@@ -210,7 +402,10 @@
       "accent": "from-sapphire-500 to-indigo-800",
       "initials": "EH",
       "unit": "D&E / T / H / M",
-      "categories": ["music", "tour"],
+      "categories": [
+        "music",
+        "tour"
+      ],
       "focus": "2026 上半年举办个人 Fancon《be:WARE OF THE RABBIT》；年底全力投入 D&E 15 周年正规二辑回归及 2027 跨年企划。",
       "works": [
         "D&E 15 周年正规二辑先行曲《FACE CHECK》（2026-12-16 公开）",
@@ -218,13 +413,35 @@
         "AAA 2026 颁奖礼 D&E 特别舞台演出"
       ],
       "events": [
-        { "id": "eh-fancon", "date": "2026-04-11 / 18–19", "title": "个人 Fancon《be:WARE OF THE RABBIT》东京/澳门/香港", "status": "已结束" },
-        { "id": "eh-dne-cb", "date": "2027-01-04", "title": "SUPER JUNIOR-D&E 正规二辑正式发行", "status": "即将举行" }
+        {
+          "id": "eh-fancon",
+          "date": "2026-04-11 / 18–19",
+          "title": "个人 Fancon《be:WARE OF THE RABBIT》东京/澳门/香港",
+          "status": "已结束"
+        },
+        {
+          "id": "eh-dne-cb",
+          "date": "2027-01-04",
+          "title": "SUPER JUNIOR-D&E 正规二辑正式发行",
+          "status": "即将举行"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/be4eunhyuk/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/AllRiseSilver", "icon": "at-sign" },
-        { "label": "D&E YT", "url": "https://www.youtube.com/@SUPERJUNIORDnE", "icon": "youtube" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/be4eunhyuk/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/AllRiseSilver",
+          "icon": "at-sign"
+        },
+        {
+          "label": "D&E YT",
+          "url": "https://www.youtube.com/@SUPERJUNIORDnE",
+          "icon": "youtube"
+        }
       ]
     },
     {
@@ -236,7 +453,10 @@
       "accent": "from-cyan-600 to-sapphire-800",
       "initials": "DH",
       "unit": "D&E / M",
-      "categories": ["music", "tour"],
+      "categories": [
+        "music",
+        "tour"
+      ],
       "focus": "2026 年实现重大个人突破，发行个人首张正规专辑《ALIVE》并完成亚洲多城首巡及首尔/香港安可；年底携 D&E 迎 15 周年回归。",
       "works": [
         "个人首张正规专辑《ALIVE》（2026-04-20，13 曲，含 Jay Park & Tablo 合作）",
@@ -244,13 +464,35 @@
         "《COSMOPOLITAN》2026 年 11 月号封面 & 2027 SG《Eau de Parfum》"
       ],
       "events": [
-        { "id": "dh-alive-encore", "date": "2026-09-04 ~ 06 / 10-24", "title": "个人巡演 [ALIVE] 首尔 & 香港安可场", "status": "已结束" },
-        { "id": "dh-dne-cb", "date": "2027-01-04", "title": "SUPER JUNIOR-D&E 正规二辑正式发行", "status": "即将举行" }
+        {
+          "id": "dh-alive-encore",
+          "date": "2026-09-04 ~ 06 / 10-24",
+          "title": "个人巡演 [ALIVE] 首尔 & 香港安可场",
+          "status": "已结束"
+        },
+        {
+          "id": "dh-dne-cb",
+          "date": "2027-01-04",
+          "title": "SUPER JUNIOR-D&E 正规二辑正式发行",
+          "status": "即将举行"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/leedonghae/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/donghae861015", "icon": "at-sign" },
-        { "label": "Apple Music", "url": "https://music.apple.com/us/album/alive/1893249612", "icon": "music" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/leedonghae/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/donghae861015",
+          "icon": "at-sign"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/album/alive/1893249612",
+          "icon": "music"
+        }
       ]
     },
     {
@@ -262,20 +504,45 @@
       "accent": "from-slate-700 to-sapphire-900",
       "initials": "SW",
       "unit": "L.S.S. / M",
-      "categories": ["acting", "tour"],
+      "categories": [
+        "acting",
+        "tour"
+      ],
       "focus": "2026 年重心放在影视作品宣传与国际演艺活动，涵盖 Netflix 热门续作剧集与院线电影主演。",
       "works": [
         "Netflix 剧集《猎犬 2 (Bloodhounds Season 2)》（饰 Hong Min-beom）",
         "主演电影《Ugly Duckling Ms. Maeng》（2026-10-19 发布会，10-28 上映）"
       ],
       "events": [
-        { "id": "sw-movie", "date": "2026-10-28", "title": "电影《Ugly Duckling Ms. Maeng》正式上映", "status": "已上映" },
-        { "id": "sw-netflix", "date": "2026 年公开", "title": "Netflix《猎犬 2》角色资讯与宣传", "status": "已发布" }
+        {
+          "id": "sw-movie",
+          "date": "2026-10-28",
+          "title": "电影《Ugly Duckling Ms. Maeng》正式上映",
+          "status": "已上映"
+        },
+        {
+          "id": "sw-netflix",
+          "date": "2026 年公开",
+          "title": "Netflix《猎犬 2》角色资讯与宣传",
+          "status": "已发布"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/siwonchoi/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/siwonchoi", "icon": "at-sign" },
-        { "label": "SJ YouTube", "url": "https://www.youtube.com/@SUPERJUNIOR", "icon": "youtube" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/siwonchoi/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/siwonchoi",
+          "icon": "at-sign"
+        },
+        {
+          "label": "SJ YouTube",
+          "url": "https://www.youtube.com/@SUPERJUNIOR",
+          "icon": "youtube"
+        }
       ]
     },
     {
@@ -287,7 +554,10 @@
       "accent": "from-blue-500 to-sapphire-700",
       "initials": "RW",
       "unit": "K.R.Y. / M",
-      "categories": ["music", "tour"],
+      "categories": [
+        "music",
+        "tour"
+      ],
       "focus": "2026 年韩日个人音乐作品高产，下半年陆续在日本举办特别现场及韩国个人小剧场系列演唱会《Agit Concert》。",
       "works": [
         "韩语单曲专辑《Runaway》（2026-06-23 发行）",
@@ -295,13 +565,35 @@
         "《Special Live 2026 ～紺碧～》舞台系列花絮"
       ],
       "events": [
-        { "id": "rw-agit", "date": "2026-11-27 ~ 11-28", "title": "个人演唱会《AGIT CONCERT : 2026 Rucky draW》", "status": "已结束" },
-        { "id": "rw-yt", "date": "2026-12-16 更新", "title": "《Rucky draW》幕后花絮 EP.1 上线", "status": "已发布" }
+        {
+          "id": "rw-agit",
+          "date": "2026-11-27 ~ 11-28",
+          "title": "个人演唱会《AGIT CONCERT : 2026 Rucky draW》",
+          "status": "已结束"
+        },
+        {
+          "id": "rw-yt",
+          "date": "2026-12-16 更新",
+          "title": "《Rucky draW》幕后花絮 EP.1 上线",
+          "status": "已发布"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/ryeo9ook/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/9ryeong9", "icon": "at-sign" },
-        { "label": "日本官网", "url": "https://superjunior-jp.net/news/detail.php?id=1134131", "icon": "globe" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/ryeo9ook/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/9ryeong9",
+          "icon": "at-sign"
+        },
+        {
+          "label": "日本官网",
+          "url": "https://superjunior-jp.net/news/detail.php?id=1134131",
+          "icon": "globe"
+        }
       ]
     },
     {
@@ -313,7 +605,11 @@
       "accent": "from-sapphire-700 to-slate-900",
       "initials": "KH",
       "unit": "K.R.Y. / M（Antenna）",
-      "categories": ["music", "acting", "tour"],
+      "categories": [
+        "music",
+        "acting",
+        "tour"
+      ],
       "focus": "年末携新 EP《CONTINUE》强势回归并开启 7 城亚巡；2026 全年兼顾大型音乐剧、20 周年见面会及户外音乐节。",
       "works": [
         "新 EP《CONTINUE》（2026-11-11，5 曲，主打《약속 (Promise)》；NEXT ver. 12/24 发售）",
@@ -321,96 +617,1063 @@
         "20 周年见面会《Hotel 203》、高雄 Park Music Festival & NOL Festival 2026"
       ],
       "events": [
-        { "id": "kh-seoul", "date": "2026-12-18 ~ 12-20", "title": "亚巡《CONTINUE》首尔奖忠体育馆 3 场", "status": "已结束" },
-        { "id": "kh-asia", "date": "2027-01-09 ~ 03-28", "title": "亚巡曼谷/香港/东京/台北/神户/高雄站", "status": "即将举行" }
+        {
+          "id": "kh-seoul",
+          "date": "2026-12-18 ~ 12-20",
+          "title": "亚巡《CONTINUE》首尔奖忠体育馆 3 场",
+          "status": "已结束"
+        },
+        {
+          "id": "kh-asia",
+          "date": "2027-01-09 ~ 03-28",
+          "title": "亚巡曼谷/香港/东京/台北/神户/高雄站",
+          "status": "即将举行"
+        }
       ],
       "links": [
-        { "label": "IG", "url": "https://www.instagram.com/gyuram88/", "icon": "instagram" },
-        { "label": "X", "url": "https://x.com/GaemGyu", "icon": "at-sign" },
-        { "label": "Apple Music", "url": "https://music.apple.com/us/album/continue-ep/6831071726", "icon": "music" }
+        {
+          "label": "IG",
+          "url": "https://www.instagram.com/gyuram88/",
+          "icon": "instagram"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/GaemGyu",
+          "icon": "at-sign"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/album/continue-ep/6831071726",
+          "icon": "music"
+        }
       ]
     }
   ],
   "live_updates": [
     {
-      "id": "seed_kh_tour",
-      "member": "圭贤",
-      "title": "圭贤于首尔奖忠体育馆开启 7 城亚洲巡演《CONTINUE》",
-      "url": "https://www.allkpop.com/article/2026/12/kyuhyun-kicks-off-asia-tour-continue-in-seoul-as-dance-challenge-medley-sparks-debate",
-      "source": "allkpop",
-      "platform": "news",
-      "published_at": "2026-12-20T12:00:00Z",
-      "categories": ["music", "tour"]
-    },
-    {
-      "id": "seed_rw_agit_ep1",
-      "member": "厉旭",
-      "title": "RYEOWOOK'S AGIT CONCERT : 2026 Rucky draW EP.1 幕后公开",
-      "url": "https://www.youtube.com/watch?v=iXpdJGabIh8",
-      "source": "SUPER JUNIOR / RYEOWOOK Official",
-      "platform": "youtube",
-      "published_at": "2026-12-16T09:00:00Z",
-      "categories": ["tour", "variety"]
-    },
-    {
-      "id": "seed_dne_2nd_full",
+      "id": "yt_RrF-pwd7Mmk",
       "member": "银赫 & 东海 (D&E)",
-      "title": "SUPER JUNIOR-D&E 官宣 15 周年正规二辑（2027-01-04 发行），先行曲《FACE CHECK》12/16 公开",
-      "url": "https://www.allkpop.com/article/2026/12/super-junior-de-announces-the-release-of-their-second-full-length-album-commemorating-their-15th-anniversary",
-      "source": "allkpop",
-      "platform": "news",
-      "published_at": "2026-12-12T06:00:00Z",
-      "categories": ["music"]
+      "title": "프로 정신은 양보 불가 CHECK ✅ #슈퍼주니어DnE #SuperJuniorDnE #DONGHAE #EUNHYUK",
+      "url": "https://www.youtube.com/shorts/RrF-pwd7Mmk",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-22T09:00:08+00:00",
+      "categories": [
+        "variety"
+      ]
     },
     {
-      "id": "seed_ys_where_we_are_5",
+      "id": "gn_알림202627superjunior83zfa_8227",
+      "member": "Super Junior 团体",
+      "title": "[알림] 2026-27 SUPER JUNIOR-83z FANCON TOU",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45UlNENE4xYXRDOUlqRFMyLUhLQXRyX3F3aUVPTEc5RlNSNUFneGktTlpCcDhXLXVOMG9sc3V6dU1MalpNZm9kZ09nWl9BbFAtbWdDR21RMko3TzRDQkE?oc=5",
+      "source": "Weverse",
+      "platform": "news",
+      "published_at": "2026-12-21T19:05:29+00:00",
+      "categories": [
+        "tour"
+      ]
+    },
+    {
+      "id": "gn_superjuniorskyuhyunfaces_70269",
+      "member": "Super Junior 团体",
+      "title": "Super Junior's Kyuhyun Faces Mixed Reactions Over Dance Performance at \"CONTINUE\" Concert",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUowYl8yY3gyRW14aEYwN2lqYnhNMWRyMUN3bjFrMGdRQnlabFdUUlhNNG54YlNxQ1BJZU5pallrR3NNMUNzd1NneHR5b19zN3hOcVYxS3oxTWo5b2MtWjIzUE5LMk1xUjZIRk1vVy14ZlpmUlB6b2ZNellxLXdNUEg4c0IwRFRWNUhVMnNMa25kQWotbzM1SGZtUTR2SEJSSFFLYzdmWWZMaHV6dFp0cW5pMFpkZ05UTmc?oc=5",
+      "source": "hellokpop",
+      "platform": "news",
+      "published_at": "2026-12-21T14:00:19+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_JgHzrBEPG48",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "애니 됐어요!!! 우리가 이런 거 만들었어요!! #슈퍼주니어DnE #SuperJuniorDnE #DONGHAE #EUNHYUK",
+      "url": "https://www.youtube.com/shorts/JgHzrBEPG48",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-20T15:00:06+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_0otLMtzsU_U",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "FACE CHECK ✅ SUIT CHECK ✅#藤原丈一郎 #大西流星 CHECK ✅@naniwadanshi",
+      "url": "https://www.youtube.com/shorts/0otLMtzsU_U",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-19T09:00:31+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_uCTk2GDHSuQ",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "D&E 콘서트 안 간다는 사람 만날 때 #슈퍼주니어DnE #SuperJuniorDnE #DONGHAE #EUNHYUK",
+      "url": "https://www.youtube.com/shorts/uCTk2GDHSuQ",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-18T09:00:08+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_新浪网_53696",
       "member": "艺声",
-      "title": "WHERE WE ARE : ABOUT THE ORDINARY #5（艺声官方幕后记录）",
+      "title": "新浪网·",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zWUpoS01SU0M1aHdHTi1xa0FfeVRQMkZwU0JjTXp1dlBTZTZWRE9nYmFRUzduOEpVTTh4LXR5cm5JbTNMUEk1TU9sdkFldEZlU0o1NWJrQTNRa1Z3TzVTTS1nVQ?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-12-18T06:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_艺声快拍更新金钟云相关_19527",
+      "member": "艺声",
+      "title": "艺声快拍更新 金钟云相关",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DYzFPQmxoS2ctbmY0ZlhfUmEzYUF3TkFKb1g1ZnU1dmgtVW1nSTRXVHpneEZoRUF3Z3Z3ZDRaTzBEdVNmZ3NfS3h1cThqVzExWk1MeHJ0SnFOTUJleUFYc0YxdlBhMzBuSXJj?oc=5",
+      "source": "微博",
+      "platform": "news",
+      "published_at": "2026-12-17T19:09:31+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_6dyv2V6vAJE",
+      "member": "利特",
+      "title": "Let's make oil pasta using kalguksu noodles",
+      "url": "https://www.youtube.com/watch?v=6dyv2V6vAJE",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-17T15:07:37+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_z8z07DvfBJc",
+      "member": "艺声",
+      "title": "2026 YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY in SEOUL BEHIND",
+      "url": "https://www.youtube.com/watch?v=z8z07DvfBJc",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-17T13:00:39+00:00",
+      "categories": [
+        "tour",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성연말공연예고_23086",
+      "member": "艺声",
+      "title": "슈퍼주니어 예성, 연말 공연 예고",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNXcySDhhbVJnZWV2UlA4QmdtR3RtOUdyZ1I2UlpCMDVRZU1OMXBxYThCTTY3T25wTlk5ZHUxcl9BWXV0MEV1OEhFc2ZpMjBwUmJPVXVxWGdWcnI4eFJIS2dFem1FbF9GeVBtYjNrMjNTdw?oc=5",
+      "source": "톱스타뉴스",
+      "platform": "news",
+      "published_at": "2026-12-17T09:59:13+00:00",
+      "categories": [
+        "tour",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_-QHsOOgK04g",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "앨범에 대한 열정 CHECK ✅#슈퍼주니어DnE #SuperJuniorDnE #DONGHAE #EUNHYUK",
+      "url": "https://www.youtube.com/shorts/-QHsOOgK04g",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-17T09:00:14+00:00",
+      "categories": [
+        "music",
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어de새감각facecheckmv선물_1244",
+      "member": "Super Junior 团体",
+      "title": "슈퍼주니어-D&E, 새 감각 'FACE CHECK' MV 선물",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BRGlZcFg4aHNXZzVqaDFvYXl1SzNjWjh0Nkc4NFRiYmNvVFlPTmxvZXdrUGZxOTZoMXdWdTlfeFcxUFJKQVpXVlFFa0g3Zw?oc=5",
+      "source": "전자신문",
+      "platform": "news",
+      "published_at": "2026-12-17T05:43:39+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "gn_superjuniordereleasesfac_29057",
+      "member": "Super Junior 团体",
+      "title": "SUPER JUNIOR-D&E Releases \"FACE CHECK\" Video Ahead of New Album",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RSm92NXJCZXNlWnFZRG5fdVlvNXNxeVpNOExrOER0eDR2YjZUNGpyZVhJeFlmOHJwSWlmdHpLZHFwbENxODJxREwxbmdIUXRQWXNCd2tXMkw3UDh4ZEVBUG96OFVWa2QtYUh1RG11aUp4YVEzR2xv?oc=5",
+      "source": "스타뉴스",
+      "platform": "news",
+      "published_at": "2026-12-16T23:41:17+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "gn_songreviewsuperjuniordef_94491",
+      "member": "Super Junior 团体",
+      "title": "Song Review: Super Junior-D&E – Face Check",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMeEpyNldnNlp3b0V0V1Y3ZXh2d082YVpkd09FcEJ4ai0wc2FyUHp4YjFNR1prZ01rem1WZWZ2eFh5SHZEcHVKVVFOMnlqT1NZRDFsc1MwRU1mcHhDWTNaNVNobE5wS0VXYkdoNnZZaTJBRnBVbTU5X0FVcWVqRVE?oc=5",
+      "source": "https://thebiaslist.com/",
+      "platform": "news",
+      "published_at": "2026-12-16T16:03:14+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "yt_qZZbB3009Ik",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "SUPER JUNIOR-D&E15th ANNIVERSARY LIVE STREAMING",
+      "url": "https://www.youtube.com/watch?v=qZZbB3009Ik",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-16T09:06:01+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_NlR5SLvu1mI",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "SUPER JUNIOR-D&E ‘FACE CHECK’ MV",
+      "url": "https://www.youtube.com/watch?v=NlR5SLvu1mI",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-16T09:00:05+00:00",
+      "categories": [
+        "music",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_HTqv1QfaWdA",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "DONGHAE THE 1ST ALBUM [ALIVE] SOLO DEBUT LIVE STREAMING",
+      "url": "https://www.youtube.com/watch?v=HTqv1QfaWdA",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-16T01:33:36+00:00",
+      "categories": [
+        "music",
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_金钟云超话艺声的那年今日四年前的今天考古向221_52099",
+      "member": "艺声",
+      "title": "#金钟云[超话]##艺声的那年今日# 四年前的今天 【考古向】221215 SJ发行11辑Vol.2艺声内页扫图 （Cr.情诗小紫） ​​​",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBITkV3RDd2ekVWMUptVXpXVC1Ua0ExbFU1V0htRmpXV0ZXejVnVVpkQ180a3NDYlJMcDRmcnpkQXRKam1Zdk9RT2RUc0U3eExqUG1xeVB4VElySG1QcWhXWHhqZw?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-12-15T14:52:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_十九年前的舞台灯光下艺声还是那个穿背心戴十字架的_63258",
+      "member": "艺声",
+      "title": "十九年前的舞台灯光下，艺声还是那个穿背心戴十字架的大眼小朋友|金钟云|艺声|SJ_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3SkxDNWRSZm9nck5lM0FtMlN4b2ZGZWNJM1k5eUx5QklBcHFvelFUZHVFUHowUVZualg0NW9VeWEtcFVwVkFoRFBPLXdCN01wdG5XTjZ2VEZMNThnSVFPdkdvOA?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-12-15T14:48:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_AwJr1SHeYr4",
+      "member": "利特",
+      "title": "It was my first time getting a perm in my life",
+      "url": "https://www.youtube.com/watch?v=AwJr1SHeYr4",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-14T16:56:18+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성촬영현장에서2026년아쉬움전해_68855",
+      "member": "Super Junior 团体",
+      "title": "슈퍼주니어 예성, 촬영 현장에서 2026년 아쉬움 전해",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBudFd3ZnhVUzg3QVp1VXItMHBhTnBXSU05LWVpREJpalU2d3FxZ29mMDJNT0MzdE1iVmZpZDg4UmtrY0QyWEFpd3BIZjB5Q3FPZG9WRFc3bUUwYWdCNVJZTnhCSk14TE5FZVRjRFlxQ2ZMUQ?oc=5",
+      "source": "톱스타뉴스",
+      "platform": "news",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_z_V0DWvZhkU",
+      "member": "Super Junior 团体",
+      "title": "예성이 형, 밝게 하자? 🤗 | 2026 KAOHSIUNG PARK MUSIC FESTIVAL BEHIND",
+      "url": "https://www.youtube.com/watch?v=z_V0DWvZhkU",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-10T13:00:22+00:00",
+      "categories": [
+        "tour",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjuniorsshindongapol_91604",
+      "member": "Super Junior 团体",
+      "title": "Super Junior's Shin Dong Apologizes for Tesla Illegal Modification Controversy",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWJLbldlU3JVQ1J2VlNXQzk2WXBiRkRYeWlMM0xHX3BobGYyNktQc1JGZHNxRGd3UDEzd1AzenJab2wtb3BsLW1URGtISDQxMXY2d25TRTI3Q3pydDdtQmtORGZqQ0VyYk9teF9DMWo2QnhpRjJaVnctaGNCWmdZSkkyNFhDd3A3aWhzLVBR?oc=5",
+      "source": "조선일보",
+      "platform": "news",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_shindongthrowsitinrevers_60355",
+      "member": "神童",
+      "title": "Shindong throws it in reverse: Super Junior star apologizes, pulls Tesla safety mod video",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdHhMaHdMWU10ekt5M0YydXFKNkNuWF9aZU9lbW1pOFhjajZzcWpvdlV0SUJWNGliTml2U0hUSS14WXFGZkx2Zjl4WTg3UDR0SF9Xc0VUMVpRYlpBanJ6anJoemNxTmw2YWpIWk51M2V5S3NIc3YzVEpHVnhic3hEd1FkVGc4b18xUF8zZ1JYX29ULWJoYl9NTjBwZ2JPajVTTXFVMV9nclpuVmZyZWJxeXRqcU5neEszNkx1RFowaEFZMnZSdDNtQThFV1RvbF9iLVR0cnFfM0Z0dktvQUE?oc=5",
+      "source": "Korea JoongAng Daily",
+      "platform": "news",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_zxtoNJPBwaY",
+      "member": "利特",
+      "title": "Let's have a late dinner",
+      "url": "https://www.youtube.com/watch?v=zxtoNJPBwaY",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-09T14:25:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_aaa2026서무대최초공개슈퍼주니어de내년1_44173",
+      "member": "Super Junior 团体",
+      "title": "'AAA 2026'서 무대 최초 공개..슈퍼주니어 D&E, 내년 1월 4일 컴백 확정",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MMEJoejFSb1ZyUzhjT0x1STYzaTFjb0w1T0NFRzV5Wl9WUktXd3E4SE9YZmxyQzRBdXNUa21vLWszNFVhR0hGSFhwS0RJUFNUTVNVZ25EMmVnakJraHlXZzh2VTBCM05KN0lBa0tuT2NPcHE4?oc=5",
+      "source": "스타뉴스",
+      "platform": "news",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "yt_jvcodR9sNIU",
+      "member": "利特",
+      "title": "The Sunday Night Grows Deeper",
+      "url": "https://www.youtube.com/watch?v=jvcodR9sNIU",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-06T15:11:25+00:00",
+      "categories": [
+        "music",
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어de데뷔15주년컴백신호탄aaa2관왕_26878",
+      "member": "Super Junior 团体",
+      "title": "슈퍼주니어 D&E, 데뷔 15주년 컴백 신호탄..AAA 2관왕→피날레 장식",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDhxQ01LVnNYbkpBYkZFUDN0dFZ0X0FMRDJEZVJvZTdHMW9pWGtQVzBFM0N2S3JLS3BjVExjSjhuaHhoWjFEb1BDX2lCbTBzM0lkXzBrX3I2UlhBZmFjeEhxcUVwYXJyaGNjUGo3Q0NhM2E1NlBEekFmeVJhM3FTdW50clg3VjhYNnc?oc=5",
+      "source": "조선일보",
+      "platform": "news",
+      "published_at": "2026-12-06T08:00:00+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어deaaa서신곡무대최초공개_24746",
+      "member": "Super Junior 团体",
+      "title": "슈퍼주니어-D&E, 'AAA'서 신곡 무대 최초 공개",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6QnVhejVsSTQ3cUNIa05YSEg4cDlHV2VsWlpJYjFPSDJWY2RuTGYwUWl3M0h0Ynh5N1BrWUtpd3Vybkx4VVp0bFU2OS14WlZ6R19MaU1JanE1YU1wQXVXbm5URQ?oc=5",
+      "source": "MBC",
+      "platform": "news",
+      "published_at": "2026-12-06T08:00:00+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "yt_5S56v_4PTPg",
+      "member": "利特",
+      "title": "Eating chicken on a rainy day",
+      "url": "https://www.youtube.com/watch?v=5S56v_4PTPg",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-05T10:58:11+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_포토버기카막차타고갑니다그룹슈퍼주니어de동해와_87331",
+      "member": "Super Junior 团体",
+      "title": "[포토]'버기카 막차 타고 갑니다!' 그룹 슈퍼주니어 D&E 동해와 은혁",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FcTJKZS1QeU9tS25LSzFOM1RHbXJMaWg0eUQwNHFNLUxaUHJOM1NsX0JfZWpBT0FDemJxUDM2R2lZV19sMTk2TWt6aVA1M3YzQy0tQVRUaGtpZXlJd1hVdVVjNUt2c1dHRXZ1enh4THRDTjTSAXhBVV95cUxPRlFBYkNRdlBYejhHcDVodGNtTEt1aUNjQ3FtWmg3dEwxYmhDWTRUN2RMT2ZDdUtzcTUwX182am9MamF3NnZHUzJCYzRpb2dmajJyVmR6cnZsTmtzc2diNlVRbXFLdFZaTm43MmRjOHJUb2NZNkprLWE?oc=5",
+      "source": "머니투데이",
+      "platform": "news",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_yvTtRYiju_k",
+      "member": "Super Junior 团体",
+      "title": "E.L.F. you're my 🎁 #슈퍼주니어 #SUPERJUNIOR #려욱 #RYEOWOOK #AGIT_CONCERT_2026RuckydraW",
+      "url": "https://www.youtube.com/shorts/yvTtRYiju_k",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-30T04:36:09+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_从诅咒粉丝到乞讨代言艺声的地狱职场论太扎心sup_37363",
+      "member": "艺声",
+      "title": "从诅咒粉丝到乞讨代言，艺声的“地狱”职场论太扎心|Super Junior|金钟云|艺声_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5laDZFc3BmYTF0aUZ2NTBUUjJsc3NJX1lQRmo4VUVlcW5jbXFCV09WQ2dDZDhYRjNNeE9YdllSSE1aTTZKcU5HQkY4YVBWU2F3RURvNDFmb05FYVVVWmlhQUNTUQ?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-11-29T08:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_Nk4EXgUbit8",
+      "member": "利特",
+      "title": "I wrapped up my schedule in Japan Now, I'm heading to Vietnam",
+      "url": "https://www.youtube.com/watch?v=Nk4EXgUbit8",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-28T10:39:00+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_6FS1YOPBgtg",
+      "member": "利特",
+      "title": "난 왜 이렇게 바쁜걸까?🤔 사회 보고 콘서트 하고 멤버들 응원까지! 트기의 바쁜 일상 | 결혼식 사회, 83z 팬콘서트, 예성 콘서트",
+      "url": "https://www.youtube.com/watch?v=6FS1YOPBgtg",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-24T08:00:07+00:00",
+      "categories": [
+        "tour",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_oA7sm-erwUU",
+      "member": "艺声",
+      "title": "WHERE WE ARE : ABOUT THE ORDINARY #5",
       "url": "https://www.youtube.com/watch?v=oA7sm-erwUU",
       "source": "YESUNG Official (YouTube)",
       "platform": "youtube",
-      "published_at": "2026-11-23T09:00:00Z",
-      "categories": ["yesung", "variety", "tour"]
+      "published_at": "2026-11-23T13:00:01+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety",
+        "yesung"
+      ]
     },
     {
-      "id": "seed_hc_mlob",
-      "member": "希澈",
-      "title": "希澈出演《我家的熊孩子 (My Little Old Boy)》EP.518",
-      "url": "https://www.youtube.com/watch?v=p2sAQcFAAKE",
-      "source": "KOCOWA TV (YouTube)",
+      "id": "yt_-qW14KP8Tzc",
+      "member": "Super Junior 团体",
+      "title": "Need some LOVE?🫶 #슈퍼주니어 #SUPERJUNIOR #려욱 #RYEOWOOK #AGIT_CONCERT_2026RuckydraW",
+      "url": "https://www.youtube.com/shorts/-qW14KP8Tzc",
+      "source": "SUPER JUNIOR Official (YouTube)",
       "platform": "youtube",
-      "published_at": "2026-11-14T08:00:00Z",
-      "categories": ["variety"]
+      "published_at": "2026-11-19T08:03:04+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
     },
     {
-      "id": "seed_ys_stage_recap",
+      "id": "yt_OVdTSjU2JMc",
       "member": "艺声",
-      "title": "2026 YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY Stage Recap",
+      "title": "WHERE WE ARE : ABOUT THE ORDINARY #4",
+      "url": "https://www.youtube.com/watch?v=OVdTSjU2JMc",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-16T13:00:40+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_-IolT1Jy1R8",
+      "member": "艺声",
+      "title": "YESUNG and The Gold Card Factory",
+      "url": "https://www.youtube.com/watch?v=-IolT1Jy1R8",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-13T13:00:04+00:00",
+      "categories": [
+        "acting",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_DJJRSUamhd4",
+      "member": "Super Junior 团体",
+      "title": "REAL Mr.Simple 🕺🏻🎶 #슈퍼주니어 #SUPERJUNIOR #려욱 #RYEOWOOK #AGIT_CONCERT_2026RuckydraW",
+      "url": "https://www.youtube.com/shorts/DJJRSUamhd4",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-12T08:08:32+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_AF0fhu-CWPc",
+      "member": "艺声",
+      "title": "[SUB] 여태 안 뜬 게 이상할 정도인 강진 여행 2탄｜도마뱀 나오는 숲 트래킹, 노을 바다, 보물선(?), 청자 체험까지｜예세이 EP.86",
+      "url": "https://www.youtube.com/watch?v=AF0fhu-CWPc",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-11T12:00:08+00:00",
+      "categories": [
+        "music",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_tGieHyxhip8",
+      "member": "Super Junior 团体",
+      "title": "2026-27 SUPER JUNIOR-83z FANCON TOUR [1983] in SEOUL Digital Code | Teaser",
+      "url": "https://www.youtube.com/watch?v=tGieHyxhip8",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-11T08:00:05+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_EcvpvdX3FZw",
+      "member": "艺声",
+      "title": "WHERE WE ARE : ABOUT THE ORDINARY #3",
+      "url": "https://www.youtube.com/watch?v=EcvpvdX3FZw",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-09T13:00:30+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_iYhIivb1kvs",
+      "member": "Super Junior 团体",
+      "title": "슈퍼주니어 긴급회의 소집",
+      "url": "https://www.youtube.com/watch?v=iYhIivb1kvs",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-06T13:00:03+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_superjunior艺声强忍背痛坐轮椅现身机场_92677",
+      "member": "艺声",
+      "title": "Super Junior艺声强忍背痛，坐轮椅现身机场赴马来西亚开唱",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2R6aUxQTWg2amFfYVJBTzRVWGdJRGVRNlR4dmdKaVFoWDNNYWpRdlh5cHlPa2dNYVYxNUs4amxkT01CODc1OUhfZXF4SjBLdENJejJXcGl5c3NiZ2dJNXdLMTZlaWpvQzdraERxTVJYd3ZGcXQwd2NOUmZQUTZFdFJad1RRX29HVk9zenIzUkx4RlFDWTBFZEhWVHQ?oc=5",
+      "source": "vibes by 8world",
+      "platform": "news",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt__Qhe3m7UfXE",
+      "member": "Super Junior 团体",
+      "title": "🤿💙 #슈퍼주니어 #SUPERJUNIOR #려욱 #RYEOWOOK #AGIT_CONCERT_2026RuckydraW",
+      "url": "https://www.youtube.com/shorts/_Qhe3m7UfXE",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-05T08:07:35+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_oq4WCQnokoo",
+      "member": "Super Junior 团体",
+      "title": "추가 미션을 준비했습니다! 🎁 | RYEOWOOK'S AGIT CONCERT : 2026 Rucky draW DRESS CODE",
+      "url": "https://www.youtube.com/watch?v=oq4WCQnokoo",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-04T13:00:20+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_8EZbyENunB8",
+      "member": "艺声",
+      "title": "[SUB] 강진에 이런 곳이? 고려시대부터 이어진 한국의 전통차｜예세이 EP.85",
+      "url": "https://www.youtube.com/watch?v=8EZbyENunB8",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-11-04T11:00:10+00:00",
+      "categories": [
+        "music",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_NBfjUfvlur0",
+      "member": "艺声",
+      "title": "2026 YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY I Stage Recap Video",
       "url": "https://www.youtube.com/watch?v=NBfjUfvlur0",
       "source": "YESUNG Official (YouTube)",
       "platform": "youtube",
-      "published_at": "2026-11-03T09:00:00Z",
-      "categories": ["yesung", "tour"]
+      "published_at": "2026-11-04T03:00:28+00:00",
+      "categories": [
+        "tour",
+        "variety",
+        "yesung"
+      ]
     },
     {
-      "id": "seed_sw_movie",
-      "member": "始源",
-      "title": "崔始源主演电影《Ugly Duckling Ms. Maeng》发布会视频",
-      "url": "https://www.youtube.com/watch?v=18AY8myQp5c",
-      "source": "YouTube",
+      "id": "yt_-NJyZvqa9Cc",
+      "member": "艺声",
+      "title": "WHERE WE ARE : ABOUT THE ORDINARY #2",
+      "url": "https://www.youtube.com/watch?v=-NJyZvqa9Cc",
+      "source": "YESUNG Official (YouTube)",
       "platform": "youtube",
-      "published_at": "2026-10-19T06:00:00Z",
-      "categories": ["acting"]
+      "published_at": "2026-11-02T13:00:39+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety",
+        "yesung"
+      ]
     },
     {
-      "id": "seed_sd_lt_pauper",
-      "member": "神童",
-      "title": "神童与利特出演 ENA 埃及生存旅综《The Prince and the Pauper》",
-      "url": "https://www.chosun.com/english/kpop-culture-en/2026/08/17/DH7FLZXBLNBGFH5NLVKD4HWMS4/",
-      "source": "Chosun Ilbo",
+      "id": "gn_njpwsuperjuniortagleague_72289",
+      "member": "Super Junior 团体",
+      "title": "NJPW Super Junior Tag League 2026 finals set",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVRKU2Y1SGp5WUU4eHRBMjRPbFlwUWxCYVdaYlVKNElWeTU1M3ppVUxtUzJjWVlZNE5aRF9KY01KMDFvNXEzYmRjdGV6cjE5RVhneHBpbWUzYTNXck1XOXI1WVZ1YzhpN1JEUV85WTN4QTZwZlY1aVRGVGZIdEtOeXRBN2p1aFRVZ3dhbHlZNA?oc=5",
+      "source": "F4W/WON",
       "platform": "news",
-      "published_at": "2026-08-17T02:05:00Z",
-      "categories": ["variety"]
+      "published_at": "2026-11-01T07:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_대통령표창받는그룹슈퍼주니어_78813",
+      "member": "Super Junior 团体",
+      "title": "대통령 표창 받는 그룹 슈퍼주니어",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQdHN0UzI2NUZwSHFaMUphNDRCVWZmdDFOdURXMzUxLVhVaENJUjM0N0wySndTRUhQa0x4T3hTa0hLLThnS240d1liQUJaUjh3NW5Ja1lRQndhWmdRMHJNbNIBYEFVX3lxTFBQdHN0UzI2NUZwSHFaMUphNDRCVWZmdDFOdURXMzUxLVhVaENJUjM0N0wySndTRUhQa0x4T3hTa0hLLThnS240d1liQUJaUjh3NW5Ja1lRQndhWmdRMHJNbA?oc=5",
+      "source": "연합뉴스",
+      "platform": "news",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_FKkkoM5bicg",
+      "member": "艺声",
+      "title": "WHERE WE ARE : ABOUT THE ORDINARY #1",
+      "url": "https://www.youtube.com/watch?v=FKkkoM5bicg",
+      "source": "YESUNG Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-10-26T13:00:32+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_njpwnjpwsuperjuniortagle_76217",
+      "member": "Super Junior 团体",
+      "title": "#NJPW NJPW Super Junior Tag League 2026 - Day 1 (24/10/2026) Кард: Singles Match Tatsuya Matsumoto vs. Taisei Nakahara Super... 2026",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWUmZabXFBaDkyTWFRdndOY3VtTE9PdHdmSnV2RFdHYUhlUWdNY1BQS1M1NmtwaFplX1VDNHpocFNXWGRxUUJOaF9Kcw?oc=5",
+      "source": "ВКонтакте",
+      "platform": "news",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "yt_cMpv6kjLBFM",
+      "member": "艺声",
+      "title": "AI가 부른 노래를 예성이 부르면 생기는 일",
+      "url": "https://www.youtube.com/shorts/cMpv6kjLBFM",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-10-21T12:30:15+00:00",
+      "categories": [
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_UZiRmGg1q-A",
+      "member": "艺声",
+      "title": "[SUB] “야 너 뭐해?” 작품에 손 대는 꼬마를 발견한 예성｜예세이 EP.84",
+      "url": "https://www.youtube.com/watch?v=UZiRmGg1q-A",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-10-21T11:00:40+00:00",
+      "categories": [
+        "music",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjrtagleaguelineupsr_64173",
+      "member": "Super Junior 团体",
+      "title": "Super Jr. Tag League Lineups Revealed!",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56N2tpZ3V6QTRvZnlBemZrd25OazNJRDg3dGp0UV9hYzAyZkdZbUVHMVlUemtTUTllZFdoXzU1RzJkbTFzOXc?oc=5",
+      "source": "NEW JAPAN PRO-WRESTLING",
+      "platform": "news",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_k_ekycNhMHI",
+      "member": "艺声",
+      "title": "\"나는 그러면 안 될 것 같아..\" 22년차 아이돌의 자기 관리",
+      "url": "https://www.youtube.com/shorts/k_ekycNhMHI",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-10-10T14:26:22+00:00",
+      "categories": [
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_3squrighbvo",
+      "member": "艺声",
+      "title": "국내 최초 방귀 성대모사 아이돌",
+      "url": "https://www.youtube.com/shorts/3squrighbvo",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-10-07T12:07:14+00:00",
+      "categories": [
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_drijizY3I4s",
+      "member": "艺声",
+      "title": "[SUB] \"같이 누울래요?\" 본격 눕방 제안에 단호박 시전한 예성｜예세이 EP.83",
+      "url": "https://www.youtube.com/watch?v=drijizY3I4s",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-10-07T11:16:33+00:00",
+      "categories": [
+        "music",
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_문화연예플러스슈퍼주니어예성정규2집발매_5951",
+      "member": "艺声",
+      "title": "[문화연예 플러스] 슈퍼주니어 예성, 정규 2집 발매",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jcFJzYlREYWF5aXZjeWRmMEtJOHJCYk5LZF9OZVhSRUJuR3IyVlNOc2JJMjBwQl9OTUZFRmlkcFZMLUxuLXdiTVVjNml0MGdwRHNrakRWcUhRLWxVM1BHbFZRWlBVTHZjR2tlZnN2MzZFd2pOaDVHdFh30gF6QVVfeXFMTWk5QjIxSlItR0diWmZ0M3RYY0VwbUdPM2JKRGpBdC1qMVQxc0xQZkZqelYzOTAwQ0wwUnVLTzk1V21HNWFqNFBXblozN1ZfM3pnaWNKeE1ldFlyX2xsXzhXc3djLURoUjF2UE5NWU5OOXY4Rlh0UE1NY3c?oc=5",
+      "source": "MBC 뉴스",
+      "platform": "news",
+      "published_at": "2026-10-07T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성2년만의컴백화려하게장식할솔로10_73440",
+      "member": "艺声",
+      "title": "슈퍼주니어 예성, 2년 만의 컴백…화려하게 장식할 솔로 10주년",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yY0tVVURLTEx0NE5OWDhTcmhxR1QyVnR3aGN4N0t2ME11RGdYNHNOZHJKcndBS183LXM4NTgtazVJdTZGTEtibFlETUljaWVadERhTHRmOS10NTdGb28tdWpOck4wYXd0OG1CWTI0SFNRc3hfQ2lWYzdKY0pVQdIBZkFVX3lxTE5NYW1hZjdJX0g1djV1bGpxdkNOa3lST1RWY1Q5a1FZajlkZGc4aElmamJ4MEtzaEF1SXlIdGNmWHdwQVcyNVh2NnlJVVlsdGxncHRtcXA3MWo5LTFkVlhHd29PM1drZw?oc=5",
+      "source": "동아일보",
+      "platform": "news",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성솔로10주년정규2집웨어위아발매_53726",
+      "member": "艺声",
+      "title": "슈퍼주니어 예성, 솔로 10주년 정규 2집 ‘웨어 위 아’ 발매",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qeUJuR2FLZTVVNFZwOXJmazFkT3JmN2xlXzJ5eTQtYmg2c2VMSjRDU2lCejhtRVFfeFJYakdfeW8zQktXQmZzY09oVDZISFlOT2RYZGM3V21vaGlTWklrd3JFQ3FNOFJU?oc=5",
+      "source": "더쎈뉴스",
+      "platform": "news",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjuniorsyesungmarks1_65349",
+      "member": "艺声",
+      "title": "Super Junior's Yesung marks 10 solo years with second Korean full-length album",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXVLSzg3dl9WRVNGRzVTbUh6NHdXMzZHaE5PRzNkRnJkWEoyeGlQN3VDOHNCV2V4UmVzOWVYZmFJZFNpdmdlek1sZEpMMUp1dUlLZTh6M1BsNG9pT1Q4NEl0YV9BUk04QklIbW5Vc2xRMFFTVzF5VXpzVmViRnlwcUt1TEZZenNodTRDcjdvMEk5VFZOdzk0RDZncHh5TkNiamVpOGRWanNrVWZwX1l1MVRIbEx6S25KMkRBd1N6Z0k1Y0c4V2U4aDMxM3JIN2c?oc=5",
+      "source": "Korea JoongAng Daily",
+      "platform": "news",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjuniorsyesungmarks1_49332",
+      "member": "艺声",
+      "title": "Super Junior's Yesung marks 10 solo years with new album",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tRG93QjAxQ01HU3dMX0I3bHVaejAyeVhZVGthRnJOMWxtS2gzdWRBZ3lWNExzOEhyM0s0TWh5TWszRTZQalR0dmJBTWtyT1hqVnRWZVZad2lZbUk?oc=5",
+      "source": "Aju Press",
+      "platform": "news",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_songreviewyesungsuperjun_35675",
+      "member": "艺声",
+      "title": "Song Review: Yesung (Super Junior) – Pedazos",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2hsNzdGOG9xWl9jbjRBSzVESXFIR3VXbXhCa1pWaTU3R292OHRwemtXSmxmY3dWOHdQVllkOFlJTWRrODM0QzdnWDlDbmRFRXpEMlpFaTNOUjNTRU1SeldEdFA0QkxEWHNTZGJCemt0SGlQeUF0NWtxMXFrYklzXw?oc=5",
+      "source": "https://thebiaslist.com/",
+      "platform": "news",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_aaa2026lineupsuperjunior_9036",
+      "member": "Super Junior 团体",
+      "title": "[AAA 2026 LINE-UP] SUPER JUNIOR-D&E 슈퍼주니어-D&E | Asia Artist Awards IN KAOHSIUNG",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PczFQMllwNUtDZk9XenJTemhULTJCVm05VmJnQ3QzMTRRV2dFTTFmTzAtcnV6YS16OGtKSFQ1cmptX2oycmw3OWRQV2dvTDhMaEd1Sg?oc=5",
+      "source": "Asia Artist Awards 2025",
+      "platform": "news",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "categories": [
+        "tour"
+      ]
+    },
+    {
+      "id": "gn_superjuniorsyesungexplor_99825",
+      "member": "艺声",
+      "title": "Super Junior's Yesung explores shattered emotions on 'Where We Are,' out on the 6th",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82bUhCa1FuN21LTTVoNmtiWGZBbldJUXJlejM0N2FYV0NoTkpaek9QMlZ1cmZoY1VfWmo4QWpfQ0JuOUdhSzdrVGVsNEFZUEN0LU1ISmV3MlZZUzg?oc=5",
+      "source": "씨네플레이",
+      "platform": "news",
+      "published_at": "2026-10-02T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_가요소식슈퍼주니어예성6일정규2집웨어위아_40049",
+      "member": "艺声",
+      "title": "[가요소식] 슈퍼주니어 예성, 6일 정규 2집 '웨어 위 아'",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qd19GNXRMcEswcmotcS1tdTFUZnNUMFB3ZmVxNUgzXzJCTEd4cHZweHhCSGN2TlA4OHdqQUtzQTJfVWtoNGwtVXVsMXh5ZEFiMGl0OFRGR0g3RUHSAWBBVV95cUxPRXpzME9TYjZhTWVXZEVtT3NrQ0dmU1FfSWJZUEdBV1Q2eEVSdllTcHozSjlTcWN2WGxDOUtXYmxaWUh1Vi1ZTkdSNERLTUx2X1pzLWNLQnZ3S1M1NHk0VDI?oc=5",
+      "source": "연합뉴스",
+      "platform": "news",
+      "published_at": "2026-10-01T07:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_솔로10주년슈퍼주니어예성오늘28일수록곡선공개_34067",
+      "member": "艺声",
+      "title": "'솔로 10주년' 슈퍼주니어 예성, 오늘(28일) 수록곡 선공개…10월 6일 컴백 예열",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVFBcGs2V2dfZTJ3aDJWbjRzbjdNRXkzSWFnYVV2T1RYcVM3ZE5mQU1NVVpjVktlaERLZGstdnFjb1pWRjI2TW1RaWFqYTBDVWZCaTYxaFRlZl9JYzlWb2k3VHQ1dnpkdXExNHI1eEg0ZmhaSGY2VGROTE9Cb2g1cktmS2dLLWdGbkVwTHgzUzcwZm_SAacBQVVfeXFMUEFNQ09ZX1JvWlhfaFdZelZRUU5hZzlIRmoyaFFuX2FmTi02WlUzLXNZUlBLVS1hVER0RFFHU1FMVXBIU2JJVDhTQzQ5elQ1ZFltdGs0TDl1eWx2eEZtY0g2TnFQMzlsNlBKMXZubERsUUdMREJqQ1hDUnp3WjZfeEI3YW1QbUc4UDJtQmd1VFNFckt4SVdHX2g2Wk55SXdPZjJySTJJM3c?oc=5",
+      "source": "Chosunbiz",
+      "platform": "news",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_yesungsuperjuniorstarcel_56459",
+      "member": "艺声",
+      "title": "Yesung — Super Junior Star Celebrates 10th Solo Anniversary With Winds of Time",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OTnkwQ252UU9lbTJYcmQzMlJ0VmdSMDdhWWJDd3IwcW50UlppNVlQYkJtY3pvZ2FlNXdNQmhXc1FfODFZdHZ6ZnZrY2xvdS1hVjYxZFg4Q0U2X1pBUkd0VVhXQVdndUxpaWw1WjRWX1hiQQ?oc=5",
+      "source": "The Korea Daily",
+      "platform": "news",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "yt_6_wpLL9O9ao",
+      "member": "艺声",
+      "title": "예성식 집안일 공개",
+      "url": "https://www.youtube.com/shorts/6_wpLL9O9ao",
+      "source": "예세이 Yessay (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-09-24T07:52:14+00:00",
+      "categories": [
+        "variety",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성10주년기념앨범테마는시간_80596",
+      "member": "艺声",
+      "title": "슈퍼주니어 예성, 10주년 기념 앨범 테마는 ‘시간’",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TZF9JcVRBTC1vZF9lOXV1NzRTN045ODlVeHJhVXFOX0REUFZoNXZLbUY5RHJya1AxQ1BxQ2lnVWNWbXlqY2JZVXNScXBBYVdsUWVmZA?oc=5",
+      "source": "JTBC",
+      "platform": "news",
+      "published_at": "2026-09-21T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjunior艺声10周年专辑where_88773",
+      "member": "艺声",
+      "title": "SUPER JUNIOR艺声10周年专辑《Where We Are》将于10月6日发行！",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldUdzOVpfR3IyTzhqNDJtS1RHWUJ1NTV1eVJobVZROUJWWW9rR05wbnQ2eFAxb0VfWU0yU3JDczZxQ21QTDRMbjE0cVNFMVRmb3Y0?oc=5",
+      "source": "Sohu",
+      "platform": "news",
+      "published_at": "2026-09-17T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성솔로데뷔10주년맞아새앨범_14406",
+      "member": "艺声",
+      "title": "슈퍼주니어 예성, 솔로 데뷔 10주년 맞아 새 앨범",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTFZsRXVKc0NQRWVaVHcwUzIyUUFCVHNyZXhGY0t3bExCTHhEWHV6cGVlcnhaS0NBQmZJZWgyd29BbnlQbk9aMUVEeDdVejN3cUVZbDFxNVR6VVU3SmNXWjZ6R3VpbUNlcnRTelQ2Skd2LTFvaW50QXFUU09zUXZOaA?oc=5",
+      "source": "이데일리",
+      "platform": "news",
+      "published_at": "2026-09-16T07:00:00+00:00",
+      "categories": [
+        "music",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_10周年superjunior艺声首尔演唱会全场_84073",
+      "member": "艺声",
+      "title": "“10周年”SUPER JUNIOR艺声首尔演唱会全场售罄 继续追加场次！",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85LWMyTmdLWGk2M0Rsam1jSEdHY0FPUy1pRm1vOWVETzNCM3FjcWtpVG5nTmpHOXJZR0tYMWl2R0lHQXhsT1dOY1huTEl2OUtfX2Zv?oc=5",
+      "source": "搜狐网",
+      "platform": "news",
+      "published_at": "2026-08-10T07:00:00+00:00",
+      "categories": [
+        "tour",
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjuniorsyesungafterl_57503",
+      "member": "艺声",
+      "title": "Super Junior's Yesung, after losing 37 kg, makes a bold confession with a slimmer face: \"I don't like ramen or pizza\"",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXhrMnRKM3NfcFJVZU8wTzhCOU5UUnZreDgtMFhON2wyS1FySFdNOVpaLVI1a21YVk1lZl9YbnUtaExLNWtBQjlfcVlrNzFkVDJkb2NTWFh3QmRwMS1EUDdpVUhwODVGdVhuWmJ0cnNpa21TNTNoN1NiZVYtQy1rZkk0OA?oc=5",
+      "source": "스포츠조선",
+      "platform": "news",
+      "published_at": "2026-07-25T07:00:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_superjuniorsyesungsayshe_34528",
+      "member": "艺声",
+      "title": "Super Junior's Yesung Says He Wants a Child Even Though He Isn't Married Yet (Jeon Hyun-moo's Plan)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VMFFTWkhEejdoQTFvSEc1SDFhMEhNNlhaZDM1MXVxYVItSW5VYVE3M2V6WHpSVXJ4c3BOeS1yRU1SUUFid3gySUVXRDlCRncyYUdEQl9MQjN6c3lmOVBzM1A1QQ?oc=5",
+      "source": "매일경제",
+      "platform": "news",
+      "published_at": "2026-07-23T00:33:51+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_weversesuperjuniormediar_76904",
+      "member": "厉旭",
+      "title": "Weverse SUPER JUNIOR Media - RYEOWOOK 려욱 'Runaway' MV",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53ZWFCdUFtMmF1cHpqU3JNaHA5bG4taEpMMU5mWldoSENfSmY0RDZZbFoyUnJrdFp4eU1TZ1FWSXk4emNla0VNZFNTWFdXRzBMQ0l2RkRSYlJWbi1o?oc=5",
+      "source": "Weverse",
+      "platform": "news",
+      "published_at": "2026-06-23T16:13:08+00:00",
+      "categories": [
+        "music"
+      ]
     }
   ]
 }
