@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-23",
-  "last_updated_utc": "2026-12-23T00:31:32Z",
-  "last_updated_cst": "2026-12-23 08:31 CST",
+  "snapshot_date": "2026-12-24",
+  "last_updated_utc": "2026-12-24T00:33:36Z",
+  "last_updated_cst": "2026-12-24 08:33 CST",
   "fetch_status": {
     "total_feeds": 18,
-    "error_count": 3,
+    "error_count": 4,
     "youtube_channels_monitored": [
       "YESUNG Official (YouTube)",
       "예세이 Yessay (YouTube)",
@@ -651,7 +651,83 @@
   ],
   "live_updates": [
     {
-      "id": "gn_自律到極致仍不滿意sj藝聲嘆我今年沒有很好_63106",
+      "id": "yt_PktybGZR030",
+      "member": "利特",
+      "title": "大阪コンサート成功！",
+      "url": "https://www.youtube.com/watch?v=PktybGZR030",
+      "source": "트기트기 이특 LEETEUK (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-23T16:38:28+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_f2wU3vEeRlE",
+      "member": "Super Junior 团体",
+      "title": "Band Session Practice & Dance Practice Behind | RYEOWOOK'S AGIT CONCERT : 2026 Rucky draW",
+      "url": "https://www.youtube.com/watch?v=f2wU3vEeRlE",
+      "source": "SUPER JUNIOR Official (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-23T13:00:36+00:00",
+      "categories": [
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_Hs6OHSSMrBg",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "SUPER JUNIOR-D&E ‘FACE CHECK’ MV Shooting Behind",
+      "url": "https://www.youtube.com/watch?v=Hs6OHSSMrBg",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-23T10:00:26+00:00",
+      "categories": [
+        "music",
+        "variety"
+      ]
+    },
+    {
+      "id": "yt_FkMQpsVC-a8",
+      "member": "银赫 & 东海 (D&E)",
+      "title": "SUPER JUNIOR-D&E 라이브 스트리밍 중",
+      "url": "https://www.youtube.com/watch?v=FkMQpsVC-a8",
+      "source": "SUPER JUNIOR-D&E (YouTube)",
+      "platform": "youtube",
+      "published_at": "2026-12-23T09:47:27+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_ryeowooksagitconcert2026_49314",
+      "member": "Super Junior 团体",
+      "title": "RYEOWOOK’S AGIT CONCERT : 2026 Rucky draW EP.2 - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pNUZnS0h1NVVsbFBrSFhmemdZcEdSYy1SS0J3TEJRRS1iNTZ5QTFKRS02Z19TME1mUVc0?oc=5",
+      "source": "Howl.link",
+      "platform": "news",
+      "published_at": "2026-12-23T09:00:02+00:00",
+      "categories": [
+        "music",
+        "tour",
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_슈퍼주니어예성타이베이에서크리스마스앞둔여정_55349",
+      "member": "艺声",
+      "title": "슈퍼주니어 예성, 타이베이에서 크리스마스 앞둔 여정",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OWmJ5NklPN2Y0S1FLS3ZGVWFXMzVXLThEbkVqQmc1cXE1a19ZUldWMmJ1RVg3ZnRxbEdKWVpVTWt2N01KSjBINDJfMnN0dmhqSnRMamw1ZHhqb2pIWDQtZmFmclUxNjI5SlRiVzdzOTRjZw?oc=5",
+      "source": "톱스타뉴스",
+      "platform": "news",
+      "published_at": "2026-12-23T06:46:25+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_自律到極致仍不滿意sj藝聲嘆我今年沒有很好_83478",
       "member": "艺声",
       "title": "自律到極致仍不滿意 SJ藝聲嘆：我今年沒有很好",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVFV5TTBZbzRqRkZEOVkxQzJWaHRVMDVhSVN2Y19QZWZMM3dmOEpTYUhjSmpoSF9VY0p2VTdjVUVQWGxQOV9qLThFSjBxTlFzd201VmJDV19yaUkyQ1MtdFFaUkh1V0t4WlHSAWdBVV95cUxNNEs3QkpQX2hWTHlXSzRWeDl5aEZGQTZxQlFwYUIwZFpzX1M4ZXI5ZDFxWUlWUnVIZVBUZWRHcmlEYkViUE9tcWR6S3NWNlBkSTNPSWlSMDZDOUlzbU1ZYnFpaXF4UzFB?oc=5",
@@ -687,7 +763,7 @@
       ]
     },
     {
-      "id": "gn_superjuniorskyuhyunfaces_98028",
+      "id": "gn_superjuniorskyuhyunfaces_33651",
       "member": "Super Junior 团体",
       "title": "Super Junior's Kyuhyun Faces Mixed Reactions Over Dance Performance at \"CONTINUE\" Concert",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUowYl8yY3gyRW14aEYwN2lqYnhNMWRyMUN3bjFrMGdRQnlabFdUUlhNNG54YlNxQ1BJZU5pallrR3NNMUNzd1NneHR5b19zN3hOcVYxS3oxTWo5b2MtWjIzUE5LMk1xUjZIRk1vVy14ZlpmUlB6b2ZNellxLXdNUEg4c0IwRFRWNUhVMnNMa25kQWotbzM1SGZtUTR2SEJSSFFLYzdmWWZMaHV6dFp0cW5pMFpkZ05UTmc?oc=5",
@@ -701,7 +777,7 @@
       ]
     },
     {
-      "id": "gn_juststicktosingingsuperj_89981",
+      "id": "gn_juststicktosingingsuperj_73310",
       "member": "Super Junior 团体",
       "title": "'Just stick to singing': Super Junior's Kyuhyun sparks debate over dancing skills",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNamVValpVdjVwVW1PUS1VeG1KOHRnOVdrb2g1amt3XzYtWldHX2RrSGVKTjhJSlhqbmFSVndTYWJmcFA4VzBSc3hSeHdXdlAxZFNKdGluOVdET1F6NUFtN1RZS0x3Qm1acEZJbFNxOW1hbXdoUW45NmhXNkpTeXpCM0VOVEp1RG14Z0tGaHBzeEhmRmdNNHdhREtxandHWnpoc1Z3bXBTM2x1SkNnVERnclAycGZuMVFmNHhPUGlIdy1meE5KaDFVV0NyVjlQZGx20gHWAUFVX3lxTE5waWZpMXJWWFUtV2dXSDdHVVhSbVU4UUJoOEtGNEtEUW5CYWVPenlqaWQ3dXp5N1lvaXI1VkZGS0EzeWRjd2N1Sl9STnJNMzdrWG40bzFTTDVHWm1rVFhFMWVEX1NEWUJWbEk4Q3FvbVNOQ0dPOTkzU2t4LW9UT3ZTMVdwVHlMU05ha3lNb1ZPTnJLenJ5M3pVZU9rZFpyN1J1Rzg5emVWR0dJeXZsRkJuSmRaX2pXRmpVTER6QWE4Y21Uc1VzREQ1RXM4ajNWYWF0bmJtM1E?oc=5",
@@ -713,7 +789,7 @@
       ]
     },
     {
-      "id": "gn_notice202627superjunior8_48478",
+      "id": "gn_notice202627superjunior8_73762",
       "member": "Super Junior 团体",
       "title": "[NOTICE] 2026-27 SUPER JUNIOR-83z FANCON TOUR [1983] Digital Code",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZFdPUDdMQVBKVW9aRjJ5bGdqRmdram15X3NKQWxwaVVnVF9jTG5pSnNsQ3VBMzhWbjlYTlFTTlFoQnk2N2RLeHYxV0NucG9TUFJnQ1R3?oc=5",
@@ -725,7 +801,7 @@
       ]
     },
     {
-      "id": "gn_superjunior金钟云快拍更新抵达_50132",
+      "id": "gn_superjunior金钟云快拍更新抵达_48609",
       "member": "艺声",
       "title": "SuperJunior金钟云快拍更新抵达",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DLTMzVjVFcnBJbzgxcVZTVWF2RURVMm9OSGdxOHVfanE0ZzV3MGRTc3JSdEVfVWhIaG9ZQnFvbUJ4LTVYRm9YYTZqRUZLeG5OdWFFUTZpSVg5UkFJbmJ6Nzdwb2o2T3JqMXFR?oc=5",
@@ -746,6 +822,31 @@
       "published_at": "2026-12-20T15:00:06+00:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "gn_superjunior超话金钟云超话261220_49805",
+      "member": "艺声",
+      "title": "#SuperJunior[超话]##金钟云[超话]# 261220 艺声快拍更新",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMaV8xX1FldmN5OElFNXdKZmVsNVFsd2hUQW1vTTFadmRaSjQ3RjcweV9CRURieGNSVkxWa01UbnBoUmJJSDJ5Q2FuazZmRFB6T3l0ZWEyY1dZcDZMeDlVcjhudw?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-12-20T10:51:00+00:00",
+      "categories": [
+        "yesung"
+      ]
+    },
+    {
+      "id": "gn_金钟云超话艺术声带金钟云艺声超话261220ye_64615",
+      "member": "艺声",
+      "title": "#金钟云[超话]##艺术声带金钟云##艺声[超话]# 261220 Yesung official更新艺声香港演唱会D-1大合照. ​",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiRFo2RW8xYzM3MjU5S2s2SGtHLTlnUHBSOU1PY0JobW90dUN2YnRYUXozenk4M0hMRW1tMlFNV1lyT2ZSYkQ4LUpWOEx4SW1nUHhiVTh3a2hxOEZmSENBWEg3SQ?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-12-20T05:50:00+00:00",
+      "categories": [
+        "tour",
+        "yesung"
       ]
     },
     {
@@ -771,30 +872,6 @@
       "categories": [
         "tour",
         "variety"
-      ]
-    },
-    {
-      "id": "gn_新浪网_19149",
-      "member": "艺声",
-      "title": "新浪网·",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zWUpoS01SU0M1aHdHTi1xa0FfeVRQMkZwU0JjTXp1dlBTZTZWRE9nYmFRUzduOEpVTTh4LXR5cm5JbTNMUEk1TU9sdkFldEZlU0o1NWJrQTNRa1Z3TzVTTS1nVQ?oc=5",
-      "source": "手机新浪网",
-      "platform": "news",
-      "published_at": "2026-12-18T06:00:00+00:00",
-      "categories": [
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_艺声快拍更新金钟云相关_63335",
-      "member": "艺声",
-      "title": "艺声快拍更新 金钟云相关",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DYzFPQmxoS2ctbmY0ZlhfUmEzYUF3TkFKb1g1ZnU1dmgtVW1nSTRXVHpneEZoRUF3Z3Z3ZDRaTzBEdVNmZ3NfS3h1cThqVzExWk1MeHJ0SnFOTUJleUFYc0YxdlBhMzBuSXJj?oc=5",
-      "source": "微博",
-      "platform": "news",
-      "published_at": "2026-12-17T19:09:31+00:00",
-      "categories": [
-        "yesung"
       ]
     },
     {
@@ -824,7 +901,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어예성연말공연예고_43831",
+      "id": "gn_슈퍼주니어예성연말공연예고_70010",
       "member": "艺声",
       "title": "슈퍼주니어 예성, 연말 공연 예고",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNXcySDhhbVJnZWV2UlA4QmdtR3RtOUdyZ1I2UlpCMDVRZU1OMXBxYThCTTY3T25wTlk5ZHUxcl9BWXV0MEV1OEhFc2ZpMjBwUmJPVXVxWGdWcnI4eFJIS2dFem1FbF9GeVBtYjNrMjNTdw?oc=5",
@@ -850,25 +927,13 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어de새감각facecheckmv선물_8028",
+      "id": "gn_슈퍼주니어de새감각facecheckmv선물_70011",
       "member": "Super Junior 团体",
       "title": "슈퍼주니어-D&E, 새 감각 'FACE CHECK' MV 선물",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BRGlZcFg4aHNXZzVqaDFvYXl1SzNjWjh0Nkc4NFRiYmNvVFlPTmxvZXdrUGZxOTZoMXdWdTlfeFcxUFJKQVpXVlFFa0g3Zw?oc=5",
       "source": "전자신문",
       "platform": "news",
       "published_at": "2026-12-17T05:43:39+00:00",
-      "categories": [
-        "music"
-      ]
-    },
-    {
-      "id": "gn_songreviewsuperjuniordef_80779",
-      "member": "Super Junior 团体",
-      "title": "Song Review: Super Junior-D&E – Face Check",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMeEpyNldnNlp3b0V0V1Y3ZXh2d082YVpkd09FcEJ4ai0wc2FyUHp4YjFNR1prZ01rem1WZWZ2eFh5SHZEcHVKVVFOMnlqT1NZRDFsc1MwRU1mcHhDWTNaNVNobE5wS0VXYkdoNnZZaTJBRnBVbTU5X0FVcWVqRVE?oc=5",
-      "source": "https://thebiaslist.com/",
-      "platform": "news",
-      "published_at": "2026-12-16T16:03:14+00:00",
       "categories": [
         "music"
       ]
@@ -886,44 +951,6 @@
       ]
     },
     {
-      "id": "yt_NlR5SLvu1mI",
-      "member": "银赫 & 东海 (D&E)",
-      "title": "SUPER JUNIOR-D&E ‘FACE CHECK’ MV",
-      "url": "https://www.youtube.com/watch?v=NlR5SLvu1mI",
-      "source": "SUPER JUNIOR-D&E (YouTube)",
-      "platform": "youtube",
-      "published_at": "2026-12-16T09:00:05+00:00",
-      "categories": [
-        "music",
-        "variety"
-      ]
-    },
-    {
-      "id": "yt_HTqv1QfaWdA",
-      "member": "银赫 & 东海 (D&E)",
-      "title": "DONGHAE THE 1ST ALBUM [ALIVE] SOLO DEBUT LIVE STREAMING",
-      "url": "https://www.youtube.com/watch?v=HTqv1QfaWdA",
-      "source": "SUPER JUNIOR-D&E (YouTube)",
-      "platform": "youtube",
-      "published_at": "2026-12-16T01:33:36+00:00",
-      "categories": [
-        "music",
-        "variety"
-      ]
-    },
-    {
-      "id": "gn_金钟云超话艺声的那年今日四年前的今天考古向221_44268",
-      "member": "艺声",
-      "title": "#金钟云[超话]##艺声的那年今日# 四年前的今天 【考古向】221215 SJ发行11辑Vol.2艺声内页扫图 （Cr.情诗小紫） ​​​",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBITkV3RDd2ekVWMUptVXpXVC1Ua0ExbFU1V0htRmpXV0ZXejVnVVpkQ180a3NDYlJMcDRmcnpkQXRKam1Zdk9RT2RUc0U3eExqUG1xeVB4VElySG1QcWhXWHhqZw?oc=5",
-      "source": "手机新浪网",
-      "platform": "news",
-      "published_at": "2026-12-15T14:52:00+00:00",
-      "categories": [
-        "yesung"
-      ]
-    },
-    {
       "id": "yt_AwJr1SHeYr4",
       "member": "利特",
       "title": "It was my first time getting a perm in my life",
@@ -936,7 +963,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어예성촬영현장에서2026년아쉬움전해_84960",
+      "id": "gn_슈퍼주니어예성촬영현장에서2026년아쉬움전해_79488",
       "member": "Super Junior 团体",
       "title": "슈퍼주니어 예성, 촬영 현장에서 2026년 아쉬움 전해",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBudFd3ZnhVUzg3QVp1VXItMHBhTnBXSU05LWVpREJpalU2d3FxZ29mMDJNT0MzdE1iVmZpZDg4UmtrY0QyWEFpd3BIZjB5Q3FPZG9WRFc3bUUwYWdCNVJZTnhCSk14TE5FZVRjRFlxQ2ZMUQ?oc=5",
@@ -962,23 +989,11 @@
       ]
     },
     {
-      "id": "gn_superjuniorsshindongapol_37136",
+      "id": "gn_superjuniorsshindongapol_42377",
       "member": "Super Junior 团体",
       "title": "Super Junior's Shin Dong Apologizes for Tesla Illegal Modification Controversy",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWJLbldlU3JVQ1J2VlNXQzk2WXBiRkRYeWlMM0xHX3BobGYyNktQc1JGZHNxRGd3UDEzd1AzenJab2wtb3BsLW1URGtISDQxMXY2d25TRTI3Q3pydDdtQmtORGZqQ0VyYk9teF9DMWo2QnhpRjJaVnctaGNCWmdZSkkyNFhDd3A3aWhzLVBR?oc=5",
       "source": "조선일보",
-      "platform": "news",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "gn_shindongthrowsitinrevers_63554",
-      "member": "神童",
-      "title": "Shindong throws it in reverse: Super Junior star apologizes, pulls Tesla safety mod video",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdHhMaHdMWU10ekt5M0YydXFKNkNuWF9aZU9lbW1pOFhjajZzcWpvdlV0SUJWNGliTml2U0hUSS14WXFGZkx2Zjl4WTg3UDR0SF9Xc0VUMVpRYlpBanJ6anJoemNxTmw2YWpIWk51M2V5S3NIc3YzVEpHVnhic3hEd1FkVGc4b18xUF8zZ1JYX29ULWJoYl9NTjBwZ2JPajVTTXFVMV9nclpuVmZyZWJxeXRqcU5neEszNkx1RFowaEFZMnZSdDNtQThFV1RvbF9iLVR0cnFfM0Z0dktvQUE?oc=5",
-      "source": "Korea JoongAng Daily",
       "platform": "news",
       "published_at": "2026-12-10T08:00:00+00:00",
       "categories": [
@@ -998,7 +1013,7 @@
       ]
     },
     {
-      "id": "gn_aaa2026서무대최초공개슈퍼주니어de내년1_38892",
+      "id": "gn_aaa2026서무대최초공개슈퍼주니어de내년1_42146",
       "member": "Super Junior 团体",
       "title": "'AAA 2026'서 무대 최초 공개..슈퍼주니어 D&E, 내년 1월 4일 컴백 확정",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MMEJoejFSb1ZyUzhjT0x1STYzaTFjb0w1T0NFRzV5Wl9WUktXd3E4SE9YZmxyQzRBdXNUa21vLWszNFVhR0hGSFhwS0RJUFNUTVNVZ25EMmVnakJraHlXZzh2VTBCM05KN0lBa0tuT2NPcHE4?oc=5",
@@ -1023,7 +1038,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어de데뷔15주년컴백신호탄aaa2관왕_92642",
+      "id": "gn_슈퍼주니어de데뷔15주년컴백신호탄aaa2관왕_60622",
       "member": "Super Junior 团体",
       "title": "슈퍼주니어 D&E, 데뷔 15주년 컴백 신호탄..AAA 2관왕→피날레 장식",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDhxQ01LVnNYbkpBYkZFUDN0dFZ0X0FMRDJEZVJvZTdHMW9pWGtQVzBFM0N2S3JLS3BjVExjSjhuaHhoWjFEb1BDX2lCbTBzM0lkXzBrX3I2UlhBZmFjeEhxcUVwYXJyaGNjUGo3Q0NhM2E1NlBEekFmeVJhM3FTdW50clg3VjhYNnc?oc=5",
@@ -1035,7 +1050,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어deaaa서신곡무대최초공개_83216",
+      "id": "gn_슈퍼주니어deaaa서신곡무대최초공개_41785",
       "member": "Super Junior 团体",
       "title": "슈퍼주니어-D&E, 'AAA'서 신곡 무대 최초 공개",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6QnVhejVsSTQ3cUNIa05YSEg4cDlHV2VsWlpJYjFPSDJWY2RuTGYwUWl3M0h0Ynh5N1BrWUtpd3Vybkx4VVp0bFU2OS14WlZ6R19MaU1JanE1YU1wQXVXbm5URQ?oc=5",
@@ -1059,7 +1074,7 @@
       ]
     },
     {
-      "id": "gn_포토버기카막차타고갑니다그룹슈퍼주니어de동해와_54131",
+      "id": "gn_포토버기카막차타고갑니다그룹슈퍼주니어de동해와_8927",
       "member": "Super Junior 团体",
       "title": "[포토]'버기카 막차 타고 갑니다!' 그룹 슈퍼주니어 D&E 동해와 은혁",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FcTJKZS1QeU9tS25LSzFOM1RHbXJMaWg0eUQwNHFNLUxaUHJOM1NsX0JfZWpBT0FDemJxUDM2R2lZV19sMTk2TWt6aVA1M3YzQy0tQVRUaGtpZXlJd1hVdVVjNUt2c1dHRXZ1enh4THRDTjTSAXhBVV95cUxPRlFBYkNRdlBYejhHcDVodGNtTEt1aUNjQ3FtWmg3dEwxYmhDWTRUN2RMT2ZDdUtzcTUwX182am9MamF3NnZHUzJCYzRpb2dmajJyVmR6cnZsTmtzc2diNlVRbXFLdFZaTm43MmRjOHJUb2NZNkprLWE?oc=5",
@@ -1084,16 +1099,15 @@
       ]
     },
     {
-      "id": "yt_Nk4EXgUbit8",
-      "member": "利特",
-      "title": "I wrapped up my schedule in Japan Now, I'm heading to Vietnam",
-      "url": "https://www.youtube.com/watch?v=Nk4EXgUbit8",
-      "source": "트기트기 이특 LEETEUK (YouTube)",
-      "platform": "youtube",
-      "published_at": "2026-11-28T10:39:00+00:00",
+      "id": "gn_从诅咒粉丝到乞讨代言艺声的地狱职场论太扎心sup_15578",
+      "member": "艺声",
+      "title": "从诅咒粉丝到乞讨代言，艺声的“地狱”职场论太扎心|Super Junior|金钟云|艺声_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5laDZFc3BmYTF0aUZ2NTBUUjJsc3NJX1lQRmo4VUVlcW5jbXFCV09WQ2dDZDhYRjNNeE9YdllSSE1aTTZKcU5HQkY4YVBWU2F3RURvNDFmb05FYVVVWmlhQUNTUQ?oc=5",
+      "source": "手机新浪网",
+      "platform": "news",
+      "published_at": "2026-11-29T08:00:00+00:00",
       "categories": [
-        "tour",
-        "variety"
+        "yesung"
       ]
     },
     {
@@ -1222,7 +1236,7 @@
       ]
     },
     {
-      "id": "gn_superjunior艺声强忍背痛坐轮椅现身机场_6014",
+      "id": "gn_superjunior艺声强忍背痛坐轮椅现身机场_49482",
       "member": "艺声",
       "title": "Super Junior艺声强忍背痛，坐轮椅现身机场赴马来西亚开唱",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2R6aUxQTWg2amFfYVJBTzRVWGdJRGVRNlR4dmdKaVFoWDNNYWpRdlh5cHlPa2dNYVYxNUs4amxkT01CODc1OUhfZXF4SjBLdENJejJXcGl5c3NiZ2dJNXdLMTZlaWpvQzdraERxTVJYd3ZGcXQwd2NOUmZQUTZFdFJad1RRX29HVk9zenIzUkx4RlFDWTBFZEhWVHQ?oc=5",
@@ -1241,19 +1255,6 @@
       "source": "SUPER JUNIOR Official (YouTube)",
       "platform": "youtube",
       "published_at": "2026-11-05T08:07:35+00:00",
-      "categories": [
-        "tour",
-        "variety"
-      ]
-    },
-    {
-      "id": "yt_oq4WCQnokoo",
-      "member": "Super Junior 团体",
-      "title": "추가 미션을 준비했습니다! 🎁 | RYEOWOOK'S AGIT CONCERT : 2026 Rucky draW DRESS CODE",
-      "url": "https://www.youtube.com/watch?v=oq4WCQnokoo",
-      "source": "SUPER JUNIOR Official (YouTube)",
-      "platform": "youtube",
-      "published_at": "2026-11-04T13:00:20+00:00",
       "categories": [
         "tour",
         "variety"
@@ -1303,25 +1304,13 @@
       ]
     },
     {
-      "id": "gn_njpwsuperjuniortagleague_13411",
+      "id": "gn_njpwsuperjuniortagleague_86764",
       "member": "Super Junior 团体",
       "title": "NJPW Super Junior Tag League 2026 finals set",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVRKU2Y1SGp5WUU4eHRBMjRPbFlwUWxCYVdaYlVKNElWeTU1M3ppVUxtUzJjWVlZNE5aRF9KY01KMDFvNXEzYmRjdGV6cjE5RVhneHBpbWUzYTNXck1XOXI1WVZ1YzhpN1JEUV85WTN4QTZwZlY1aVRGVGZIdEtOeXRBN2p1aFRVZ3dhbHlZNA?oc=5",
       "source": "F4W/WON",
       "platform": "news",
       "published_at": "2026-11-01T07:00:00+00:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "gn_대통령표창받는그룹슈퍼주니어_26572",
-      "member": "Super Junior 团体",
-      "title": "대통령 표창 받는 그룹 슈퍼주니어",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQdHN0UzI2NUZwSHFaMUphNDRCVWZmdDFOdURXMzUxLVhVaENJUjM0N0wySndTRUhQa0x4T3hTa0hLLThnS240d1liQUJaUjh3NW5Ja1lRQndhWmdRMHJNbNIBYEFVX3lxTFBQdHN0UzI2NUZwSHFaMUphNDRCVWZmdDFOdURXMzUxLVhVaENJUjM0N0wySndTRUhQa0x4T3hTa0hLLThnS240d1liQUJaUjh3NW5Ja1lRQndhWmdRMHJNbA?oc=5",
-      "source": "연합뉴스",
-      "platform": "news",
-      "published_at": "2026-10-29T07:00:00+00:00",
       "categories": [
         "variety"
       ]
@@ -1342,7 +1331,7 @@
       ]
     },
     {
-      "id": "gn_njpwnjpwsuperjuniortagle_32089",
+      "id": "gn_njpwnjpwsuperjuniortagle_75590",
       "member": "Super Junior 团体",
       "title": "#NJPW NJPW Super Junior Tag League 2026 - Day 1 (24/10/2026) Кард: Singles Match Tatsuya Matsumoto vs. Taisei Nakahara Super... 2026",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWUmZabXFBaDkyTWFRdndOY3VtTE9PdHdmSnV2RFdHYUhlUWdNY1BQS1M1NmtwaFplX1VDNHpocFNXWGRxUUJOaF9Kcw?oc=5",
@@ -1351,6 +1340,18 @@
       "published_at": "2026-10-25T07:00:00+00:00",
       "categories": [
         "music"
+      ]
+    },
+    {
+      "id": "gn_njpwsuperjuniortagleague_31318",
+      "member": "Super Junior 团体",
+      "title": "NJPW Super Junior Tag League 2026: Day 2 Results – October 25th, 2026",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDVpZFNNNUU4VlVVejY4MFlaMi12dVhSM1ZnOEhiVFRjNW5HelpvMVFMZmNHd0xMWTFxQmtCRmRONDFaZlAwNzJZdFE1ZTRTbnV2UVZYcEhqRmhTemk0VmRQZW9tXzBZNzBfa0ZrU25UVnFKMkpNblJUdVpUTzhkYXdneWt1QS1NeXlWNkdtdWE?oc=5",
+      "source": "bodyslam.net",
+      "platform": "news",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -1381,7 +1382,7 @@
       ]
     },
     {
-      "id": "gn_superjrtagleaguelineupsr_79481",
+      "id": "gn_superjrtagleaguelineupsr_32847",
       "member": "Super Junior 团体",
       "title": "Super Jr. Tag League Lineups Revealed!",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56N2tpZ3V6QTRvZnlBemZrd25OazNJRDg3dGp0UV9hYzAyZkdZbUVHMVlUemtTUTllZFdoXzU1RzJkbTFzOXc?oc=5",
@@ -1393,7 +1394,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어예성10주년콘서트d1_66941",
+      "id": "gn_슈퍼주니어예성10주년콘서트d1_23784",
       "member": "艺声",
       "title": "슈퍼주니어 예성, 10주년 콘서트 D-1",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ta3hDYVc4ZFkyRHZkWS1VSFVBSXJKV3N3bG1qVFhoR192Q3lWZE8yYjRXdWxtRWg5V0RJblJSbXg5c2J4cXlpaGNvS09tZVNTaGZxMGgwbkk5d0JERFR5aGN6VkszckhUbHQtek5FUWFKN2pGLWZpSV9ZZXU?oc=5",
@@ -1446,7 +1447,7 @@
       ]
     },
     {
-      "id": "gn_문화연예플러스슈퍼주니어예성정규2집발매_85275",
+      "id": "gn_문화연예플러스슈퍼주니어예성정규2집발매_38078",
       "member": "艺声",
       "title": "[문화연예 플러스] 슈퍼주니어 예성, 정규 2집 발매",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jcFJzYlREYWF5aXZjeWRmMEtJOHJCYk5LZF9OZVhSRUJuR3IyVlNOc2JJMjBwQl9OTUZFRmlkcFZMLUxuLXdiTVVjNml0MGdwRHNrakRWcUhRLWxVM1BHbFZRWlBVTHZjR2tlZnN2MzZFd2pOaDVHdFh30gF6QVVfeXFMTWk5QjIxSlItR0diWmZ0M3RYY0VwbUdPM2JKRGpBdC1qMVQxc0xQZkZqelYzOTAwQ0wwUnVLTzk1V21HNWFqNFBXblozN1ZfM3pnaWNKeE1ldFlyX2xsXzhXc3djLURoUjF2UE5NWU5OOXY4Rlh0UE1NY3c?oc=5",
@@ -1459,7 +1460,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어예성2년만의컴백화려하게장식할솔로10_71001",
+      "id": "gn_슈퍼주니어예성2년만의컴백화려하게장식할솔로10_95745",
       "member": "艺声",
       "title": "슈퍼주니어 예성, 2년 만의 컴백…화려하게 장식할 솔로 10주년",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yY0tVVURLTEx0NE5OWDhTcmhxR1QyVnR3aGN4N0t2ME11RGdYNHNOZHJKcndBS183LXM4NTgtazVJdTZGTEtibFlETUljaWVadERhTHRmOS10NTdGb28tdWpOck4wYXd0OG1CWTI0SFNRc3hfQ2lWYzdKY0pVQdIBZkFVX3lxTE5NYW1hZjdJX0g1djV1bGpxdkNOa3lST1RWY1Q5a1FZajlkZGc4aElmamJ4MEtzaEF1SXlIdGNmWHdwQVcyNVh2NnlJVVlsdGxncHRtcXA3MWo5LTFkVlhHd29PM1drZw?oc=5",
@@ -1472,59 +1473,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어예성솔로10주년정규2집웨어위아발매_70780",
-      "member": "艺声",
-      "title": "슈퍼주니어 예성, 솔로 10주년 정규 2집 ‘웨어 위 아’ 발매",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qeUJuR2FLZTVVNFZwOXJmazFkT3JmN2xlXzJ5eTQtYmg2c2VMSjRDU2lCejhtRVFfeFJYakdfeW8zQktXQmZzY09oVDZISFlOT2RYZGM3V21vaGlTWklrd3JFQ3FNOFJU?oc=5",
-      "source": "더쎈뉴스",
-      "platform": "news",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "categories": [
-        "music",
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_superjuniorsyesungmarks1_815",
-      "member": "艺声",
-      "title": "Super Junior's Yesung marks 10 solo years with second Korean full-length album",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXVLSzg3dl9WRVNGRzVTbUh6NHdXMzZHaE5PRzNkRnJkWEoyeGlQN3VDOHNCV2V4UmVzOWVYZmFJZFNpdmdlek1sZEpMMUp1dUlLZTh6M1BsNG9pT1Q4NEl0YV9BUk04QklIbW5Vc2xRMFFTVzF5VXpzVmViRnlwcUt1TEZZenNodTRDcjdvMEk5VFZOdzk0RDZncHh5TkNiamVpOGRWanNrVWZwX1l1MVRIbEx6S25KMkRBd1N6Z0k1Y0c4V2U4aDMxM3JIN2c?oc=5",
-      "source": "Korea JoongAng Daily",
-      "platform": "news",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "categories": [
-        "music",
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_superjuniorsyesungmarks1_57011",
-      "member": "艺声",
-      "title": "Super Junior's Yesung marks 10 solo years with new album",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tRG93QjAxQ01HU3dMX0I3bHVaejAyeVhZVGthRnJOMWxtS2gzdWRBZ3lWNExzOEhyM0s0TWh5TWszRTZQalR0dmJBTWtyT1hqVnRWZVZad2lZbUk?oc=5",
-      "source": "Aju Press",
-      "platform": "news",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "categories": [
-        "music",
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_songreviewyesungsuperjun_70454",
-      "member": "艺声",
-      "title": "Song Review: Yesung (Super Junior) – Pedazos",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2hsNzdGOG9xWl9jbjRBSzVESXFIR3VXbXhCa1pWaTU3R292OHRwemtXSmxmY3dWOHdQVllkOFlJTWRrODM0QzdnWDlDbmRFRXpEMlpFaTNOUjNTRU1SeldEdFA0QkxEWHNTZGJCemt0SGlQeUF0NWtxMXFrYklzXw?oc=5",
-      "source": "https://thebiaslist.com/",
-      "platform": "news",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "categories": [
-        "music",
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_aaa2026lineupsuperjunior_94818",
+      "id": "gn_aaa2026lineupsuperjunior_76889",
       "member": "Super Junior 团体",
       "title": "[AAA 2026 LINE-UP] SUPER JUNIOR-D&E 슈퍼주니어-D&E | Asia Artist Awards IN KAOHSIUNG",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PczFQMllwNUtDZk9XenJTemhULTJCVm05VmJnQ3QzMTRRV2dFTTFmTzAtcnV6YS16OGtKSFQ1cmptX2oycmw3OWRQV2dvTDhMaEd1Sg?oc=5",
@@ -1536,20 +1485,7 @@
       ]
     },
     {
-      "id": "gn_superjuniorsyesungexplor_50998",
-      "member": "艺声",
-      "title": "Super Junior's Yesung explores shattered emotions on 'Where We Are,' out on the 6th",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82bUhCa1FuN21LTTVoNmtiWGZBbldJUXJlejM0N2FYV0NoTkpaek9QMlZ1cmZoY1VfWmo4QWpfQ0JuOUdhSzdrVGVsNEFZUEN0LU1ISmV3MlZZUzg?oc=5",
-      "source": "씨네플레이",
-      "platform": "news",
-      "published_at": "2026-10-02T07:00:00+00:00",
-      "categories": [
-        "music",
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_가요소식슈퍼주니어예성6일정규2집웨어위아_63217",
+      "id": "gn_가요소식슈퍼주니어예성6일정규2집웨어위아_93951",
       "member": "艺声",
       "title": "[가요소식] 슈퍼주니어 예성, 6일 정규 2집 '웨어 위 아'",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qd19GNXRMcEswcmotcS1tdTFUZnNUMFB3ZmVxNUgzXzJCTEd4cHZweHhCSGN2TlA4OHdqQUtzQTJfVWtoNGwtVXVsMXh5ZEFiMGl0OFRGR0g3RUHSAWBBVV95cUxPRXpzME9TYjZhTWVXZEVtT3NrQ0dmU1FfSWJZUEdBV1Q2eEVSdllTcHozSjlTcWN2WGxDOUtXYmxaWUh1Vi1ZTkdSNERLTUx2X1pzLWNLQnZ3S1M1NHk0VDI?oc=5",
@@ -1561,7 +1497,7 @@
       ]
     },
     {
-      "id": "gn_솔로10주년슈퍼주니어예성오늘28일수록곡선공개_8184",
+      "id": "gn_솔로10주년슈퍼주니어예성오늘28일수록곡선공개_29931",
       "member": "艺声",
       "title": "'솔로 10주년' 슈퍼주니어 예성, 오늘(28일) 수록곡 선공개…10월 6일 컴백 예열",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVFBcGs2V2dfZTJ3aDJWbjRzbjdNRXkzSWFnYVV2T1RYcVM3ZE5mQU1NVVpjVktlaERLZGstdnFjb1pWRjI2TW1RaWFqYTBDVWZCaTYxaFRlZl9JYzlWb2k3VHQ1dnpkdXExNHI1eEg0ZmhaSGY2VGROTE9Cb2g1cktmS2dLLWdGbkVwTHgzUzcwZm_SAacBQVVfeXFMUEFNQ09ZX1JvWlhfaFdZelZRUU5hZzlIRmoyaFFuX2FmTi02WlUzLXNZUlBLVS1hVER0RFFHU1FMVXBIU2JJVDhTQzQ5elQ1ZFltdGs0TDl1eWx2eEZtY0g2TnFQMzlsNlBKMXZubERsUUdMREJqQ1hDUnp3WjZfeEI3YW1QbUc4UDJtQmd1VFNFckt4SVdHX2g2Wk55SXdPZjJySTJJM3c?oc=5",
@@ -1570,18 +1506,6 @@
       "published_at": "2026-09-28T07:00:00+00:00",
       "categories": [
         "music",
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_yesungsuperjuniorstarcel_62885",
-      "member": "艺声",
-      "title": "Yesung — Super Junior Star Celebrates 10th Solo Anniversary With Winds of Time",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OTnkwQ252UU9lbTJYcmQzMlJ0VmdSMDdhWWJDd3IwcW50UlppNVlQYkJtY3pvZ2FlNXdNQmhXc1FfODFZdHZ6ZnZrY2xvdS1hVjYxZFg4Q0U2X1pBUkd0VVhXQVdndUxpaWw1WjRWX1hiQQ?oc=5",
-      "source": "The Korea Daily",
-      "platform": "news",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "categories": [
         "yesung"
       ]
     },
@@ -1599,7 +1523,7 @@
       ]
     },
     {
-      "id": "gn_슈퍼주니어예성10주년기념앨범테마는시간_74829",
+      "id": "gn_슈퍼주니어예성10주년기념앨범테마는시간_4401",
       "member": "艺声",
       "title": "슈퍼주니어 예성, 10주년 기념 앨범 테마는 ‘시간’",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TZF9JcVRBTC1vZF9lOXV1NzRTN045ODlVeHJhVXFOX0REUFZoNXZLbUY5RHJya1AxQ1BxQ2lnVWNWbXlqY2JZVXNScXBBYVdsUWVmZA?oc=5",
@@ -1612,11 +1536,23 @@
       ]
     },
     {
-      "id": "gn_superjunior艺声10周年专辑where_81130",
+      "id": "gn_maika舞華willspendchristma_97246",
+      "member": "希澈",
+      "title": "maika 舞華 🌸🍒🦊- will spend Christmas with 83z (@stuckwitheechul) on X",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsb0x5MV9hWkVWd0wwTE1FYzVZbENlekNqWllOWnp0a3FwZ2lCRXc4NHVIQjVNYU5pTnl3?oc=5",
+      "source": "Howl.link",
+      "platform": "news",
+      "published_at": "2026-09-19T07:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_superjunior艺声10周年专辑where_26011",
       "member": "艺声",
       "title": "SUPER JUNIOR艺声10周年专辑《Where We Are》将于10月6日发行！",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldUdzOVpfR3IyTzhqNDJtS1RHWUJ1NTV1eVJobVZROUJWWW9rR05wbnQ2eFAxb0VfWU0yU3JDczZxQ21QTDRMbjE0cVNFMVRmb3Y0?oc=5",
-      "source": "Sohu",
+      "source": "搜狐网",
       "platform": "news",
       "published_at": "2026-09-17T07:00:00+00:00",
       "categories": [
@@ -1625,7 +1561,7 @@
       ]
     },
     {
-      "id": "gn_10周年superjunior艺声首尔演唱会全场_16416",
+      "id": "gn_10周年superjunior艺声首尔演唱会全场_91322",
       "member": "艺声",
       "title": "“10周年”SUPER JUNIOR艺声首尔演唱会全场售罄 继续追加场次！",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85LWMyTmdLWGk2M0Rsam1jSEdHY0FPUy1pRm1vOWVETzNCM3FjcWtpVG5nTmpHOXJZR0tYMWl2R0lHQXhsT1dOY1huTEl2OUtfX2Zv?oc=5",
@@ -1638,41 +1574,101 @@
       ]
     },
     {
-      "id": "gn_superjuniorsyesungafterl_27252",
-      "member": "艺声",
-      "title": "Super Junior's Yesung, after losing 37 kg, makes a bold confession with a slimmer face: \"I don't like ramen or pizza\"",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXhrMnRKM3NfcFJVZU8wTzhCOU5UUnZreDgtMFhON2wyS1FySFdNOVpaLVI1a21YVk1lZl9YbnUtaExLNWtBQjlfcVlrNzFkVDJkb2NTWFh3QmRwMS1EUDdpVUhwODVGdVhuWmJ0cnNpa21TNTNoN1NiZVYtQy1rZkk0OA?oc=5",
-      "source": "스포츠조선",
+      "id": "gn_superjunior83zleeteukhee_70231",
+      "member": "利特",
+      "title": "Super Junior-83z (Leeteuk & Heechul) Announce Details For KL Fancon; Tickets On Sale 9th June",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03bVBwZ1I0c0RDTDF6Y2lYS2V6bVZuX0NJX292UUhFYWlvaUJ5cV9RMEpnNzBxemdEZ2FvX2lfa0l6dE1QdEFIckhkOVJ6c3Jsak1FR1REYUVOYkhBQlBKclViR3BXTGVxMlA5MzJ3V3FUa3h4?oc=5",
+      "source": "Hype.MY",
       "platform": "news",
-      "published_at": "2026-07-25T07:00:00+00:00",
+      "published_at": "2026-05-29T07:00:00+00:00",
       "categories": [
-        "yesung"
+        "tour"
       ]
     },
     {
-      "id": "gn_superjuniorsyesungsayshe_89311",
-      "member": "艺声",
-      "title": "Super Junior's Yesung Says He Wants a Child Even Though He Isn't Married Yet (Jeon Hyun-moo's Plan)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VMFFTWkhEejdoQTFvSEc1SDFhMEhNNlhaZDM1MXVxYVItSW5VYVE3M2V6WHpSVXJ4c3BOeS1yRU1SUUFid3gySUVXRDlCRncyYUdEQl9MQjN6c3lmOVBzM1A1QQ?oc=5",
-      "source": "매일경제",
+      "id": "gn_superjunior83zleeteukhee_7565",
+      "member": "利特",
+      "title": "Super Junior-83z (Leeteuk & Heechul) To Bring Fancon Tour To KL This September",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3lpTjcyenpsOS04MHMwTi1tTk1ENy1mTGx4dzVTZ0h4MG9BVWlSOFlrRTRLMVRNYXZtQjU2UjVzX1kwSlJNdERYc1RfYkNqaDh0bjNGQUVXeEhFN1RBdlpOcFUtVVlKQl9vYTA1TlFta2lCVEU3alh4OEhaWWhERlR1VUhiYi1BU2Q4M2ZsYnk1a0hCVkE?oc=5",
+      "source": "Hype.MY",
       "platform": "news",
-      "published_at": "2026-07-23T00:33:51+00:00",
-      "categories": [
-        "yesung"
-      ]
-    },
-    {
-      "id": "gn_superjuniorsyesungtomark_16153",
-      "member": "艺声",
-      "title": "Super Junior’s Yesung to mark 10th year as soloist with album, tour in Japan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hbzZIcHAxanJKejh3VzI5b2ZwVVIxZ2p5cWhpSjNnLUlLSkYtVTJuaWE4amtrcm5GZDNfSW9WNjI4TDhscGtVRHljQllzQXZkcXd5YWhBMA?oc=5",
-      "source": "The Korea Herald",
-      "platform": "news",
-      "published_at": "2026-04-22T07:00:00+00:00",
+      "published_at": "2026-04-14T07:00:00+00:00",
       "categories": [
         "music",
-        "tour",
-        "yesung"
+        "tour"
+      ]
+    },
+    {
+      "id": "gn_popularboygroupmemberres_80168",
+      "member": "利特",
+      "title": "Popular Boy Group Member Responds To Accusations Of Purposely Excluding Fellow Member",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTHYyYkM1TV9ubHE1U0hNWkdCaU9zT2Fzelp1VnlkX3BwM1RkY3REcEJLcVpNR0RKYV9xc041QzZKVzlzUlBnb2FFcVd3aHEyMWxoM1NUUDlSeHljRTVaaWNpdmw3SmlxSVY5NkZ2Vlc5NFcteGpHZE5ubHVMR0E?oc=5",
+      "source": "Koreaboo",
+      "platform": "news",
+      "published_at": "2025-11-11T08:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_happydonghaedayhappybirt_15740",
+      "member": "东海",
+      "title": "Happy Donghae Day! 🐯🎂 Happy birthday to Super Junior's genius composer, Lee Donghae! 💙🎶",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFN5OGhCdXRxUE43YW16MG5FWWRlbWZDSWs0bVIwWHdIWHlLSDZrU2ZFMno4QWtGZTliampmcDR5eWhuMW9wM0c0bWtPcUVyMVBmS19mQW1BaGRlVFphYnhNbE1ZNkk2c1pLdUlZQUpCakdIMTZ1OWxEN3VESnZvdVpiLXZ4MUxUVXFLMFhzOEg1Um9GSzluUzBuZlRwQkIxcTZOWFMxT3JrSzZoM21wTGd4dVdidXlIOGNhSXpSQ1ROdUN5YzFmODhxcVVKV1k?oc=5",
+      "source": "Facebook",
+      "platform": "news",
+      "published_at": "2025-10-14T07:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_mpd직캠슈퍼주니어이특직캠4kexpressm_1526",
+      "member": "利特",
+      "title": "[MPD직캠] 슈퍼주니어 이특 직캠 4K 'Express Mode' (SUPER JUNIOR LEETEUK FanCam) | @MCOUNTDOWN_2025.7.10",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtODd0ZW1XT1NhTks0ZUdFTmtDcUFBNTFCb1ZrYVNGMXhKYnFoQWF2QS1OcEYzeXlxd2g5SE1FNXpLQVdzYlpqb1hpVC1LSDljak9FeWVjR1o0WWk5?oc=5",
+      "source": "YouTube",
+      "platform": "news",
+      "published_at": "2025-07-10T07:00:00+00:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "gn_superjuniorinexpressmode_29840",
+      "member": "圭贤",
+      "title": "SUPER JUNIOR IN EXPRESS MODE! 🔥 South Korean boy band Super Junior released a new single called \"Express Mode.\" The track is a part of the group's latest album titled, \"Super Junior25.\" COURTESY: Super Junior/YT",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZjlrcEd5VWR6M3VQcHFYQlJqdjFZNUllRzNYTzJsQ1lqWjdUZmRxMkdTZEtxdVBmMzhqRXdrV0RXT3FESHpZNkppV3B0WlIyZkREa2tNTFZPUUFuWmZFc3pIcHdkTUVrcUtuWUNKSlpYTlFNMEI3blV6MmtBdmlHQ0FqNXVkN3ZBTENxR29YZUFMbkhEWHZzMGdRSFlXcHVxdUxDdXZsbHdRVlRBc0NVbDRiNDlEMnRTNEV0WEg5dUFOWHFHbEZJcjItUVBaTHdlWDZ3?oc=5",
+      "source": "Facebook",
+      "platform": "news",
+      "published_at": "2025-07-08T07:00:00+00:00",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "gn_kyuhyunkicksoffcolorsasi_43754",
+      "member": "圭贤",
+      "title": "KYUHYUN kicks off 'COLORS' Asia tour with enthralling Seoul concerts – gig report",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWViY055TkV3QTBxdm5HR3RDV2VCY0J4S0FfX2JlY1RScDZCSVRBYWtyVW1VM2FXaE8zWWNjUjlkc204TVlLem95YlBqSjJydGpHVEw0WHdGX2FGcW5TcnFrTG14N21CYUhmcDFFX2dBV0RhLURWVGNjcU9TTFlWbTZOcFFyYmg4VjFIeDZkSXpXVUM0a2JaNFdKRVRFdXlzR2RSdUc3dm9oUEJDLVhFcTBkYw?oc=5",
+      "source": "bandwagon.asia",
+      "platform": "news",
+      "published_at": "2024-12-23T08:00:00+00:00",
+      "categories": [
+        "music",
+        "tour"
+      ]
+    },
+    {
+      "id": "gn_superjuniordetoreturntok_78138",
+      "member": "银赫",
+      "title": "Super Junior-D&E To Return To KL In January 2025 For New World Tour “Eclipse”",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tTHFuTjBIT3p2SHN2dHV5TGg1TERvUGhQMFNfOTVWQVRWNFUxZ1JjYzZNR28tTHJ6UE1VX2Z3QUlyTVFOTHlOX25Haw?oc=5",
+      "source": "Star Planet",
+      "platform": "news",
+      "published_at": "2024-08-01T07:00:00+00:00",
+      "categories": [
+        "tour"
       ]
     }
   ]
